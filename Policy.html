@@ -1,287 +1,568 @@
 <!DOCTYPE html>
-<html lang="bn">
+<html lang="bn" data-theme="light">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ACS Future School||Privacy Policy</title>
-<style>
-/* General Styles */
-        body {
-            margin: 0;
-            font-family: Arial, sans-serif;
-        }
+    <!-- SEO Meta Tags for Privacy Policy -->
+    <title>Privacy Policy | Rakib's Classroom × ACS Affiliate</title>
 
-        /* Navbar */
-        .navbar {
-            background-color: #333;
-            padding: 0px 0px;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            position: fixed;
-            width: 100%;
-            top: 0;
-            left: 0;
-            z-index: 1000;
-        }
+    <meta name="title" content="Privacy Policy | ACS Future School & Rakib's Classroom Affiliate">
+    <meta name="description" content="Privacy Policy of ACS Future School & Rakib's Classroom Official Affiliate Partner. Learn how we collect, use, and protect your information.">
+    <meta name="keywords" content="ACS Future School privacy policy, Rakib's Classroom affiliate privacy policy, acs discount policy">
+    <meta name="author" content="ACS Future School Affiliate">
 
-        .navbar h2 {
-            color: white;
-            margin: 0;
-        }
+    <meta property="og:title" content="Privacy Policy | Rakib's Classroom × ACS Affiliate">
+    <meta property="og:description" content="Learn how we collect, use, store, and protect your information on our affiliate portal.">
+    <meta property="og:url" content="https://acs-courses.github.io/Policy.html">
+    <meta property="og:type" content="website">
+    <link rel="canonical" href="https://acs-courses.github.io/Policy.html" />
 
-        /* Desktop Menu */
-        .nav-links {
-            display: flex;
-        }
+    <!-- Favicons -->
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon">
 
-        .nav-links a {
-            color: white;
-            text-decoration: none;
-            padding: 12px 20px;
-            font-size: 18px;
-        }
+    <!-- Fast Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-        .nav-links a:hover {
-            background-color: #575757;
-            border-radius: 5px;
-        }
+    <!-- Prevent Theme Flash -->
+    <script>
+        (function() {
+            const saved = localStorage.getItem('theme') || 'light';
+            document.documentElement.setAttribute('data-theme', saved);
+        })();
+    </script>
 
-        /* Hamburger Icon (Shifted to the Left) */
-        .menu-icon {
-            display: none;
-            position: absolute;
-            top: 10px;
-            left: 20px;
-            cursor: pointer;
-        }
-
-        .menu-icon div {
-            width: 30px;
-            height: 4px;
-            background-color: Black;
-            margin: 5px 0;
-        }
-
-        /* Sidebar Menu (Mobile) */
-        .side-menu {
-            position: fixed;
-            top: 0;
-            left: -250px; /* Hidden by default */
-            width: 250px;
-            height: 100%;
-            background-color: #333;
-            padding-top: 60px;
-            transition: left 0.4s;
-            z-index: 999;
-        }
-
-        .side-menu a {
-            display: block;
-            color: white;
-            text-decoration: none;
-            padding: 15px 20px;
-            font-size: 18px;
-        }
-
-        .side-menu a:hover {
-            background-color: #575757;
-        }
-
-        /* Close Button */
-        .close-btn {
-            position: absolute;
-            top: 10px;
-            right: 15px;
-            font-size: 24px;
-            color: white;
-            cursor: pointer;
-        }
-
-        /* Show Menu */
-        .side-menu.active {
-            left: 0;
-        }
-
-        /* Responsive for Mobile */
-        @media (max-width: 767px) {
-            .nav-links {
-                display: none;
-            }
-            .menu-icon {
-                display: block;
-            }
-        }
-    </style>
     <style>
+        /* --- Unified Blue, White & Black Theme (Same Across All Pages) --- */
+        :root {
+            --bg: #FFFFFF;
+            --surface: #FFFFFF;
+            --surface-2: #F4F6FA;
+            --text: #09090B;
+            --text-muted: #52525B;
+            --border: #E4E4E7;
+            --blue: #2563EB;
+            --blue-dark: #1D4ED8;
+            --blue-soft: rgba(37, 99, 235, 0.08);
+            --green: #16A34A;
+            --green-dark: #15803D;
+            --black: #09090B;
+            --nav-bg: rgba(255, 255, 255, 0.92);
+            --footer-bg: #09090B;
+            --shadow-sm: 0 2px 10px rgba(9, 9, 11, 0.05);
+            --shadow-md: 0 12px 28px rgba(9, 9, 11, 0.09);
+            --radius: 14px;
+        }
+
+        [data-theme="dark"] {
+            --bg: #09090B;
+            --surface: #111114;
+            --surface-2: #18181B;
+            --text: #FFFFFF;
+            --text-muted: #A1A1AA;
+            --border: #27272A;
+            --blue: #3B82F6;
+            --blue-dark: #2563EB;
+            --blue-soft: rgba(59, 130, 246, 0.15);
+            --black: #000000;
+            --nav-bg: rgba(9, 9, 11, 0.92);
+            --footer-bg: #000000;
+            --shadow-sm: 0 2px 12px rgba(0, 0, 0, 0.4);
+            --shadow-md: 0 14px 32px rgba(0, 0, 0, 0.55);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
         body {
-            font-family: Arial, sans-serif;
-            line-height: 1.6;
-            margin: 0;
-            padding: 0;
-            background-color: #f9f9f9;
+            font-family: 'Hind Siliguri', system-ui, -apple-system, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.7;
+            overflow-x: hidden;
+            transition: background 0.25s ease, color 0.25s ease;
         }
-        .container {
-            width: 80%;
-            max-width: 800px;
-            margin: 20px auto;
-            background: white;
-            padding: 20px;
-            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
-            border-radius: 5px;
-        }
-        .logo {
+        a { text-decoration: none; color: inherit; }
+        img { max-width: 100%; display: block; }
+        .container { max-width: 1220px; margin: 0 auto; padding: 0 16px; }
+
+        /* --- Top Affiliate Bar --- */
+        .top-bar {
+            background: var(--black);
+            color: #FFFFFF;
             text-align: center;
-            margin-bottom: 20px;
+            padding: 8px 12px;
+            font-size: 13px;
+            border-bottom: 1px solid #27272A;
         }
-        .logo img {
-            max-width: 150px;
+        .top-bar span {
+            background: var(--blue);
+            color: #FFFFFF;
+            font-weight: 700;
+            padding: 2px 9px;
+            border-radius: 20px;
+            font-size: 11.5px;
+            margin-right: 6px;
         }
-        .header-image {
+
+        /* --- Unified Sticky Header --- */
+        .navbar {
+            position: sticky; top: 0; z-index: 1000;
+            background: var(--nav-bg);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border-bottom: 1px solid var(--border);
+            padding: 10px 0;
+        }
+        .nav-container { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+        .nav-logo {
+            display: inline-flex; align-items: center;
+            background: #FFFFFF; padding: 4px 10px; border-radius: 10px;
+            border: 1px solid var(--border); flex-shrink: 0;
+        }
+        .nav-logo img { height: 40px; width: auto; object-fit: contain; }
+
+        .nav-links { display: flex; align-items: center; gap: 3px; }
+        .nav-links > a, .dropdown > .dropbtn {
+            padding: 7px 10px; border-radius: 8px; font-size: 14px; font-weight: 600;
+            color: var(--text); white-space: nowrap; transition: 0.2s;
+            display: inline-flex; align-items: center; gap: 4px;
+        }
+        .nav-links > a:hover, .dropdown:hover > .dropbtn, .nav-links > a.active {
+            background: var(--blue-soft); color: var(--blue);
+        }
+        .nav-badge-hot { border: 1px solid var(--blue); color: var(--blue) !important; }
+        .nav-badge-hot:hover { background: var(--blue) !important; color: #FFFFFF !important; }
+        .nav-installment { background: var(--blue); color: #FFFFFF !important; }
+        .nav-installment:hover { background: var(--blue-dark) !important; color: #FFFFFF !important; }
+
+        .dropdown { position: relative; }
+        .dropdown-content {
+            position: absolute; top: calc(100% + 8px); left: 0; min-width: 175px;
+            background: var(--surface); border: 1px solid var(--border);
+            border-radius: 12px; padding: 6px; box-shadow: var(--shadow-md);
+            opacity: 0; visibility: hidden; transform: translateY(8px); transition: 0.2s; z-index: 100;
+        }
+        .dropdown:hover .dropdown-content { opacity: 1; visibility: visible; transform: translateY(0); }
+        .dropdown-content a {
+            display: flex; justify-content: space-between; padding: 8px 12px;
+            border-radius: 8px; font-size: 13.5px; font-weight: 500;
+        }
+        .dropdown-content a:hover { background: var(--blue-soft); color: var(--blue); }
+
+        .nav-right { display: flex; align-items: center; gap: 8px; }
+        .icon-btn {
+            width: 38px; height: 38px; border-radius: 10px; border: 1px solid var(--border);
+            background: var(--surface); color: var(--text);
+            display: inline-flex; align-items: center; justify-content: center;
+            cursor: pointer; font-size: 17px; transition: 0.2s;
+        }
+        .icon-btn:hover { border-color: var(--blue); color: var(--blue); }
+        .hamburger { display: none; }
+
+        /* --- Mobile Sidebar --- */
+        .overlay {
+            position: fixed; inset: 0; background: rgba(0,0,0,0.6);
+            z-index: 1001; opacity: 0; visibility: hidden; transition: 0.25s;
+        }
+        .overlay.active { opacity: 1; visibility: visible; }
+        .sidebar {
+            position: fixed; top: 0; right: -310px; width: 290px; height: 100vh;
+            background: var(--surface); border-left: 1px solid var(--border);
+            z-index: 1002; padding: 18px; transition: right 0.3s ease;
+            display: flex; flex-direction: column; overflow-y: auto;
+        }
+        .sidebar.active { right: 0; }
+        .sidebar-head {
+            display: flex; justify-content: space-between; align-items: center;
+            padding-bottom: 14px; margin-bottom: 14px; border-bottom: 1px solid var(--border);
+        }
+        .sidebar-nav a {
+            display: flex; justify-content: space-between; align-items: center;
+            padding: 11px 12px; border-radius: 9px; font-weight: 600; font-size: 15px; margin-bottom: 4px;
+        }
+        .sidebar-nav a:hover, .sidebar-nav a.active-link { background: var(--blue-soft); color: var(--blue); }
+        .acc-mobile-body {
+            max-height: 0; overflow: hidden; transition: max-height 0.3s ease;
+            background: var(--surface-2); border-radius: 9px; margin-bottom: 6px;
+        }
+        .acc-mobile-body a { padding: 9px 14px 9px 26px; font-size: 14px; font-weight: 500; }
+
+        /* --- Hero Section --- */
+        .hero {
+            padding: 38px 0 42px; text-align: center;
+            background: radial-gradient(circle at 50% 0%, var(--blue-soft), transparent 60%);
+            border-bottom: 1px solid var(--border);
+        }
+        .hero-tag {
+            display: inline-flex; align-items: center; gap: 7px;
+            background: var(--surface); color: var(--blue); border: 1px solid var(--border);
+            padding: 5px 16px; border-radius: 50px; font-size: 13px; font-weight: 700; margin-bottom: 12px;
+        }
+        .hero-tag .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--green); }
+        .hero h1 { font-size: clamp(1.8rem, 4.2vw, 2.7rem); font-weight: 700; line-height: 1.25; margin-bottom: 8px; }
+        .hero h1 span { color: var(--blue); }
+        .hero-sub { color: var(--text-muted); font-size: 0.98rem; max-width: 680px; margin: 0 auto; }
+
+        /* --- Policy Content Card --- */
+        .section { padding: 48px 0; }
+        .policy-card {
+            max-width: 880px;
+            margin: 0 auto;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 22px;
+            padding: 40px 36px;
+            box-shadow: var(--shadow-sm);
+        }
+        .policy-banner {
             width: 100%;
-            max-height: 300px;
+            max-height: 260px;
             object-fit: cover;
-            border-radius: 5px;
+            border-radius: 14px;
+            margin-bottom: 28px;
+            border: 1px solid var(--border);
         }
-        h2 {
-            font-size: 20px;
-            font-weight: bold;
-            margin-top: 20px;
-            color: #333;
+        .policy-section {
+            padding-bottom: 22px;
+            margin-bottom: 22px;
+            border-bottom: 1px solid var(--border);
         }
-        p {
-            font-size: 16px;
-            color: #555;
+        .policy-section:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
         }
-        .footer {
-            text-align: center;
-            margin-top: 30px;
-            padding-top: 15px;
-            border-top: 1px solid #ddd;
+        .policy-section h2 {
+            font-size: 1.28rem;
+            color: var(--blue);
+            margin-bottom: 10px;
+            font-weight: 700;
         }
-        .footer a {
-            text-decoration: none;
-            color: #007BFF;
-            font-weight: bold;
-            margin: 0 10px;
+        .policy-section p {
+            font-size: 0.98rem;
+            color: var(--text-muted);
+            margin-bottom: 10px;
+        }
+        .policy-section ul {
+            margin: 10px 0 6px 20px;
+            color: var(--text-muted);
+            font-size: 0.96rem;
+        }
+        .policy-section ul li {
+            margin-bottom: 8px;
+        }
+        .policy-section strong { color: var(--text); }
+        .policy-contact-box {
+            background: var(--surface-2);
+            border: 1px solid var(--border);
+            border-left: 4px solid var(--blue);
+            border-radius: 12px;
+            padding: 18px 20px;
+            margin-top: 12px;
+        }
+        .policy-contact-box a { color: var(--blue); font-weight: 700; text-decoration: underline; }
+
+        /* --- Unified Footer (With Site Logo) --- */
+        .footer { background: var(--footer-bg); color: #A1A1AA; padding: 56px 0 26px; margin-top: 40px; border-top: 3px solid var(--blue); }
+        .footer-grid { display: grid; grid-template-columns: 1.5fr 1fr 1fr 1fr; gap: 30px; }
+        .footer-logo { display: inline-block; background: #FFFFFF; padding: 6px 12px; border-radius: 10px; margin-bottom: 14px; }
+        .footer-logo img { height: 40px; width: auto; }
+        .footer-affiliate-box {
+            margin-top: 12px; padding: 10px 12px; border-radius: 10px;
+            background: rgba(255,255,255,0.05); border: 1px solid #27272A; font-size: 0.82rem; color: #D4D4D8;
+        }
+        .footer h4 { color: #FFFFFF; font-size: 1.05rem; margin-bottom: 14px; }
+        .footer ul { list-style: none; }
+        .footer ul li { margin-bottom: 8px; }
+        .footer ul li a { font-size: 0.92rem; transition: 0.2s; }
+        .footer ul li a:hover { color: var(--blue); padding-left: 4px; }
+        .footer-bottom { text-align: center; margin-top: 38px; padding-top: 20px; border-top: 1px solid #27272A; font-size: 0.85rem; }
+
+        /* --- Floating WhatsApp CTA --- */
+        .wa-float {
+            position: fixed; bottom: 24px; left: 22px; z-index: 999;
+            background: var(--green); color: #FFFFFF; border-radius: 50px;
+            padding: 11px 18px 11px 14px; display: flex; align-items: center; gap: 9px;
+            font-weight: 700; font-size: 14px; border: 2px solid #FFFFFF;
+            box-shadow: 0 10px 25px rgba(22, 163, 74, 0.45);
+            animation: waPulse 2.2s infinite;
+        }
+        .wa-float:hover { background: var(--green-dark); transform: translateY(-3px); }
+        @keyframes waPulse {
+            0% { box-shadow: 0 0 0 0 rgba(22, 163, 74, 0.65); }
+            70% { box-shadow: 0 0 0 14px rgba(22, 163, 74, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(22, 163, 74, 0); }
+        }
+
+        /* --- Responsive --- */
+        @media (max-width: 1100px) { .nav-links { display: none; } .hamburger { display: inline-flex; } }
+        @media (max-width: 900px) { .footer-grid { grid-template-columns: 1fr 1fr; } }
+        @media (max-width: 600px) {
+            .nav-logo img { height: 31px; } .nav-logo { padding: 3px 7px; }
+            .policy-card { padding: 24px 18px; }
+            .footer-grid { grid-template-columns: 1fr; }
+            .wa-float span { display: none; }
+            .wa-float { padding: 13px; border-radius: 50%; bottom: 18px; left: 16px; }
         }
     </style>
 </head>
 <body>
-<!-- Navbar -->
-    <div class="navbar">
-        <div class="nav-links">
-            <a href="index.html">Home</a>
-            <a href="courses.html">Academic Program 2025</a>
-<a href="Panel.html">Teacher Panel</a>
-            <a href="about.html">About</a>
-            <a href="Contact.html">Contact</a>
-<a href="Policy.html">Privacy policy</a>
-        </div>
-        <div class="menu-icon" onclick="toggleMenu()">
-            <div></div>
-            <div></div>
-            <div></div>
-        </div>
+
+    <div class="top-bar">
+        <span>অফিশিয়াল অ্যাফিলিয়েট পার্টনার</span> Rakib's Classroom × ACS একাডেমিক প্রোগ্রাম ২০২৭-এ আমাদের লিংকে ভর্তি হলে থাকছে <strong>সর্বোচ্চ ডিসকাউন্ট (SAVE)</strong>!
     </div>
 
-    <!-- Sidebar Menu (Mobile) -->
-    <div class="side-menu" id="sideMenu">
-        <span class="close-btn" onclick="toggleMenu()">✖</span>
-        <a href="index.html">Home</a>
-        <a href="courses.html">Academic Program 2025</a>
-<a href="Panel.html">Teacher Panel</a>
-<a href="about.html">About</a>
-            <a
-        <a href="Contact.html">Contact</a>
-<a href="Policy.html">Privacy policy</a>
-    </div>
+    <div class="overlay" id="menuOverlay" onclick="toggleMenu()"></div>
+
+    <!-- Unified Header (Same Across All Pages) -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="nav-logo" aria-label="Home">
+                <img src="acs-rakib'sclassroom.webp" alt="ACS Affiliate Partner" width="175" height="40">
+            </a>
+
+            <nav class="nav-links" aria-label="Main Navigation">
+                <a href="index.html">Home</a>
+                <div class="dropdown">
+                    <a href="courses.html" class="dropbtn">Academic Program ▾</a>
+                    <div class="dropdown-content">
+                        <a href="courses.html">All Courses <span>›</span></a>
+                        <a href="class6.html">Class 6 <span>›</span></a>
+                        <a href="class7.html">Class 7 <span>›</span></a>
+                        <a href="class8.html">Class 8 <span>›</span></a>
+                        <a href="class9.html">Class 9 / SSC 29 <span>›</span></a>
+                        <a href="class10.html">Class 10 / SSC 28 <span>›</span></a>
+                    </div>
+                </div>
+                <a href="ssc27.html" class="nav-badge-hot">FRB / SSC 27</a>
+                <a href="hsc28.html">HSC 28</a>
+                <a href="installment.html" class="nav-installment">Installment (কিস্তি)</a>
+                <a href="Panel.html">Teacher Panel</a>
+                <a href="Contact.html">Contact</a>
+                <a href="about.html">About Us</a>
+            </nav>
+
+            <div class="nav-right">
+                <button class="icon-btn" id="themeToggle" aria-label="Dark Light Mode">🌙</button>
+                <button class="icon-btn hamburger" onclick="toggleMenu()" aria-label="Open Menu">☰</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Sidebar -->
+    <aside class="sidebar" id="sideMenu">
+        <div class="sidebar-head">
+            <img src="acs-rakib'sclassroom.webp" alt="Logo" style="height:30px; background:#fff; padding:2px 6px; border-radius:6px;">
+            <button class="icon-btn" onclick="toggleMenu()" aria-label="Close">✕</button>
+        </div>
+        <nav class="sidebar-nav">
+            <a href="index.html">Home</a>
+            <a href="#" id="mobileAccBtn">Academic Program <span>▾</span></a>
+            <div class="acc-mobile-body" id="mobileAccBody" style="max-height: 0;">
+                <a href="courses.html">All Courses</a>
+                <a href="class6.html">Class 6</a>
+                <a href="class7.html">Class 7</a>
+                <a href="class8.html">Class 8</a>
+                <a href="class9.html">Class 9 / SSC 29</a>
+                <a href="class10.html">Class 10 / SSC 28</a>
+            </div>
+            <a href="ssc27.html">FRB (SSC 27)</a>
+            <a href="hsc28.html">HSC 28</a>
+            <a href="installment.html" style="background:var(--blue-soft); color:var(--blue);">Installment (কিস্তি)</a>
+            <a href="Panel.html">Teacher Panel</a>
+            <a href="Contact.html">Contact</a>
+            <a href="about.html">About Us</a>
+        </nav>
+    </aside>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container">
+                <div class="hero-tag"><span class="dot"></span> Last Updated: January 2027</div>
+                <h1>Privacy <span>Policy</span></h1>
+                <p class="hero-sub">ACS Future School & Rakib's Classroom Official Affiliate Partner — আপনার তথ্যের নিরাপত্তা ও গোপনীয়তা আমাদের সর্বোচ্চ অগ্রাধিকার।</p>
+            </div>
+        </section>
+
+        <!-- Main Privacy Policy Content -->
+        <section class="section container">
+            <article class="policy-card">
+                <img src="Privacy-Policy.jpg" alt="Privacy Policy Banner" class="policy-banner" loading="lazy" onerror="this.style.display='none'">
+
+                <div class="policy-section">
+                    <h2>1. Privacy Policy Overview</h2>
+                    <p>At <strong>ACS Future School & Rakib's Classroom Affiliate Portal</strong> (acs-courses.github.io), we prioritize the privacy of our visitors and users. This Privacy Policy outlines how we collect, use, store, and protect your personal information when you visit our website or use our services. By using this website, you consent to the practices described in this policy.</p>
+                </div>
+
+                <div class="policy-section">
+                    <h2>2. Information We Collect</h2>
+                    <p>We collect various types of information to improve our services and enhance your experience:</p>
+                    <ul>
+                        <li><strong>Personal Information:</strong> Information you provide directly, such as your name, email address, or contact details when contacting us via email or WhatsApp.</li>
+                        <li><strong>Non-Personal Information:</strong> Data about your browser, device type, IP address, and browsing activities on our site collected through cookies and similar technologies.</li>
+                    </ul>
+                </div>
+
+                <div class="policy-section">
+                    <h2>3. How We Collect Your Information</h2>
+                    <ul>
+                        <li><strong>Direct Communication & Forms:</strong> When you reach out to us via contact forms, email, or WhatsApp for admission guidance or installment support.</li>
+                        <li><strong>Cookies & Tracking Technologies:</strong> We use cookies and analytics tools to understand browsing behavior and remember preferences (such as Light/Dark theme).</li>
+                    </ul>
+                </div>
+
+                <div class="policy-section">
+                    <h2>4. Why We Collect Your Information</h2>
+                    <ul>
+                        <li>To provide verified promo codes, affiliate discount links, and updates on ACS Future School & Rakib's Classroom courses.</li>
+                        <li>To enhance the functionality of our website and improve the overall user experience.</li>
+                        <li>To respond to your queries regarding course enrollment and installment plans.</li>
+                    </ul>
+                </div>
+
+                <div class="policy-section">
+                    <h2>5. Cookies and Tracking Technologies</h2>
+                    <p>We use cookies and local storage to analyze website traffic and remember your display settings. You can manage or disable cookies through your browser settings at any time; however, disabling them may affect certain site preferences.</p>
+                </div>
+
+                <div class="policy-section">
+                    <h2>6. How We Protect Your Information</h2>
+                    <p>We take industry-standard measures to safeguard your information, including HTTPS encryption during transmission and regular monitoring. While we strive to protect your data, no method of transmission over the internet is 100% secure.</p>
+                </div>
+
+                <div class="policy-section">
+                    <h2>7. Sharing Your Information</h2>
+                    <p>We respect your privacy and never sell your personal information to third parties. Information may only be shared when required by law or with trusted hosting/analytics service providers bound by confidentiality.</p>
+                </div>
+
+                <div class="policy-section">
+                    <h2>8. Affiliate Disclosure</h2>
+                    <p>As an official affiliate partner website, we may earn a commission from qualifying enrollments made through the discount links shared on our platform. Rest assured, this does <strong>not</strong> increase the price you pay—instead, our links ensure you receive the maximum available discount.</p>
+                </div>
+
+                <div class="policy-section">
+                    <h2>9. Your Rights</h2>
+                    <ul>
+                        <li><strong>Access:</strong> You have the right to request and review any personal data we hold about you.</li>
+                        <li><strong>Correction or Deletion:</strong> You may request corrections to inaccurate data or request deletion of your information.</li>
+                        <li><strong>Opt-Out:</strong> You can opt out of receiving updates or communications at any time by contacting us directly.</li>
+                    </ul>
+                </div>
+
+                <div class="policy-section">
+                    <h2>10. Changes to This Privacy Policy</h2>
+                    <p>We may update this Privacy Policy periodically to reflect changes in our practices or legal requirements. Any updates will be posted on this page with a revised "Last Updated" date.</p>
+                </div>
+
+                <div class="policy-section">
+                    <h2>11. Contact Us</h2>
+                    <p>If you have any questions or concerns regarding this Privacy Policy, please reach out to us:</p>
+                    <div class="policy-contact-box">
+                        <ul style="margin: 0 0 0 18px;">
+                            <li><strong>Email:</strong> <a href="mailto:afsaffiliate@gmail.com">afsaffiliate@gmail.com</a></li>
+                            <li><strong>Phone / WhatsApp:</strong> <a href="https://wa.me/8801778682815" target="_blank" rel="noopener">+880 1778-682815</a></li>
+                            <li><strong>Address:</strong> Chattogram, Bangladesh</li>
+                        </ul>
+                    </div>
+                </div>
+            </article>
+        </section>
+    </main>
+
+    <!-- Unified Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div>
+                <a href="index.html" class="footer-logo">
+                    <img src="acs-rakib'sclassroom.webp" alt="ACS & Rakib's Classroom Logo" loading="lazy" width="165" height="40">
+                </a>
+                <p style="font-size:0.9rem; line-height:1.65;">Rakib's Classroom ও ACS Future School-এর অফিশিয়াল যৌথ অ্যাফিলিয়েট পার্টনার। সঠিক গাইডলাইন ও বিশেষ ডিসকাউন্টে ভর্তি হওয়ার বিশ্বস্ত মাধ্যম।</p>
+                <div class="footer-affiliate-box">
+                    <strong>অ্যাফিলিয়েট ডিসক্লেইমার:</strong> এটি একটি অনুমোদিত অ্যাফিলিয়েট পার্টনার ওয়েবসাইট।
+                </div>
+            </div>
+            <div>
+                <h4>একাডেমিক প্রোগ্রাম ২০২৭</h4>
+                <ul>
+                    <li><a href="class6.html">ষষ্ঠ শ্রেণি একাডেমিক</a></li>
+                    <li><a href="class7.html">সপ্তম শ্রেণি একাডেমিক</a></li>
+                    <li><a href="class8.html">অষ্টম শ্রেণি একাডেমিক</a></li>
+                    <li><a href="class9.html">নবম শ্রেণি / SSC 29</a></li>
+                    <li><a href="class10.html">দশম শ্রেণি / SSC 28</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>স্পেশাল ব্যাচ ও লিংক</h4>
+                <ul>
+                    <li><a href="ssc27.html">SSC 27 Master & FRB</a></li>
+                    <li><a href="hsc28.html">HSC 28 Academic Batch</a></li>
+                    <li><a href="courses.html">সকল কোর্স দেখুন</a></li>
+                    <li><a href="installment.html" style="color:#60A5FA; font-weight:700;">কিস্তিতে ভর্তি (Installment)</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>সাপোর্ট ও যোগাযোগ</h4>
+                <ul>
+                    <li><a href="Panel.html">শিক্ষক প্যানেল</a></li>
+                    <li><a href="about.html">আমাদের সম্পর্কে</a></li>
+                    <li><a href="Contact.html">যোগাযোগ করুন</a></li>
+                    <li><a href="Policy.html" style="color:#FFFFFF; font-weight:700;">প্রাইভেসি পলিসি</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; 2027 Rakib's Classroom × ACS Official Affiliate Partner. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp CTA -->
+    <a href="https://wa.me/8801778682815" class="wa-float" target="_blank" rel="noopener" aria-label="WhatsApp Support">
+        <svg width="22" height="22" fill="currentColor" viewBox="0 0 16 16"><path d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.933 7.933 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.898 7.898 0 0 0 13.6 2.326zM7.994 14.521a6.575 6.575 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.557 6.557 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592zm3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.729.729 0 0 0-.529.247c-.182.198-.691.677-.691 1.654s.71 1.916.81 2.049c.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943s-.182-.15-.38-.25z"/></svg>
+        <span>ভর্তির সাহায্যে মেসেজ দিন</span>
+    </a>
 
     <script>
+        /* Theme Toggle & Mobile Menu */
+        const themeBtn = document.getElementById('themeToggle');
+        const setIcon = (t) => themeBtn.textContent = t === 'dark' ? '☀️' : '🌙';
+        setIcon(document.documentElement.getAttribute('data-theme'));
+        themeBtn.onclick = () => {
+            const next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+            document.documentElement.setAttribute('data-theme', next);
+            localStorage.setItem('theme', next);
+            setIcon(next);
+        };
+
         function toggleMenu() {
-            var menu = document.getElementById("sideMenu");
-            menu.classList.toggle("active");
+            document.getElementById('sideMenu').classList.toggle('active');
+            document.getElementById('menuOverlay').classList.toggle('active');
         }
+        document.getElementById('mobileAccBtn').onclick = (e) => {
+            e.preventDefault();
+            const body = document.getElementById('mobileAccBody');
+            body.style.maxHeight = body.style.maxHeight ? null : body.scrollHeight + 'px';
+        };
     </script>
 
-    <div class="container">
-        <!-- লোগো -->
-        <div class="logo">
-            <img src="ACS_Future_School_Promo_Codes_Mobile (1).webp" Width="200" height="auto" alt="Logo">
-        </div>
-
-        <!-- উপরের ইমেজ -->
-        <img src="Privacy-Policy.jpg" alt="Header Image" class="header-image">
-
-        <!-- প্রাইভেসি পলিসি -->
-        <h2>Privacy Policy – ACS Future School Promo Codes</h2>
-        <p>At AFS Promo Codes, we prioritize the privacy of our visitors and users. This Privacy Policy outlines how we collect, use, store, and protect your personal information when you visit our website or use our services. By using ACSPromoCode.com, you consent to the practices described in this policy.</p>
-
-        <h2> Information We Collect</h2>
-        <p>We collect various types of information to improve our services and enhance your experience on ACS Future School (AFS) Promo Codes. The types of information we collect include:
-
-Personal Information: Information you provide directly, such as your name, email address, or contact details when subscribing to our newsletter or contacting us.
-Non-Personal Information: Includes data about your browser, device type, IP address, and browsing activities on our site. This data is collected through cookies and similar technologies.</p>
-
-        <h2>How We Collect Your Information</h2>
-        <p>We collect information in the following ways:
-
-Forms: When you fill out contact or subscription forms on our website, we gather personal information such as your name and email.
-Cookies and Tracking Technologies: We use cookies and other tracking technologies to collect non-personal data such as browsing behavior and website interactions to improve your user experience.</p>
-
-        <h2> Why We Collect Your Information</h2>
-        <p>The information we collect is used for various purposes, including:
-
-To provide promo codes and updates on ACS Future School courses.
-To enhance the functionality of our website and improve the overall user experience.
-To send promotional emails or updates if you choose to opt in</p>
-
-        <h2> Cookies and Tracking Technologies</h2>
-        <p>ACSPromoCode.com uses cookies to:
-
-Analyze website traffic and user behavior to understand how visitors interact with our site.
-Enhance your browsing experience by remembering your preferences and settings.
-You can manage or disable cookies through your browser settings. However, please note that disabling cookies may impact certain functionalities of our site</p>
-
-        <h2> How We Protect Your Information</h2>
-        <p>We take industry-standard measures to safeguard your personal information, including:
-
-Encryption of sensitive data during transmission.
-Regular monitoring to identify and address potential security vulnerabilities.
-Despite our best efforts to protect your data, no method of transmission over the internet is completely secure. Therefore, while we strive to maintain high security, we cannot guarantee 100% protection.</p>
-
-        <h2>Sharing Your Information</h2>
-        <p>We respect your privacy and do not sell or share your personal information with third parties, except in the following cases:
-
-When required by law or to comply with legal processes.
-To trusted service providers who help us operate the website, such as hosting services. These providers are bound by strict confidentiality agreements.</p>
-
-        <h2> Affiliate Disclosure</h2>
-        <p>As an affiliate website, ACS Future School Promo Codes may earn commissions from qualifying purchases made through promo codes or links shared on our platform. Rest assured, this does not affect the price you pay or the integrity of the promotions we provide.</p>
-
-        <h2>Your Rights</h2>
-        <p>As a user of  AFS PROMO CODES, you have the following rights:
-<ul style="Square">
-<li>Access: You have the right to request and review the personal data we hold about you.</li>
-<li>Correction or Deletion: You may request corrections to any inaccurate data or request deletion of your information.</li>
-<li>Opt-Out: You can opt out of receiving promotional emails at any time by following the unsubscribe instructions in the emails or contacting us directly.</p>
-
-        <h2>Changes to This Privacy Policy</h2>
-        <p>We may update this Privacy Policy periodically to reflect changes in our practices or legal requirements. The updated policy will be posted on this page, along with the revised “Last Updated” date. We encourage you to review this policy periodically to stay informed about how we protect your information.</p>
-
-        <h2> Contact Us</h2>
-        <p>If you have any questions or concerns regarding this Privacy Policy or how we handle your personal data, please feel free to reach out to us at:
-<ul style="Square">
-<li>Email: afsaffiliate@gmail.com</li>
-<li>Number: 01778682815(Also available On Whatsapp)</li>
-<li>Address: Chattogram, Bangladesh
-Thank you for trusting ACS Future School (AFS) Discount with your privacy!</li></p>
-
-        <!-- ফুটার -->
-        <div class="footer">
-            <a href="#">About</a> | <a href="Contact.html">Contact</a>
-        </div>
-    </div>
-
+    <!-- Deferred Tawk.to & Popup Ad -->
+    <script>
+        window.addEventListener('load', function() {
+            setTimeout(function() {
+                var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
+                var s1=document.createElement("script"), s0=document.getElementsByTagName("script")[0];
+                s1.async=true;
+                s1.src='https://embed.tawk.to/67cddb45f53b02190c2ae1e4/1ilu21255';
+                s1.charset='UTF-8';
+                s1.setAttribute('crossorigin','*');
+                s0.parentNode.insertBefore(s1,s0);
+            }, 2500);
+        });
+    </script>
+    <script src="popup-ad.js" defer></script>
 </body>
 </html>
