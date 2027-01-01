@@ -1,296 +1,599 @@
 <!DOCTYPE html>
-<html lang="bn">
+<html lang="bn" data-theme="light">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="title" content="ACS Future School teacher panel||ACS Teachers">
-<meta name="description" content="ACS Future School-এর শিক্ষকরা বুয়েট, ঢাকা বিশ্ববিদ্যালয়সহ দেশের শীর্ষস্থানীয় প্রতিষ্ঠান থেকে উচ্চশিক্ষাপ্রাপ্ত ও অভিজ্ঞ। The best teacher panel of acs💥">
-    <title>আমাদের টিচার</title>
-<style>
-        /* General Styles */
-        body {
-            margin: 0;
-            font-family: Arial, sans-serif;
-        }
+    <!-- SEO Meta Tags (Preserved & Optimized) -->
+    <title>আমাদের টিচার | ACS Future School Teacher Panel</title>
+    <meta name="title" content="ACS Future School teacher panel || ACS Teachers">
+    <meta name="description" content="ACS Future School-এর শিক্ষকরা বুয়েট, ঢাকা বিশ্ববিদ্যালয়সহ দেশের শীর্ষস্থানীয় প্রতিষ্ঠান থেকে উচ্চশিক্ষাপ্রাপ্ত ও অভিজ্ঞ। The best teacher panel of ACS.">
+    <meta name="keywords" content="ACS Future School teacher panel, ACS teachers, Rakib's Classroom teachers, Kazi Rakibul Hasan, BUET teachers, DU teachers">
+    <meta name="author" content="ACS Future School Affiliate">
 
-        /* Navbar */
-        .navbar {
-            background-color: #333;
-            padding: 0px 0px;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            position: fixed;
-            width: 100%;
-            top: 0;
-            left: 0;
-            z-index: 1000;
-        }
+    <meta property="og:title" content="ACS Future School Teacher Panel | দেশসেরা শিক্ষক প্যানেল">
+    <meta property="og:description" content="বুয়েট, ঢাকা বিশ্ববিদ্যালয় ও মেডিকেল কলেজের অভিজ্ঞ শিক্ষকদের নিয়ে গঠিত ACS Future School ও Rakib's Classroom-এর শিক্ষক প্যানেল।">
+    <meta property="og:url" content="https://acs-courses.github.io/Panel.html">
+    <meta property="og:type" content="website">
+    <link rel="canonical" href="https://acs-courses.github.io/Panel.html" />
 
-        .navbar h2 {
-            color: white;
-            margin: 0;
-        }
+    <!-- Favicons -->
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon">
 
-        /* Desktop Menu */
-        .nav-links {
-            display: flex;
-        }
+    <!-- Fast Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-        .nav-links a {
-            color: white;
-            text-decoration: none;
-            padding: 12px 20px;
-            font-size: 18px;
-        }
-
-        .nav-links a:hover {
-            background-color: #575757;
-            border-radius: 5px;
-        }
-
-        /* Hamburger Icon (Shifted to the Left) */
-        .menu-icon {
-            display: none;
-            position: absolute;
-            top: 10px;
-            left: 20px;
-            cursor: pointer;
-        }
-
-        .menu-icon div {
-            width: 30px;
-            height: 4px;
-            background-color: white;
-            margin: 5px 0;
-        }
-
-        /* Sidebar Menu (Mobile) */
-        .side-menu {
-            position: fixed;
-            top: 0;
-            left: -250px; /* Hidden by default */
-            width: 250px;
-            height: 100%;
-            background-color: #333;
-            padding-top: 60px;
-            transition: left 0.4s;
-            z-index: 999;
-        }
-
-        .side-menu a {
-            display: block;
-            color: white;
-            text-decoration: none;
-            padding: 15px 20px;
-            font-size: 18px;
-        }
-
-        .side-menu a:hover {
-            background-color: #575757;
-        }
-
-        /* Close Button */
-        .close-btn {
-            position: absolute;
-            top: 10px;
-            right: 15px;
-            font-size: 24px;
-            color: white;
-            cursor: pointer;
-        }
-
-        /* Show Menu */
-        .side-menu.active {
-            left: 0;
-        }
-
-        /* Responsive for Mobile */
-        @media (max-width: 767px) {
-            .nav-links {
-                display: none;
-            }
-            .menu-icon {
-                display: block;
-            }
-        }
-    </style>
-</head>
-<body>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 0;
-            padding: 0;
-            background-color: #f9f9f9;
-            text-align: center;
-        }
-
-        header {
-            background-color: #007BFF;
-            color: white;
-            padding: 20px;
-            font-size: 24px;
-        }
-
-        .teacher-container {
-            display: flex;
-            justify-content: center;
-            flex-wrap: wrap;
-            padding: 20px;
-        }
-
-        .teacher-card {
-            background: white;
-            border-radius: 10px;
-            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
-            margin: 15px;
-            padding: 15px;
-            text-align: center;
-            width: 250px;
-            transition: transform 0.3s;
-        }
-
-        .teacher-card:hover {
-            transform: scale(1.05);
-        }
-
-        .teacher-card img {
-            width: 100%;
-            height: auto;
-            border-radius: 10px;
-        }
-
-        h2 {
-            margin: 10px 0;
-            font-size: 18px;
-        }
-
-        p {
-            font-size: 14px;
-            color: #555;
-        }
-    </style>
-</head>
-<body>
-<!-- Navbar -->
-    <div class="navbar">
-        <div class="nav-links">
-            <a href="index.html">Home</a>
-            <a href="courses.html">Academic Program 2025</a>
-<a href="Panel.html">Teacher Panel</a>
-            <a href="about.html">About</a>
-            <a href="Contact.html">Contact</a>
-<a href="Policy.html">Privacy policy</a>
-        </div>
-        <div class="menu-icon" onclick="toggleMenu()">
-            <div></div>
-            <div></div>
-            <div></div>
-        </div>
-    </div>
-
-    <!-- Sidebar Menu (Mobile) -->
-    <div class="side-menu" id="sideMenu">
-        <span class="close-btn" onclick="toggleMenu()">✖</span>
-        <a href="index.html">Home</a>
-        <a href="courses.html">Academic Program 2025</a>
-<a href="Panel.html">Teacher Panel</a>
-<a href="about.html">About</a>
-            <a
-        <a href="Contact.html">Contact</a>
-<a href="Policy.html">Privacy policy</a>
-    </div>
-
+    <!-- Prevent Theme Flash -->
     <script>
-        function toggleMenu() {
-            var menu = document.getElementById("sideMenu");
-            menu.classList.toggle("active");
-        }
+        (function() {
+            const saved = localStorage.getItem('theme') || 'light';
+            document.documentElement.setAttribute('data-theme', saved);
+        })();
     </script>
-    <header>
-        <h2><b>The teacher panel of</b>
-<img src="Picsart_24-12-27_21-24-11-024.webp" width="50 px" height="auto" alt="ACS Future School"> </h2>
+
+    <style>
+        /* --- Unified Blue, White & Black Theme (Same Across All Pages) --- */
+        :root {
+            --bg: #FFFFFF;
+            --surface: #FFFFFF;
+            --surface-2: #F4F6FA;
+            --text: #09090B;
+            --text-muted: #52525B;
+            --border: #E4E4E7;
+            --blue: #2563EB;
+            --blue-dark: #1D4ED8;
+            --blue-soft: rgba(37, 99, 235, 0.08);
+            --green: #16A34A;
+            --green-dark: #15803D;
+            --black: #09090B;
+            --nav-bg: rgba(255, 255, 255, 0.92);
+            --footer-bg: #09090B;
+            --shadow-sm: 0 2px 10px rgba(9, 9, 11, 0.05);
+            --shadow-md: 0 12px 28px rgba(9, 9, 11, 0.09);
+            --radius: 14px;
+        }
+
+        [data-theme="dark"] {
+            --bg: #09090B;
+            --surface: #111114;
+            --surface-2: #18181B;
+            --text: #FFFFFF;
+            --text-muted: #A1A1AA;
+            --border: #27272A;
+            --blue: #3B82F6;
+            --blue-dark: #2563EB;
+            --blue-soft: rgba(59, 130, 246, 0.15);
+            --black: #000000;
+            --nav-bg: rgba(9, 9, 11, 0.92);
+            --footer-bg: #000000;
+            --shadow-sm: 0 2px 12px rgba(0, 0, 0, 0.4);
+            --shadow-md: 0 14px 32px rgba(0, 0, 0, 0.55);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        body {
+            font-family: 'Hind Siliguri', system-ui, -apple-system, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+            overflow-x: hidden;
+            transition: background 0.25s ease, color 0.25s ease;
+        }
+        a { text-decoration: none; color: inherit; }
+        img { max-width: 100%; display: block; }
+        .container { max-width: 1220px; margin: 0 auto; padding: 0 16px; }
+
+        /* --- Top Affiliate Bar --- */
+        .top-bar {
+            background: var(--black);
+            color: #FFFFFF;
+            text-align: center;
+            padding: 8px 12px;
+            font-size: 13px;
+            border-bottom: 1px solid #27272A;
+        }
+        .top-bar span {
+            background: var(--blue);
+            color: #FFFFFF;
+            font-weight: 700;
+            padding: 2px 9px;
+            border-radius: 20px;
+            font-size: 11.5px;
+            margin-right: 6px;
+        }
+
+        /* --- Unified Sticky Header --- */
+        .navbar {
+            position: sticky; top: 0; z-index: 1000;
+            background: var(--nav-bg);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border-bottom: 1px solid var(--border);
+            padding: 10px 0;
+        }
+        .nav-container { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+        .nav-logo {
+            display: inline-flex; align-items: center;
+            background: #FFFFFF; padding: 4px 10px; border-radius: 10px;
+            border: 1px solid var(--border); flex-shrink: 0;
+        }
+        .nav-logo img { height: 40px; width: auto; object-fit: contain; }
+
+        .nav-links { display: flex; align-items: center; gap: 3px; }
+        .nav-links > a, .dropdown > .dropbtn {
+            padding: 7px 10px; border-radius: 8px; font-size: 14px; font-weight: 600;
+            color: var(--text); white-space: nowrap; transition: 0.2s;
+            display: inline-flex; align-items: center; gap: 4px;
+        }
+        .nav-links > a:hover, .dropdown:hover > .dropbtn, .nav-links > a.active {
+            background: var(--blue-soft); color: var(--blue);
+        }
+        .nav-badge-hot { border: 1px solid var(--blue); color: var(--blue) !important; }
+        .nav-badge-hot:hover { background: var(--blue) !important; color: #FFFFFF !important; }
+        .nav-installment { background: var(--blue); color: #FFFFFF !important; }
+        .nav-installment:hover { background: var(--blue-dark) !important; color: #FFFFFF !important; }
+
+        .dropdown { position: relative; }
+        .dropdown-content {
+            position: absolute; top: calc(100% + 8px); left: 0; min-width: 175px;
+            background: var(--surface); border: 1px solid var(--border);
+            border-radius: 12px; padding: 6px; box-shadow: var(--shadow-md);
+            opacity: 0; visibility: hidden; transform: translateY(8px); transition: 0.2s; z-index: 100;
+        }
+        .dropdown:hover .dropdown-content { opacity: 1; visibility: visible; transform: translateY(0); }
+        .dropdown-content a {
+            display: flex; justify-content: space-between; padding: 8px 12px;
+            border-radius: 8px; font-size: 13.5px; font-weight: 500;
+        }
+        .dropdown-content a:hover { background: var(--blue-soft); color: var(--blue); }
+
+        .nav-right { display: flex; align-items: center; gap: 8px; }
+        .icon-btn {
+            width: 38px; height: 38px; border-radius: 10px; border: 1px solid var(--border);
+            background: var(--surface); color: var(--text);
+            display: inline-flex; align-items: center; justify-content: center;
+            cursor: pointer; font-size: 17px; transition: 0.2s;
+        }
+        .icon-btn:hover { border-color: var(--blue); color: var(--blue); }
+        .hamburger { display: none; }
+
+        /* --- Mobile Sidebar --- */
+        .overlay {
+            position: fixed; inset: 0; background: rgba(0,0,0,0.6);
+            z-index: 1001; opacity: 0; visibility: hidden; transition: 0.25s;
+        }
+        .overlay.active { opacity: 1; visibility: visible; }
+        .sidebar {
+            position: fixed; top: 0; right: -310px; width: 290px; height: 100vh;
+            background: var(--surface); border-left: 1px solid var(--border);
+            z-index: 1002; padding: 18px; transition: right 0.3s ease;
+            display: flex; flex-direction: column; overflow-y: auto;
+        }
+        .sidebar.active { right: 0; }
+        .sidebar-head {
+            display: flex; justify-content: space-between; align-items: center;
+            padding-bottom: 14px; margin-bottom: 14px; border-bottom: 1px solid var(--border);
+        }
+        .sidebar-nav a {
+            display: flex; justify-content: space-between; align-items: center;
+            padding: 11px 12px; border-radius: 9px; font-weight: 600; font-size: 15px; margin-bottom: 4px;
+        }
+        .sidebar-nav a:hover, .sidebar-nav a.active-link { background: var(--blue-soft); color: var(--blue); }
+        .acc-mobile-body {
+            max-height: 0; overflow: hidden; transition: max-height 0.3s ease;
+            background: var(--surface-2); border-radius: 9px; margin-bottom: 6px;
+        }
+        .acc-mobile-body a { padding: 9px 14px 9px 26px; font-size: 14px; font-weight: 500; }
+
+        /* --- Hero Section --- */
+        .hero {
+            padding: 38px 0 40px; text-align: center;
+            background: radial-gradient(circle at 50% 0%, var(--blue-soft), transparent 60%);
+            border-bottom: 1px solid var(--border);
+        }
+        .hero-tag {
+            display: inline-flex; align-items: center; gap: 7px;
+            background: var(--surface); color: var(--blue); border: 1px solid var(--border);
+            padding: 5px 16px; border-radius: 50px; font-size: 13px; font-weight: 700; margin-bottom: 12px;
+        }
+        .hero-tag .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--green); }
+        .hero h1 { font-size: clamp(1.75rem, 4.2vw, 2.75rem); font-weight: 700; line-height: 1.25; margin-bottom: 10px; }
+        .hero h1 span { color: var(--blue); }
+        .hero-sub { color: var(--text-muted); font-size: clamp(0.95rem, 2vw, 1.06rem); max-width: 700px; margin: 0 auto; }
+
+        /* --- Section & Filter Tabs --- */
+        .section { padding: 48px 0; }
+        .filter-tabs { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-bottom: 30px; }
+        .filter-btn {
+            padding: 8px 18px; border-radius: 50px; border: 1px solid var(--border);
+            background: var(--surface); color: var(--text); font-family: inherit;
+            font-size: 13.5px; font-weight: 600; cursor: pointer; transition: 0.2s;
+        }
+        .filter-btn.active, .filter-btn:hover { background: var(--blue); color: #FFFFFF; border-color: var(--blue); }
+
+        /* --- Premium Teacher Grid --- */
+        .teacher-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(255px, 1fr));
+            gap: 22px;
+        }
+        .teacher-card {
+            background: var(--black);
+            color: #FFFFFF;
+            border-radius: 18px;
+            overflow: hidden;
+            border: 1px solid #27272A;
+            box-shadow: var(--shadow-md);
+            transition: transform 0.25s ease, border-color 0.25s ease;
+            display: flex;
+            flex-direction: column;
+        }
+        .teacher-card:hover {
+            transform: translateY(-6px);
+            border-color: var(--blue);
+        }
+        .teacher-photo {
+            height: 270px;
+            position: relative;
+            overflow: hidden;
+            background: linear-gradient(160deg, #1E3A8A, #09090B);
+        }
+        .teacher-photo img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: top;
+            transition: transform 0.35s ease;
+        }
+        .teacher-card:hover .teacher-photo img { transform: scale(1.05); }
+        .teacher-photo::after {
+            content: '';
+            position: absolute;
+            inset: auto 0 0 0;
+            height: 85px;
+            background: linear-gradient(transparent, #09090B);
+        }
+        .teacher-info {
+            padding: 14px 18px 20px;
+            position: relative;
+            margin-top: -18px;
+            z-index: 2;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+        }
+        .teacher-subject {
+            display: inline-block;
+            font-size: 11.5px;
+            font-weight: 700;
+            color: #FFFFFF;
+            background: var(--blue);
+            padding: 3px 11px;
+            border-radius: 20px;
+            margin-bottom: 8px;
+        }
+        .teacher-info h2 {
+            font-size: 1.12rem;
+            font-weight: 700;
+            color: #FFFFFF;
+            margin-bottom: 4px;
+            line-height: 1.3;
+        }
+        .teacher-info p {
+            font-size: 0.86rem;
+            color: #A1A1AA;
+        }
+
+        /* --- Bottom CTA Box --- */
+        .cta-banner {
+            background: var(--black);
+            color: #FFFFFF;
+            border: 1px solid #27272A;
+            border-radius: 22px;
+            padding: 40px 24px;
+            text-align: center;
+            margin-top: 20px;
+        }
+        .cta-banner h2 { font-size: clamp(1.4rem, 3vw, 2rem); margin-bottom: 8px; }
+        .cta-banner p { color: #A1A1AA; max-width: 620px; margin: 0 auto 24px; font-size: 0.96rem; }
+        .cta-row { display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; }
+        .btn-blue-pill {
+            background: var(--blue); color: #FFFFFF; padding: 12px 26px;
+            border-radius: 50px; font-weight: 700; font-size: 0.95rem; transition: 0.2s;
+        }
+        .btn-blue-pill:hover { background: var(--blue-dark); transform: translateY(-2px); }
+        .btn-wa-green {
+            background: var(--green); color: #FFFFFF; padding: 12px 26px;
+            border-radius: 50px; font-weight: 700; font-size: 0.95rem; transition: 0.2s;
+        }
+        .btn-wa-green:hover { background: var(--green-dark); transform: translateY(-2px); }
+
+        /* --- Unified Footer (With Site Logo) --- */
+        .footer { background: var(--footer-bg); color: #A1A1AA; padding: 56px 0 26px; margin-top: 40px; border-top: 3px solid var(--blue); }
+        .footer-grid { display: grid; grid-template-columns: 1.5fr 1fr 1fr 1fr; gap: 30px; }
+        .footer-logo { display: inline-block; background: #FFFFFF; padding: 6px 12px; border-radius: 10px; margin-bottom: 14px; }
+        .footer-logo img { height: 40px; width: auto; }
+        .footer-affiliate-box {
+            margin-top: 12px; padding: 10px 12px; border-radius: 10px;
+            background: rgba(255,255,255,0.05); border: 1px solid #27272A; font-size: 0.82rem; color: #D4D4D8;
+        }
+        .footer h4 { color: #FFFFFF; font-size: 1.05rem; margin-bottom: 14px; }
+        .footer ul { list-style: none; }
+        .footer ul li { margin-bottom: 8px; }
+        .footer ul li a { font-size: 0.92rem; transition: 0.2s; }
+        .footer ul li a:hover { color: var(--blue); padding-left: 4px; }
+        .footer-bottom { text-align: center; margin-top: 38px; padding-top: 20px; border-top: 1px solid #27272A; font-size: 0.85rem; }
+
+        /* --- Floating WhatsApp CTA --- */
+        .wa-float {
+            position: fixed; bottom: 24px; left: 22px; z-index: 999;
+            background: var(--green); color: #FFFFFF; border-radius: 50px;
+            padding: 11px 18px 11px 14px; display: flex; align-items: center; gap: 9px;
+            font-weight: 700; font-size: 14px; border: 2px solid #FFFFFF;
+            box-shadow: 0 10px 25px rgba(22, 163, 74, 0.45);
+            animation: waPulse 2.2s infinite;
+        }
+        .wa-float:hover { background: var(--green-dark); transform: translateY(-3px); }
+        @keyframes waPulse {
+            0% { box-shadow: 0 0 0 0 rgba(22, 163, 74, 0.65); }
+            70% { box-shadow: 0 0 0 14px rgba(22, 163, 74, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(22, 163, 74, 0); }
+        }
+
+        /* --- Responsive --- */
+        @media (max-width: 1100px) { .nav-links { display: none; } .hamburger { display: inline-flex; } }
+        @media (max-width: 900px) { .footer-grid { grid-template-columns: 1fr 1fr; } }
+        @media (max-width: 600px) {
+            .nav-logo img { height: 31px; } .nav-logo { padding: 3px 7px; }
+            .footer-grid { grid-template-columns: 1fr; }
+            .wa-float span { display: none; }
+            .wa-float { padding: 13px; border-radius: 50%; bottom: 18px; left: 16px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="top-bar">
+        <span>অফিশিয়াল অ্যাফিলিয়েট পার্টনার</span> দেশসেরা শিক্ষকদের সাথে ২০২৭ একাডেমিক প্রোগ্রামে ভর্তি হলে থাকছে <strong>সর্বোচ্চ ডিসকাউন্ট (SAVE)</strong>!
+    </div>
+
+    <div class="overlay" id="menuOverlay" onclick="toggleMenu()"></div>
+
+    <!-- Unified Header (Same Across All Pages) -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="nav-logo" aria-label="Home">
+                <img src="acs-rakib'sclassroom.webp" alt="ACS Affiliate Partner" width="175" height="40">
+            </a>
+
+            <nav class="nav-links" aria-label="Main Navigation">
+                <a href="index.html">Home</a>
+                <div class="dropdown">
+                    <a href="courses.html" class="dropbtn">Academic Program ▾</a>
+                    <div class="dropdown-content">
+                        <a href="courses.html">All Courses <span>›</span></a>
+                        <a href="class6.html">Class 6 <span>›</span></a>
+                        <a href="class7.html">Class 7 <span>›</span></a>
+                        <a href="class8.html">Class 8 <span>›</span></a>
+                        <a href="class9.html">Class 9 / SSC 29 <span>›</span></a>
+                        <a href="class10.html">Class 10 / SSC 28 <span>›</span></a>
+                    </div>
+                </div>
+                <a href="ssc27.html" class="nav-badge-hot">FRB / SSC 27</a>
+                <a href="hsc28.html">HSC 28</a>
+                <a href="installment.html" class="nav-installment">Installment (কিস্তি)</a>
+                <a href="Panel.html" class="active">Teacher Panel</a>
+                <a href="Contact.html">Contact</a>
+                <a href="about.html">About Us</a>
+            </nav>
+
+            <div class="nav-right">
+                <button class="icon-btn" id="themeToggle" aria-label="Dark Light Mode">🌙</button>
+                <button class="icon-btn hamburger" onclick="toggleMenu()" aria-label="Open Menu">☰</button>
+            </div>
+        </div>
     </header>
 
-    <section class="teacher-container">
-        <div class="teacher-card" data-aos="fade-up">
-            <img src="rakib.webp" alt="Teacher 1">
-            <h2>Kazi Rakibul Hasan</h2>
-            <p>গণিত শিক্ষক, ১০ বছরের অভিজ্ঞতা</p>
+    <!-- Mobile Sidebar -->
+    <aside class="sidebar" id="sideMenu">
+        <div class="sidebar-head">
+            <img src="acs-rakib'sclassroom.webp" alt="Logo" style="height:30px; background:#fff; padding:2px 6px; border-radius:6px;">
+            <button class="icon-btn" onclick="toggleMenu()" aria-label="Close">✕</button>
         </div>
+        <nav class="sidebar-nav">
+            <a href="index.html">Home</a>
+            <a href="#" id="mobileAccBtn">Academic Program <span>▾</span></a>
+            <div class="acc-mobile-body" id="mobileAccBody" style="max-height: 0;">
+                <a href="courses.html">All Courses</a>
+                <a href="class6.html">Class 6</a>
+                <a href="class7.html">Class 7</a>
+                <a href="class8.html">Class 8</a>
+                <a href="class9.html">Class 9 / SSC 29</a>
+                <a href="class10.html">Class 10 / SSC 28</a>
+            </div>
+            <a href="ssc27.html">FRB (SSC 27)</a>
+            <a href="hsc28.html">HSC 28</a>
+            <a href="installment.html" style="background:var(--blue-soft); color:var(--blue);">Installment (কিস্তি)</a>
+            <a href="Panel.html" class="active-link">Teacher Panel</a>
+            <a href="Contact.html">Contact</a>
+            <a href="about.html">About Us</a>
+        </nav>
+    </aside>
 
-        <div class="teacher-card" data-aos="fade-up" data-aos-delay="100">
-            <img src="abida.webp" alt="Teacher 2">
-            <h2>Abida Purvin Chowdhury</h2>
-            <p>বাংলা শিক্ষক, ৩ বছরের অভিজ্ঞতা</p>
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container">
+                <div class="hero-tag"><span class="dot"></span> বুয়েট, ঢাবি ও মেডিকেল কলেজের অভিজ্ঞ মেন্টর</div>
+                <h1>আমাদের দেশসেরা <span>শিক্ষক প্যানেল</span></h1>
+                <p class="hero-sub">ACS Future School ও Rakib's Classroom-এর প্রতিটি ক্লাস পরিচালনা করেন দেশের শীর্ষস্থানীয় বিশ্ববিদ্যালয়ের অভিজ্ঞ ও জনপ্রিয় শিক্ষকবৃন্দ।</p>
+            </div>
+        </section>
+
+        <!-- Teacher Panel Grid with Subject Filter -->
+        <section class="section container">
+            <div class="filter-tabs" id="filterTabs">
+                <button class="filter-btn active" data-cat="all">সকল শিক্ষক (১২)</button>
+                <button class="filter-btn" data-cat="science">বিজ্ঞান ও গণিত</button>
+                <button class="filter-btn" data-cat="general">বাংলা ও আইসিটি</button>
+                <button class="filter-btn" data-cat="humanities">ইতিহাস, অর্থনীতি ও অন্যান্য</button>
+            </div>
+
+            <div class="teacher-grid" id="teacherGrid"></div>
+        </section>
+
+        <!-- Bottom Enrollment CTA -->
+        <section class="section container" style="padding-top: 10px;">
+            <div class="cta-banner">
+                <h2>দেশসেরা শিক্ষকদের সাথে শুরু হোক তোমার প্রস্তুতি!</h2>
+                <p>ষষ্ঠ থেকে দশম শ্রেণি এবং SSC 27-এর যেকোনো কোর্সে আমাদের লিংক দিয়ে ভর্তি হলেই পাচ্ছেন সর্বোচ্চ ডিসকাউন্ট (SAVE)।</p>
+                <div class="cta-row">
+                    <a href="courses.html" class="btn-blue-pill">সকল কোর্স ও ডিসকাউন্ট দেখুন ➔</a>
+                    <a href="https://wa.me/8801778682815?text=আসসালামু%20আলাইকুম,%20কোর্সে%20ভর্তি%20সম্পর্কে%20জানতে%20চাই।" target="_blank" rel="noopener" class="btn-wa-green">WhatsApp-এ যোগাযোগ করুন</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Unified Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div>
+                <a href="index.html" class="footer-logo">
+                    <img src="acs-rakib'sclassroom.webp" alt="ACS & Rakib's Classroom Logo" loading="lazy" width="165" height="40">
+                </a>
+                <p style="font-size:0.9rem; line-height:1.65;">Rakib's Classroom ও ACS Future School-এর অফিশিয়াল যৌথ অ্যাফিলিয়েট পার্টনার। সঠিক গাইডলাইন ও বিশেষ ডিসকাউন্টে ভর্তি হওয়ার বিশ্বস্ত মাধ্যম।</p>
+                <div class="footer-affiliate-box">
+                    <strong>অ্যাফিলিয়েট ডিসক্লেইমার:</strong> এটি একটি অনুমোদিত অ্যাফিলিয়েট পার্টনার ওয়েবসাইট।
+                </div>
+            </div>
+            <div>
+                <h4>একাডেমিক প্রোগ্রাম ২০২৭</h4>
+                <ul>
+                    <li><a href="class6.html">ষষ্ঠ শ্রেণি একাডেমিক</a></li>
+                    <li><a href="class7.html">সপ্তম শ্রেণি একাডেমিক</a></li>
+                    <li><a href="class8.html">অষ্টম শ্রেণি একাডেমিক</a></li>
+                    <li><a href="class9.html">নবম শ্রেণি / SSC 29</a></li>
+                    <li><a href="class10.html">দশম শ্রেণি / SSC 28</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>স্পেশাল ব্যাচ ও লিংক</h4>
+                <ul>
+                    <li><a href="ssc27.html">SSC 27 Master & FRB</a></li>
+                    <li><a href="hsc28.html">HSC 28 Academic Batch</a></li>
+                    <li><a href="courses.html">সকল কোর্স দেখুন</a></li>
+                    <li><a href="installment.html" style="color:#60A5FA; font-weight:700;">কিস্তিতে ভর্তি (Installment)</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>সাপোর্ট ও যোগাযোগ</h4>
+                <ul>
+                    <li><a href="Panel.html">শিক্ষক প্যানেল</a></li>
+                    <li><a href="about.html">আমাদের সম্পর্কে</a></li>
+                    <li><a href="Contact.html">যোগাযোগ করুন</a></li>
+                    <li><a href="Policy.html">প্রাইভেসি পলিসি</a></li>
+                </ul>
+            </div>
         </div>
-
-        <div class="teacher-card" data-aos="fade-up" data-aos-delay="200">
-            <img src="mashrur.webp" alt="Teacher 3">
-            <h2>M Mashrur Hussain</h2>
-            <p>পদার্থবিজ্ঞান শিক্ষক, ১১ বছরের অভিজ্ঞতা</p>
+        <div class="container footer-bottom">
+            <p>&copy; 2027 Rakib's Classroom × ACS Official Affiliate Partner. All Rights Reserved.</p>
         </div>
+    </footer>
 
-        <div class="teacher-card" data-aos="fade-up" data-aos-delay="300">
-            <img src="dipit.webp" alt="Teacher 4">
-            <h2>Dipit Saha</h2>
-            <p>পদার্থবিজ্ঞান শিক্ষক</p>
-        </div>
+    <!-- Floating WhatsApp CTA -->
+    <a href="https://wa.me/8801778682815" class="wa-float" target="_blank" rel="noopener" aria-label="WhatsApp Support">
+        <svg width="22" height="22" fill="currentColor" viewBox="0 0 16 16"><path d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.933 7.933 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.898 7.898 0 0 0 13.6 2.326zM7.994 14.521a6.575 6.575 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.557 6.557 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592zm3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.729.729 0 0 0-.529.247c-.182.198-.691.677-.691 1.654s.71 1.916.81 2.049c.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943s-.182-.15-.38-.25z"/></svg>
+        <span>ভর্তির সাহায্যে মেসেজ দিন</span>
+    </a>
 
-        <div class="teacher-card" data-aos="fade-up" data-aos-delay="400">
-            <img src="omio.webp" alt="Teacher 5">
-            <h2>Mehrab Hossain Omio</h2>
-            <p>পদার্থবিজ্ঞান শিক্ষক, ১৫ বছরের অভিজ্ঞতা</p>
-        </div>
-
-        <div class="teacher-card" data-aos="fade-up" data-aos-delay="500">
-            <img src="avik.webp" alt="Teacher 6">
-            <h2>Avik</h2>
-            <p>রসায়ন শিক্ষক, ৭ বছরের অভিজ্ঞতা</p>
-        </div>
-
-        <div class="teacher-card" data-aos="fade-up" data-aos-delay="600">
-            <img src="ahona.webp" alt="Teacher 7">
-            <h2>Nousheen Tabassum Ahona</h2>
-            <p>জীববিজ্ঞান শিক্ষক, ৮ বছরের অভিজ্ঞতা</p>
-        </div>
-
-        <div class="teacher-card" data-aos="fade-up" data-aos-delay="700">
-            <img src="fahim.webp" alt="Teacher 8">
-            <h2>Fahim</h2>
-            <p>ইতিহাস শিক্ষক, ৯ বছরের অভিজ্ঞতা</p>
-        </div>
-
-        <div class="teacher-card" data-aos="fade-up" data-aos-delay="800">
-            <img src="tashmiya.webp" alt="Teacher 9">
-            <h2>Tashmiya Hasan</h2>
-            <p>১০ বছরের অভিজ্ঞতা</p>
-        </div>
-
-        <div class="teacher-card" data-aos="fade-up" data-aos-delay="900">
-            <img src="shadman.webp" alt="Teacher 10">
-            <h2>Md. Shadman Abrar Khan</h2>
-            <p>আইসিটি শিক্ষক, ৮ বছরের অভিজ্ঞতা</p>
-        </div>
-
-        <div class="teacher-card" data-aos="fade-up" data-aos-delay="1000">
-            <img src="tandra.webp" alt="Teacher 11">
-            <h2>Tandra</h2>
-            <p>অর্থনীতি শিক্ষক, ১৩ বছরের অভিজ্ঞতা</p>
-        </div>
-
-        <div class="teacher-card" data-aos="fade-up" data-aos-delay="1100">
-            <img src="tahiya.webp" alt="Teacher 12">
-            <h2>Tahiya Tahreema Hoassain<h2>
-            <p>শারীরিক শিক্ষা শিক্ষক, ৫ বছরের অভিজ্ঞতা</p>
-        </div>
-    </section>
-
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
     <script>
-        AOS.init();
+        const IMG_BASE = "";
+
+        const TEACHERS = [
+            { name: "Kazi Rakibul Hasan", subject: "গণিত (Math)", exp: "গণিত শিক্ষক, ১০ বছরের অভিজ্ঞতা", cat: "science", img: "rakib.webp" },
+            { name: "Abida Purvin Chowdhury", subject: "বাংলা (Bangla)", exp: "বাংলা শিক্ষক, ৩ বছরের অভিজ্ঞতা", cat: "general", img: "abida.webp" },
+            { name: "M Mashrur Hussain", subject: "পদার্থবিজ্ঞান (Physics)", exp: "পদার্থবিজ্ঞান শিক্ষক, ১১ বছরের অভিজ্ঞতা", cat: "science", img: "mashrur.webp" },
+            { name: "Dipit Saha", subject: "পদার্থবিজ্ঞান (Physics)", exp: "পদার্থবিজ্ঞান শিক্ষক", cat: "science", img: "dipit.webp" },
+            { name: "Mehrab Hossain Omio", subject: "পদার্থবিজ্ঞান (Physics)", exp: "পদার্থবিজ্ঞান শিক্ষক, ১৫ বছরের অভিজ্ঞতা", cat: "science", img: "omio.webp" },
+            { name: "Avik", subject: "রসায়ন (Chemistry)", exp: "রসায়ন শিক্ষক, ৭ বছরের অভিজ্ঞতা", cat: "science", img: "avik.webp" },
+            { name: "Nousheen Tabassum Ahona", subject: "জীববিজ্ঞান (Biology)", exp: "জীববিজ্ঞান শিক্ষক, ৮ বছরের অভিজ্ঞতা", cat: "science", img: "ahona.webp" },
+            { name: "Fahim", subject: "ইতিহাস (History)", exp: "ইতিহাস শিক্ষক, ৯ বছরের অভিজ্ঞতা", cat: "humanities", img: "fahim.webp" },
+            { name: "Tashmiya Hasan", subject: "অভিজ্ঞ মেন্টর", exp: "১০ বছরের অভিজ্ঞতা", cat: "humanities", img: "tashmiya.webp" },
+            { name: "Md. Shadman Abrar Khan", subject: "আইসিটি (ICT)", exp: "আইসিটি শিক্ষক, ৮ বছরের অভিজ্ঞতা", cat: "general", img: "shadman.webp" },
+            { name: "Tandra", subject: "অর্থনীতি (Economics)", exp: "অর্থনীতি শিক্ষক, ১৩ বছরের অভিজ্ঞতা", cat: "humanities", img: "tandra.webp" },
+            { name: "Tahiya Tahreema Hoassain", subject: "শারীরিক শিক্ষা", exp: "শারীরিক শিক্ষা শিক্ষক, ৫ বছরের অভিজ্ঞতা", cat: "humanities", img: "tahiya.webp" }
+        ];
+
+        const teacherGrid = document.getElementById('teacherGrid');
+
+        function renderTeachers(cat = "all") {
+            const list = cat === "all" ? TEACHERS : TEACHERS.filter(t => t.cat === cat);
+            teacherGrid.innerHTML = list.map(t => `
+                <article class="teacher-card">
+                    <div class="teacher-photo">
+                        <img src="${IMG_BASE + t.img}" alt="${t.name}" loading="lazy" onerror="this.src='https://placehold.co/300x300/1D4ED8/FFFFFF?text=${encodeURIComponent(t.name.split(' ')[0])}'">
+                    </div>
+                    <div class="teacher-info">
+                        <span class="teacher-subject">${t.subject}</span>
+                        <h2>${t.name}</h2>
+                        <p>${t.exp}</p>
+                    </div>
+                </article>
+            `).join('');
+        }
+
+        renderTeachers("all");
+
+        document.getElementById('filterTabs').addEventListener('click', (e) => {
+            if (!e.target.classList.contains('filter-btn')) return;
+            document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+            e.target.classList.add('active');
+            renderTeachers(e.target.dataset.cat);
+        });
+
+        /* Theme Toggle & Mobile Menu */
+        const themeBtn = document.getElementById('themeToggle');
+        const setIcon = (t) => themeBtn.textContent = t === 'dark' ? '☀️' : '🌙';
+        setIcon(document.documentElement.getAttribute('data-theme'));
+        themeBtn.onclick = () => {
+            const next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+            document.documentElement.setAttribute('data-theme', next);
+            localStorage.setItem('theme', next);
+            setIcon(next);
+        };
+
+        function toggleMenu() {
+            document.getElementById('sideMenu').classList.toggle('active');
+            document.getElementById('menuOverlay').classList.toggle('active');
+        }
+        document.getElementById('mobileAccBtn').onclick = (e) => {
+            e.preventDefault();
+            const body = document.getElementById('mobileAccBody');
+            body.style.maxHeight = body.style.maxHeight ? null : body.scrollHeight + 'px';
+        };
     </script>
+
+    <!-- Deferred Tawk.to & Popup Ad -->
+    <script>
+        window.addEventListener('load', function() {
+            setTimeout(function() {
+                var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
+                var s1=document.createElement("script"), s0=document.getElementsByTagName("script")[0];
+                s1.async=true;
+                s1.src='https://embed.tawk.to/67cddb45f53b02190c2ae1e4/1ilu21255';
+                s1.charset='UTF-8';
+                s1.setAttribute('crossorigin','*');
+                s0.parentNode.insertBefore(s1,s0);
+            }, 2500);
+        });
+    </script>
+    <script src="popup-ad.js" defer></script>
 </body>
 </html>
