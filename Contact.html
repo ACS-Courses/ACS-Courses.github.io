@@ -1,250 +1,592 @@
 <!DOCTYPE html>
-<html lang="bn">
+<html lang="bn" data-theme="light">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="এসসি এস ফিউচার স্কুলের যোগাযোগের পেইজ। আমাদের ফোন নম্বর, ইমেইল এবং হুয়াট্সঅ্যাপের মাধ্যমে সহজে যোগাযোগ করুন।">
-    <meta name="keywords" content="এসিএস ফিউচার স্কুল, একাডেমিক প্রোগ্রাম, ৬ষ্ঠ শ্রেণি, ১০ম শ্রেণি, অনলাইন কোর্স, এসইও">
-    <title>যোগাযোগ করুন | এসিএস ফিউচার স্কুল</title>
-<style>
-        /* General Styles */
-        body {
-            margin: 0;
-            font-family: Arial, sans-serif;
-        }
+    <!-- SEO Meta Tags for Contact Page -->
+    <title>যোগাযোগ করুন (Contact Us) | Rakib's Classroom × ACS Affiliate</title>
 
-        /* Navbar */
-        .navbar {
-            background-color: #333;
-            padding: 0px 0px;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            position: fixed;
-            width: 100%;
-            top: 0;
-            left: 0;
-            z-index: 1000;
-        }
+    <meta name="title" content="যোগাযোগ করুন | ACS Future School & Rakib's Classroom Affiliate">
+    <meta name="description" content="ACS Future School ও Rakib's Classroom অফিশিয়াল অ্যাফিলিয়েট পার্টনারের যোগাযোগের পেইজ। আমাদের ফোন নম্বর, ইমেইল এবং হোয়াটসঅ্যাপের মাধ্যমে সহজে যোগাযোগ করুন।">
+    <meta name="keywords" content="এসিএস ফিউচার স্কুল যোগাযোগ, ACS Future School contact, Rakib's Classroom contact, acs discount help, acs whatsapp number">
+    <meta name="author" content="ACS Future School Affiliate">
 
-        .navbar h2 {
-            color: white;
-            margin: 0;
-        }
+    <meta property="og:title" content="যোগাযোগ করুন (Contact Us) | Rakib's Classroom × ACS Affiliate">
+    <meta property="og:description" content="ভর্তি, ডিসকাউন্ট (SAVE) কিংবা কিস্তি সংক্রান্ত যেকোনো প্রশ্নে সরাসরি WhatsApp, ফোন বা ইমেইলে যোগাযোগ করুন।">
+    <meta property="og:url" content="https://acs-courses.github.io/Contact.html">
+    <meta property="og:type" content="website">
+    <link rel="canonical" href="https://acs-courses.github.io/Contact.html" />
 
-        /* Desktop Menu */
-        .nav-links {
-            display: flex;
-        }
+    <!-- Favicons -->
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon">
 
-        .nav-links a {
-            color: white;
-            text-decoration: none;
-            padding: 12px 20px;
-            font-size: 18px;
-        }
+    <!-- Fast Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-        .nav-links a:hover {
-            background-color: #575757;
-            border-radius: 5px;
-        }
+    <!-- Prevent Theme Flash -->
+    <script>
+        (function() {
+            const saved = localStorage.getItem('theme') || 'light';
+            document.documentElement.setAttribute('data-theme', saved);
+        })();
+    </script>
 
-        /* Hamburger Icon (Shifted to the Left) */
-        .menu-icon {
-            display: none;
-            position: absolute;
-            top: 10px;
-            left: 20px;
-            cursor: pointer;
-        }
-
-        .menu-icon div {
-            width: 30px;
-            height: 4px;
-            background-color: white;
-            margin: 5px 0;
-        }
-
-        /* Sidebar Menu (Mobile) */
-        .side-menu {
-            position: fixed;
-            top: 0;
-            left: -250px; /* Hidden by default */
-            width: 250px;
-            height: 100%;
-            background-color: #333;
-            padding-top: 60px;
-            transition: left 0.4s;
-            z-index: 999;
-        }
-
-        .side-menu a {
-            display: block;
-            color: white;
-            text-decoration: none;
-            padding: 15px 20px;
-            font-size: 18px;
-        }
-
-        .side-menu a:hover {
-            background-color: #575757;
-        }
-
-        /* Close Button */
-        .close-btn {
-            position: absolute;
-            top: 10px;
-            right: 15px;
-            font-size: 24px;
-            color: white;
-            cursor: pointer;
-        }
-
-        /* Show Menu */
-        .side-menu.active {
-            left: 0;
-        }
-
-        /* Responsive for Mobile */
-        @media (max-width: 767px) {
-            .nav-links {
-                display: none;
-            }
-            .menu-icon {
-                display: block;
-            }
-        }
-    </style>
     <style>
+        /* --- Unified Blue, White & Black Theme (Same Across All Pages) --- */
+        :root {
+            --bg: #FFFFFF;
+            --surface: #FFFFFF;
+            --surface-2: #F4F6FA;
+            --text: #09090B;
+            --text-muted: #52525B;
+            --border: #E4E4E7;
+            --blue: #2563EB;
+            --blue-dark: #1D4ED8;
+            --blue-soft: rgba(37, 99, 235, 0.08);
+            --green: #16A34A;
+            --green-dark: #15803D;
+            --black: #09090B;
+            --nav-bg: rgba(255, 255, 255, 0.92);
+            --footer-bg: #09090B;
+            --shadow-sm: 0 2px 10px rgba(9, 9, 11, 0.05);
+            --shadow-md: 0 12px 28px rgba(9, 9, 11, 0.09);
+            --radius: 14px;
+        }
+
+        [data-theme="dark"] {
+            --bg: #09090B;
+            --surface: #111114;
+            --surface-2: #18181B;
+            --text: #FFFFFF;
+            --text-muted: #A1A1AA;
+            --border: #27272A;
+            --blue: #3B82F6;
+            --blue-dark: #2563EB;
+            --blue-soft: rgba(59, 130, 246, 0.15);
+            --black: #000000;
+            --nav-bg: rgba(9, 9, 11, 0.92);
+            --footer-bg: #000000;
+            --shadow-sm: 0 2px 12px rgba(0, 0, 0, 0.4);
+            --shadow-md: 0 14px 32px rgba(0, 0, 0, 0.55);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
         body {
-            font-family: Arial, sans-serif;
-            line-height: 1.6;
-            margin: 0;
-            padding: 0;
-            background-color: #f4f4f4;
+            font-family: 'Hind Siliguri', system-ui, -apple-system, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.65;
+            overflow-x: hidden;
+            transition: background 0.25s ease, color 0.25s ease;
         }
+        a { text-decoration: none; color: inherit; }
+        img { max-width: 100%; display: block; }
+        .container { max-width: 1220px; margin: 0 auto; padding: 0 16px; }
 
-        header {
-            background-color: #4CAF50;
-            color: white;
-            padding: 20px;
+        /* --- Top Affiliate Bar --- */
+        .top-bar {
+            background: var(--black);
+            color: #FFFFFF;
             text-align: center;
+            padding: 8px 12px;
+            font-size: 13px;
+            border-bottom: 1px solid #27272A;
+        }
+        .top-bar span {
+            background: var(--blue);
+            color: #FFFFFF;
+            font-weight: 700;
+            padding: 2px 9px;
+            border-radius: 20px;
+            font-size: 11.5px;
+            margin-right: 6px;
         }
 
-        h1 {
-            margin: 0;
+        /* --- Unified Sticky Header --- */
+        .navbar {
+            position: sticky; top: 0; z-index: 1000;
+            background: var(--nav-bg);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border-bottom: 1px solid var(--border);
+            padding: 10px 0;
+        }
+        .nav-container { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+        .nav-logo {
+            display: inline-flex; align-items: center;
+            background: #FFFFFF; padding: 4px 10px; border-radius: 10px;
+            border: 1px solid var(--border); flex-shrink: 0;
+        }
+        .nav-logo img { height: 40px; width: auto; object-fit: contain; }
+
+        .nav-links { display: flex; align-items: center; gap: 3px; }
+        .nav-links > a, .dropdown > .dropbtn {
+            padding: 7px 10px; border-radius: 8px; font-size: 14px; font-weight: 600;
+            color: var(--text); white-space: nowrap; transition: 0.2s;
+            display: inline-flex; align-items: center; gap: 4px;
+        }
+        .nav-links > a:hover, .dropdown:hover > .dropbtn, .nav-links > a.active {
+            background: var(--blue-soft); color: var(--blue);
+        }
+        .nav-badge-hot { border: 1px solid var(--blue); color: var(--blue) !important; }
+        .nav-badge-hot:hover { background: var(--blue) !important; color: #FFFFFF !important; }
+        .nav-installment { background: var(--blue); color: #FFFFFF !important; }
+        .nav-installment:hover { background: var(--blue-dark) !important; color: #FFFFFF !important; }
+
+        .dropdown { position: relative; }
+        .dropdown-content {
+            position: absolute; top: calc(100% + 8px); left: 0; min-width: 175px;
+            background: var(--surface); border: 1px solid var(--border);
+            border-radius: 12px; padding: 6px; box-shadow: var(--shadow-md);
+            opacity: 0; visibility: hidden; transform: translateY(8px); transition: 0.2s; z-index: 100;
+        }
+        .dropdown:hover .dropdown-content { opacity: 1; visibility: visible; transform: translateY(0); }
+        .dropdown-content a {
+            display: flex; justify-content: space-between; padding: 8px 12px;
+            border-radius: 8px; font-size: 13.5px; font-weight: 500;
+        }
+        .dropdown-content a:hover { background: var(--blue-soft); color: var(--blue); }
+
+        .nav-right { display: flex; align-items: center; gap: 8px; }
+        .icon-btn {
+            width: 38px; height: 38px; border-radius: 10px; border: 1px solid var(--border);
+            background: var(--surface); color: var(--text);
+            display: inline-flex; align-items: center; justify-content: center;
+            cursor: pointer; font-size: 17px; transition: 0.2s;
+        }
+        .icon-btn:hover { border-color: var(--blue); color: var(--blue); }
+        .hamburger { display: none; }
+
+        /* --- Mobile Sidebar --- */
+        .overlay {
+            position: fixed; inset: 0; background: rgba(0,0,0,0.6);
+            z-index: 1001; opacity: 0; visibility: hidden; transition: 0.25s;
+        }
+        .overlay.active { opacity: 1; visibility: visible; }
+        .sidebar {
+            position: fixed; top: 0; right: -310px; width: 290px; height: 100vh;
+            background: var(--surface); border-left: 1px solid var(--border);
+            z-index: 1002; padding: 18px; transition: right 0.3s ease;
+            display: flex; flex-direction: column; overflow-y: auto;
+        }
+        .sidebar.active { right: 0; }
+        .sidebar-head {
+            display: flex; justify-content: space-between; align-items: center;
+            padding-bottom: 14px; margin-bottom: 14px; border-bottom: 1px solid var(--border);
+        }
+        .sidebar-nav a {
+            display: flex; justify-content: space-between; align-items: center;
+            padding: 11px 12px; border-radius: 9px; font-weight: 600; font-size: 15px; margin-bottom: 4px;
+        }
+        .sidebar-nav a:hover, .sidebar-nav a.active-link { background: var(--blue-soft); color: var(--blue); }
+        .acc-mobile-body {
+            max-height: 0; overflow: hidden; transition: max-height 0.3s ease;
+            background: var(--surface-2); border-radius: 9px; margin-bottom: 6px;
+        }
+        .acc-mobile-body a { padding: 9px 14px 9px 26px; font-size: 14px; font-weight: 500; }
+
+        /* --- Hero Section --- */
+        .hero {
+            padding: 38px 0 42px; text-align: center;
+            background: radial-gradient(circle at 50% 0%, var(--blue-soft), transparent 60%);
+            border-bottom: 1px solid var(--border);
+        }
+        .hero-tag {
+            display: inline-flex; align-items: center; gap: 7px;
+            background: var(--surface); color: var(--blue); border: 1px solid var(--border);
+            padding: 5px 16px; border-radius: 50px; font-size: 13px; font-weight: 700; margin-bottom: 12px;
+        }
+        .hero-tag .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--green); }
+        .hero h1 { font-size: clamp(1.8rem, 4.2vw, 2.75rem); font-weight: 700; line-height: 1.25; margin-bottom: 10px; }
+        .hero h1 span { color: var(--blue); }
+        .hero-sub { color: var(--text-muted); font-size: clamp(0.95rem, 2vw, 1.06rem); max-width: 680px; margin: 0 auto; }
+
+        /* --- Contact Layout --- */
+        .section { padding: 48px 0; }
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1.15fr;
+            gap: 28px;
+            align-items: start;
         }
 
-        .contact-container {
-            padding: 20px;
-            max-width: 900px;
-            margin: 0 auto;
-            background-color: #fff;
-            border-radius: 8px;
-            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        /* Left Info Cards */
+        .info-stack { display: flex; flex-direction: column; gap: 16px; }
+        .contact-card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 22px;
+            display: flex;
+            align-items: flex-start;
+            gap: 16px;
+            box-shadow: var(--shadow-sm);
+            transition: 0.25s;
+        }
+        .contact-card:hover { transform: translateY(-3px); border-color: var(--blue); box-shadow: var(--shadow-md); }
+        .c-icon {
+            width: 48px; height: 48px; border-radius: 12px;
+            background: var(--blue-soft); color: var(--blue);
+            display: flex; align-items: center; justify-content: center;
+            font-size: 22px; flex-shrink: 0;
+        }
+        .c-icon.green { background: rgba(22, 163, 74, 0.12); color: var(--green); }
+        .contact-card h3 { font-size: 1.08rem; margin-bottom: 3px; }
+        .contact-card p { font-size: 0.88rem; color: var(--text-muted); margin-bottom: 8px; }
+        .contact-link { color: var(--blue); font-weight: 700; font-size: 0.96rem; }
+        .contact-link:hover { text-decoration: underline; }
+        .contact-link.green { color: var(--green); }
+
+        /* Right WhatsApp Quick Form */
+        .form-card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-top: 4px solid var(--blue);
+            border-radius: 20px;
+            padding: 32px 28px;
+            box-shadow: var(--shadow-sm);
+        }
+        .form-card h2 { font-size: 1.45rem; margin-bottom: 6px; }
+        .form-card .form-sub { font-size: 0.92rem; color: var(--text-muted); margin-bottom: 22px; }
+        .form-group { margin-bottom: 16px; }
+        .form-group label { display: block; font-size: 0.92rem; font-weight: 600; margin-bottom: 6px; }
+        .form-control {
+            width: 100%;
+            padding: 11px 14px;
+            border-radius: 10px;
+            border: 1.5px solid var(--border);
+            background: var(--surface-2);
+            color: var(--text);
+            font-family: inherit;
+            font-size: 0.95rem;
+            outline: none;
+            transition: 0.2s;
+        }
+        .form-control:focus { border-color: var(--blue); background: var(--surface); }
+        textarea.form-control { min-height: 110px; resize: vertical; }
+        .btn-submit-wa {
+            width: 100%;
+            padding: 13px 20px;
+            border: none;
+            border-radius: 12px;
+            background: var(--green);
+            color: #FFFFFF;
+            font-family: inherit;
+            font-size: 1rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+        .btn-submit-wa:hover { background: var(--green-dark); transform: translateY(-2px); }
+
+        /* --- Unified Footer (With Site Logo) --- */
+        .footer { background: var(--footer-bg); color: #A1A1AA; padding: 56px 0 26px; margin-top: 40px; border-top: 3px solid var(--blue); }
+        .footer-grid { display: grid; grid-template-columns: 1.5fr 1fr 1fr 1fr; gap: 30px; }
+        .footer-logo { display: inline-block; background: #FFFFFF; padding: 6px 12px; border-radius: 10px; margin-bottom: 14px; }
+        .footer-logo img { height: 40px; width: auto; }
+        .footer-affiliate-box {
+            margin-top: 12px; padding: 10px 12px; border-radius: 10px;
+            background: rgba(255,255,255,0.05); border: 1px solid #27272A; font-size: 0.82rem; color: #D4D4D8;
+        }
+        .footer h4 { color: #FFFFFF; font-size: 1.05rem; margin-bottom: 14px; }
+        .footer ul { list-style: none; }
+        .footer ul li { margin-bottom: 8px; }
+        .footer ul li a { font-size: 0.92rem; transition: 0.2s; }
+        .footer ul li a:hover { color: var(--blue); padding-left: 4px; }
+        .footer-bottom { text-align: center; margin-top: 38px; padding-top: 20px; border-top: 1px solid #27272A; font-size: 0.85rem; }
+
+        /* --- Floating WhatsApp CTA --- */
+        .wa-float {
+            position: fixed; bottom: 24px; left: 22px; z-index: 999;
+            background: var(--green); color: #FFFFFF; border-radius: 50px;
+            padding: 11px 18px 11px 14px; display: flex; align-items: center; gap: 9px;
+            font-weight: 700; font-size: 14px; border: 2px solid #FFFFFF;
+            box-shadow: 0 10px 25px rgba(22, 163, 74, 0.45);
+            animation: waPulse 2.2s infinite;
+        }
+        .wa-float:hover { background: var(--green-dark); transform: translateY(-3px); }
+        @keyframes waPulse {
+            0% { box-shadow: 0 0 0 0 rgba(22, 163, 74, 0.65); }
+            70% { box-shadow: 0 0 0 14px rgba(22, 163, 74, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(22, 163, 74, 0); }
         }
 
-        .contact-info h2 {
-            color: #333;
-            font-size: 24px;
+        /* --- Responsive --- */
+        @media (max-width: 1100px) { .nav-links { display: none; } .hamburger { display: inline-flex; } }
+        @media (max-width: 900px) {
+            .contact-grid { grid-template-columns: 1fr; }
+            .footer-grid { grid-template-columns: 1fr 1fr; }
         }
-
-        .contact-info p {
-            font-size: 18px;
-            margin: 15px 0;
-        }
-
-        .contact-info a {
-            color: #4CAF50;
-            text-decoration: none;
-        }
-
-        .contact-info a:hover {
-            text-decoration: underline;
-        }
-
-        footer {
-            margin-top: 30px;
-            text-align: center;
-        }
-
-        footer ul {
-            list-style: none;
-            padding: 0;
-        }
-
-        footer ul li {
-            display: inline;
-            margin: 0 10px;
-        }
-
-        footer ul li a {
-            color: #333;
-            text-decoration: none;
-        }
-
-        footer ul li a:hover {
-            text-decoration: underline;
+        @media (max-width: 600px) {
+            .nav-logo img { height: 31px; } .nav-logo { padding: 3px 7px; }
+            .form-card { padding: 24px 18px; }
+            .footer-grid { grid-template-columns: 1fr; }
+            .wa-float span { display: none; }
+            .wa-float { padding: 13px; border-radius: 50%; bottom: 18px; left: 16px; }
         }
     </style>
 </head>
 <body>
-<!-- Navbar -->
-    <div class="navbar">
-        <div class="nav-links">
-            <a href="index.html">Home</a>
-            <a href="courses.html">Academic Program 2025</a>
-<a href="Panel.html">Teacher Panel</a>
-            <a href="about.html">About</a>
-            <a href="Contact.html">Contact</a>
-<a href="Policy.html">Privacy policy</a>
-        </div>
-        <div class="menu-icon" onclick="toggleMenu()">
-            <div></div>
-            <div></div>
-            <div></div>
-        </div>
+
+    <div class="top-bar">
+        <span>অফিশিয়াল অ্যাফিলিয়েট পার্টনার</span> ভর্তি, ডিসকাউন্ট বা কিস্তি সংক্রান্ত যেকোনো সাহায্যে সরাসরি যোগাযোগ করুন!
     </div>
 
-    <!-- Sidebar Menu (Mobile) -->
-    <div class="side-menu" id="sideMenu">
-        <span class="close-btn" onclick="toggleMenu()">✖</span>
-        <a href="index.html">Home</a>
-        <a href="courses.html">Academic Program 2025</a>
-<a href="Panel.html">Teacher Panel</a>
-<a href="about.html">About</a>
-            <a
-        <a href="Contact.html">Contact</a>
-<a href="Policy.html">Privacy policy</a>
-    </div>
+    <div class="overlay" id="menuOverlay" onclick="toggleMenu()"></div>
 
-    <script>
-        function toggleMenu() {
-            var menu = document.getElementById("sideMenu");
-            menu.classList.toggle("active");
-        }
-    </script>
-    <header>
-        <h1>Contact us <img src="Picsart_24-12-27_21-24-11-024.webp" Width="60" height="auto" alt="ACS Future School"></h1>
+    <!-- Unified Header (Same Across All Pages) -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="nav-logo" aria-label="Home">
+                <img src="acs-rakib'sclassroom.webp" alt="ACS Affiliate Partner" width="175" height="40">
+            </a>
+
+            <nav class="nav-links" aria-label="Main Navigation">
+                <a href="index.html">Home</a>
+                <div class="dropdown">
+                    <a href="courses.html" class="dropbtn">Academic Program ▾</a>
+                    <div class="dropdown-content">
+                        <a href="courses.html">All Courses <span>›</span></a>
+                        <a href="class6.html">Class 6 <span>›</span></a>
+                        <a href="class7.html">Class 7 <span>›</span></a>
+                        <a href="class8.html">Class 8 <span>›</span></a>
+                        <a href="class9.html">Class 9 / SSC 29 <span>›</span></a>
+                        <a href="class10.html">Class 10 / SSC 28 <span>›</span></a>
+                    </div>
+                </div>
+                <a href="ssc27.html" class="nav-badge-hot">FRB / SSC 27</a>
+                <a href="hsc28.html">HSC 28</a>
+                <a href="installment.html" class="nav-installment">Installment (কিস্তি)</a>
+                <a href="Panel.html">Teacher Panel</a>
+                <a href="Contact.html" class="active">Contact</a>
+                <a href="about.html">About Us</a>
+            </nav>
+
+            <div class="nav-right">
+                <button class="icon-btn" id="themeToggle" aria-label="Dark Light Mode">🌙</button>
+                <button class="icon-btn hamburger" onclick="toggleMenu()" aria-label="Open Menu">☰</button>
+            </div>
+        </div>
     </header>
 
-    <div class="contact-container">
-        <section class="contact-info">
-            <h2>Contact us</h2>
-<ul style="Square">
-           <li> <p><strong>Number:</strong> <a href="tel:+8801778682815">+88 01778682815</a></p>
-           <li> <p><strong>Email:</strong> <a href="mailto:info@acsfutureschool.com">info@acsfutureschool.com</a></p>
-           <li> <p><strong>What'sapp:</strong> <a href="https://wa.me/8801778682815">Chat with us</a></p>
-</ul>
+    <!-- Mobile Sidebar -->
+    <aside class="sidebar" id="sideMenu">
+        <div class="sidebar-head">
+            <img src="acs-rakib'sclassroom.webp" alt="Logo" style="height:30px; background:#fff; padding:2px 6px; border-radius:6px;">
+            <button class="icon-btn" onclick="toggleMenu()" aria-label="Close">✕</button>
+        </div>
+        <nav class="sidebar-nav">
+            <a href="index.html">Home</a>
+            <a href="#" id="mobileAccBtn">Academic Program <span>▾</span></a>
+            <div class="acc-mobile-body" id="mobileAccBody" style="max-height: 0;">
+                <a href="courses.html">All Courses</a>
+                <a href="class6.html">Class 6</a>
+                <a href="class7.html">Class 7</a>
+                <a href="class8.html">Class 8</a>
+                <a href="class9.html">Class 9 / SSC 29</a>
+                <a href="class10.html">Class 10 / SSC 28</a>
+            </div>
+            <a href="ssc27.html">FRB (SSC 27)</a>
+            <a href="hsc28.html">HSC 28</a>
+            <a href="installment.html" style="background:var(--blue-soft); color:var(--blue);">Installment (কিস্তি)</a>
+            <a href="Panel.html">Teacher Panel</a>
+            <a href="Contact.html" class="active-link">Contact</a>
+            <a href="about.html">About Us</a>
+        </nav>
+    </aside>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container">
+                <div class="hero-tag"><span class="dot"></span> সার্বক্ষণিক সাপোর্ট ও ভর্তি হেল্পলাইন</div>
+                <h1>আমাদের সাথে <span>যোগাযোগ করুন</span></h1>
+                <p class="hero-sub">কোর্স নির্বাচন, ডিসকাউন্ট (SAVE) কিংবা কিস্তিতে ভর্তি সংক্রান্ত যেকোনো প্রশ্নে নিচের মাধ্যমগুলোতে সরাসরি যোগাযোগ করুন।</p>
+            </div>
         </section>
 
-        <footer>
-            <ul>
-                <li><a href="Policy.html">Privacy Policy</a></li>
-                <li><a href="/about-us">About us</a></li>
-            </ul>
-        </footer>
-    </div>
+        <!-- Contact Grid -->
+        <section class="section container">
+            <div class="contact-grid">
+                <!-- Left: Direct Contact Channels -->
+                <div class="info-stack">
+                    <div class="contact-card">
+                        <div class="c-icon green">💬</div>
+                        <div>
+                            <h3>WhatsApp সাপোর্ট (সবচেয়ে দ্রুত)</h3>
+                            <p>ভর্তি, ডিসকাউন্ট লিংক ও কিস্তি সংক্রান্ত তাৎক্ষণিক সাহায্যের জন্য মেসেজ দিন।</p>
+                            <a href="https://wa.me/8801778682815" target="_blank" rel="noopener" class="contact-link green">WhatsApp-এ চ্যাট করুন (+880 1778-682815) ➔</a>
+                        </div>
+                    </div>
 
+                    <div class="contact-card">
+                        <div class="c-icon">📞</div>
+                        <div>
+                            <h3>ফোন নম্বর</h3>
+                            <p>যেকোনো জরুরি প্রয়োজনে সরাসরি কল করতে পারেন।</p>
+                            <a href="tel:+8801778682815" class="contact-link">+88 01778-682815</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="c-icon">✉️</div>
+                        <div>
+                            <h3>ইমেইল</h3>
+                            <p>অফিশিয়াল যেকোনো তথ্যের জন্য আমাদের ইমেইল করুন।</p>
+                            <a href="mailto:afsaffiliate@gmail.com" class="contact-link">afsaffiliate@gmail.com</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="c-icon">📍</div>
+                        <div>
+                            <h3>অবস্থান</h3>
+                            <p style="margin-bottom: 0;">চট্টগ্রাম, বাংলাদেশ (অনলাইন সাপোর্ট সারা দেশব্যাপী)</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: Instant WhatsApp Message Form -->
+                <div class="form-card">
+                    <h2>সরাসরি মেসেজ পাঠান</h2>
+                    <p class="form-sub">নিচের তথ্যগুলো পূরণ করে বাটনে ক্লিক করলেই আপনার মেসেজ সরাসরি আমাদের WhatsApp-এ চলে যাবে।</p>
+
+                    <form id="waForm">
+                        <div class="form-group">
+                            <label for="userName">আপনার নাম</label>
+                            <input type="text" id="userName" class="form-control" placeholder="যেমন: তানভীর আহমেদ" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="userClass">আপনার শ্রেণি / ব্যাচ</label>
+                            <select id="userClass" class="form-control" required>
+                                <option value="Class 6">Class 6</option>
+                                <option value="Class 7">Class 7</option>
+                                <option value="Class 8">Class 8</option>
+                                <option value="Class 9 (SSC 29)">Class 9 (SSC 29)</option>
+                                <option value="Class 10 (SSC 28)" selected>Class 10 (SSC 28)</option>
+                                <option value="SSC 27 Batch">SSC 27 Batch</option>
+                                <option value="HSC 28 Batch">HSC 28 Batch</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="userMsg">আপনার প্রশ্ন বা বার্তা</label>
+                            <textarea id="userMsg" class="form-control" placeholder="কোর্স, ডিসকাউন্ট বা কিস্তি সম্পর্কে যা জানতে চান তা লিখুন..." required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn-submit-wa">WhatsApp-এ মেসেজ পাঠান ➔</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Unified Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div>
+                <a href="index.html" class="footer-logo">
+                    <img src="acs-rakib'sclassroom.webp" alt="ACS & Rakib's Classroom Logo" loading="lazy" width="165" height="40">
+                </a>
+                <p style="font-size:0.9rem; line-height:1.65;">Rakib's Classroom ও ACS Future School-এর অফিশিয়াল যৌথ অ্যাফিলিয়েট পার্টনার। সঠিক গাইডলাইন ও বিশেষ ডিসকাউন্টে ভর্তি হওয়ার বিশ্বস্ত মাধ্যম।</p>
+                <div class="footer-affiliate-box">
+                    <strong>অ্যাফিলিয়েট ডিসক্লেইমার:</strong> এটি একটি অনুমোদিত অ্যাফিলিয়েট পার্টনার ওয়েবসাইট।
+                </div>
+            </div>
+            <div>
+                <h4>একাডেমিক প্রোগ্রাম ২০২৭</h4>
+                <ul>
+                    <li><a href="class6.html">ষষ্ঠ শ্রেণি একাডেমিক</a></li>
+                    <li><a href="class7.html">সপ্তম শ্রেণি একাডেমিক</a></li>
+                    <li><a href="class8.html">অষ্টম শ্রেণি একাডেমিক</a></li>
+                    <li><a href="class9.html">নবম শ্রেণি / SSC 29</a></li>
+                    <li><a href="class10.html">দশম শ্রেণি / SSC 28</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>স্পেশাল ব্যাচ ও লিংক</h4>
+                <ul>
+                    <li><a href="ssc27.html">SSC 27 Master & FRB</a></li>
+                    <li><a href="hsc28.html">HSC 28 Academic Batch</a></li>
+                    <li><a href="courses.html">সকল কোর্স দেখুন</a></li>
+                    <li><a href="installment.html" style="color:#60A5FA; font-weight:700;">কিস্তিতে ভর্তি (Installment)</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>সাপোর্ট ও যোগাযোগ</h4>
+                <ul>
+                    <li><a href="Panel.html">শিক্ষক প্যানেল</a></li>
+                    <li><a href="about.html">আমাদের সম্পর্কে</a></li>
+                    <li><a href="Contact.html" style="color:#FFFFFF; font-weight:700;">যোগাযোগ করুন</a></li>
+                    <li><a href="Policy.html">প্রাইভেসি পলিসি</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; 2027 Rakib's Classroom × ACS Official Affiliate Partner. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp CTA -->
+    <a href="https://wa.me/8801778682815" class="wa-float" target="_blank" rel="noopener" aria-label="WhatsApp Support">
+        <svg width="22" height="22" fill="currentColor" viewBox="0 0 16 16"><path d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.933 7.933 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.898 7.898 0 0 0 13.6 2.326zM7.994 14.521a6.575 6.575 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.557 6.557 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592zm3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.729.729 0 0 0-.529.247c-.182.198-.691.677-.691 1.654s.71 1.916.81 2.049c.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943s-.182-.15-.38-.25z"/></svg>
+        <span>ভর্তির সাহায্যে মেসেজ দিন</span>
+    </a>
+
+    <script>
+        /* Direct WhatsApp Form Handler */
+        document.getElementById('waForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const name = document.getElementById('userName').value.trim();
+            const cls = document.getElementById('userClass').value;
+            const msg = document.getElementById('userMsg').value.trim();
+            const text = `আসসালামু আলাইকুম,\nনাম: ${name}\nশ্রেণি/ব্যাচ: ${cls}\nবার্তা: ${msg}`;
+            window.open(`https://wa.me/8801778682815?text=${encodeURIComponent(text)}`, '_blank', 'noopener');
+        });
+
+        /* Theme Toggle & Mobile Menu */
+        const themeBtn = document.getElementById('themeToggle');
+        const setIcon = (t) => themeBtn.textContent = t === 'dark' ? '☀️' : '🌙';
+        setIcon(document.documentElement.getAttribute('data-theme'));
+        themeBtn.onclick = () => {
+            const next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+            document.documentElement.setAttribute('data-theme', next);
+            localStorage.setItem('theme', next);
+            setIcon(next);
+        };
+
+        function toggleMenu() {
+            document.getElementById('sideMenu').classList.toggle('active');
+            document.getElementById('menuOverlay').classList.toggle('active');
+        }
+        document.getElementById('mobileAccBtn').onclick = (e) => {
+            e.preventDefault();
+            const body = document.getElementById('mobileAccBody');
+            body.style.maxHeight = body.style.maxHeight ? null : body.scrollHeight + 'px';
+        };
+    </script>
+
+    <!-- Deferred Tawk.to & Popup Ad -->
+    <script>
+        window.addEventListener('load', function() {
+            setTimeout(function() {
+                var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
+                var s1=document.createElement("script"), s0=document.getElementsByTagName("script")[0];
+                s1.async=true;
+                s1.src='https://embed.tawk.to/67cddb45f53b02190c2ae1e4/1ilu21255';
+                s1.charset='UTF-8';
+                s1.setAttribute('crossorigin','*');
+                s0.parentNode.insertBefore(s1,s0);
+            }, 2500);
+        });
+    </script>
+    <script src="popup-ad.js" defer></script>
 </body>
 </html>
