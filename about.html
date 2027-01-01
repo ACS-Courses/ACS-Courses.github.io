@@ -1,428 +1,606 @@
 <!DOCTYPE html>
-<html lang="bn">
+<html lang="bn" data-theme="light">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>আমাদের সম্পর্কে (About Us) | ACS Future School Affiliate</title>
-    
-    <meta name="title" content="আমাদের সম্পর্কে | ACS Future School Course Discount">
-    <meta name="description" content="আমি ACS Future School-এর একজন অফিশিয়াল অ্যাফিলিয়েট পার্টনার। আমাদের লক্ষ্য শিক্ষার্থীদের সঠিক কোর্সের গাইডলাইন দেওয়া এবং স্পেশাল ডিসকাউন্টে ভর্তির সুযোগ করে দেওয়া।">
-    <meta name="keywords" content="ACS Future School, ACS Affiliate Partner, About Us, ACS course discount, ACS admission help">
-    
+    <!-- SEO Meta Tags for About Us -->
+    <title>আমাদের সম্পর্কে (About Us) | Rakib's Classroom × ACS Affiliate</title>
+
+    <meta name="title" content="আমাদের সম্পর্কে | ACS Future School & Rakib's Classroom Course Discount">
+    <meta name="description" content="আমি ACS Future School ও Rakib's Classroom-এর একজন অফিশিয়াল অ্যাফিলিয়েট পার্টনার। আমাদের লক্ষ্য শিক্ষার্থীদের সঠিক কোর্সের গাইডলাইন দেওয়া এবং স্পেশাল ডিসকাউন্টে ভর্তির সুযোগ করে দেওয়া।">
+    <meta name="keywords" content="ACS Future School, Rakib's Classroom, ACS Affiliate Partner, About Us, ACS course discount, ACS admission help">
+    <meta name="author" content="ACS Future School Affiliate">
+
+    <meta property="og:title" content="আমাদের সম্পর্কে (About Us) | Rakib's Classroom × ACS Affiliate">
+    <meta property="og:description" content="শিক্ষার্থীদের সঠিক কোর্সের গাইডলাইন ও সর্বোচ্চ ডিসকাউন্ট (SAVE) পৌঁছে দেওয়াই আমাদের লক্ষ্য।">
+    <meta property="og:url" content="https://acs-courses.github.io/about.html">
+    <meta property="og:type" content="website">
+    <link rel="canonical" href="https://acs-courses.github.io/about.html" />
+
+    <!-- Favicons -->
     <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon">
 
+    <!-- Fast Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&family=Hind+Siliguri:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Prevent Theme Flash -->
+    <script>
+        (function() {
+            const saved = localStorage.getItem('theme') || 'light';
+            document.documentElement.setAttribute('data-theme', saved);
+        })();
+    </script>
 
     <style>
-        /* --- Root Variables --- */
+        /* --- Unified Blue, White & Black Theme (Same Across All Pages) --- */
         :root {
-            --primary-color: #4a148c;
-            --secondary-color: #28a745;
-            --accent-color: #ff9800;
-            --background-gradient: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
-            --text-dark: #2c3e50;
-            --text-light: #555;
-            --whatsapp-color: #25d366;
+            --bg: #FFFFFF;
+            --surface: #FFFFFF;
+            --surface-2: #F4F6FA;
+            --text: #09090B;
+            --text-muted: #52525B;
+            --border: #E4E4E7;
+            --blue: #2563EB;
+            --blue-dark: #1D4ED8;
+            --blue-soft: rgba(37, 99, 235, 0.08);
+            --green: #16A34A;
+            --green-dark: #15803D;
+            --black: #09090B;
+            --nav-bg: rgba(255, 255, 255, 0.92);
+            --footer-bg: #09090B;
+            --shadow-sm: 0 2px 10px rgba(9, 9, 11, 0.05);
+            --shadow-md: 0 12px 28px rgba(9, 9, 11, 0.09);
+            --radius: 14px;
         }
 
-        * { margin: 0; padding: 0; box-sizing: border-box; scroll-behavior: smooth; }
-        
-        body { 
-            font-family: 'Poppins', 'Hind Siliguri', sans-serif; 
-            background: var(--background-gradient); 
-            color: var(--text-dark); 
-            line-height: 1.7;
+        [data-theme="dark"] {
+            --bg: #09090B;
+            --surface: #111114;
+            --surface-2: #18181B;
+            --text: #FFFFFF;
+            --text-muted: #A1A1AA;
+            --border: #27272A;
+            --blue: #3B82F6;
+            --blue-dark: #2563EB;
+            --blue-soft: rgba(59, 130, 246, 0.15);
+            --black: #000000;
+            --nav-bg: rgba(9, 9, 11, 0.92);
+            --footer-bg: #000000;
+            --shadow-sm: 0 2px 12px rgba(0, 0, 0, 0.4);
+            --shadow-md: 0 14px 32px rgba(0, 0, 0, 0.55);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        body {
+            font-family: 'Hind Siliguri', system-ui, -apple-system, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.65;
             overflow-x: hidden;
+            transition: background 0.25s ease, color 0.25s ease;
         }
+        a { text-decoration: none; color: inherit; }
+        img { max-width: 100%; display: block; }
+        .container { max-width: 1220px; margin: 0 auto; padding: 0 16px; }
 
-        .container { max-width: 1150px; margin: 0 auto; padding: 0 20px; }
-
-        /* --- Navbar --- */
-        .navbar { 
-            background: rgba(255, 255, 255, 0.98); 
-            backdrop-filter: blur(10px); 
-            padding: 12px 0; 
-            position: sticky; top: 0; z-index: 1000; 
-            box-shadow: 0 2px 15px rgba(0,0,0,0.08); 
-        }
-        .navbar-container { 
-            display: flex; justify-content: space-between; align-items: center; 
-        }
-        .nav-logo img { width: 70px; height: auto; }
-        .nav-links { display: flex; gap: 10px; align-items: center; }
-        .nav-links a { 
-            color: var(--text-dark); text-decoration: none; padding: 8px 15px; 
-            font-size: 15px; font-weight: 600; transition: all 0.3s ease; border-radius: 5px; 
-        }
-        .nav-links a:hover, .nav-links a.active { color: var(--primary-color); background: #f0e6f7; }
-
-        /* Dropdown */
-        .dropdown { position: relative; }
-        .dropdown-content { 
-            display: none; position: absolute; top: 100%; left: 0; 
-            background-color: white; min-width: 200px; 
-            box-shadow: 0 8px 16px rgba(0,0,0,0.1); border-radius: 8px; 
-            padding: 10px 0; z-index: 1001; 
-        }
-        .dropdown:hover .dropdown-content { display: block; }
-        .dropdown-content a { color: var(--text-dark); padding: 10px 20px; display: block; width: 100%; text-align: left; }
-        .dropdown-content a:hover { background-color: #f8f9fa; color: var(--primary-color); }
-
-        /* Mobile Menu */
-        .menu-icon { display: none; cursor: pointer; }
-        .menu-icon div { width: 25px; height: 3px; background-color: var(--primary-color); margin: 5px 0; transition: 0.4s; }
-        .side-menu { 
-            position: fixed; top: 0; left: -300px; width: 300px; height: 100%; 
-            background-color: #ffffff; padding-top: 20px; transition: left 0.4s ease-in-out; 
-            z-index: 1002; box-shadow: 5px 0 15px rgba(0,0,0,0.1); overflow-y: auto; 
-        }
-        .side-menu.active { left: 0; }
-        .menu-overlay { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.5); z-index: 1001; display: none; }
-        .menu-overlay.active { display: block; }
-        .side-menu-nav a { display: block; padding: 12px 20px; color: var(--text-dark); text-decoration: none; font-weight: 600; border-bottom: 1px solid #f1f1f1; }
-        .side-menu-nav .accordion-content a { padding-left: 40px; font-weight: 400; border-bottom: none; }
-        .accordion-content { max-height: 0; overflow: hidden; transition: max-height 0.4s ease-in-out; background: #f9f9fa; }
-        .accordion-toggle { display: flex; justify-content: space-between; align-items: center; cursor: pointer; }
-        .accordion-toggle::after { content: '▼'; font-size: 14px; transition: transform 0.3s; color: var(--primary-color); }
-        .accordion-toggle.active::after { transform: rotate(180deg); }
-
-        /* --- About Hero Section --- */
-        .about-hero {
-            background: linear-gradient(135deg, #1a237e 0%, #4a148c 100%);
-            color: white;
+        /* --- Top Affiliate Bar --- */
+        .top-bar {
+            background: var(--black);
+            color: #FFFFFF;
             text-align: center;
-            padding: 70px 20px;
-            border-radius: 20px;
-            margin-top: 40px;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
-            position: relative;
-            overflow: hidden;
+            padding: 8px 12px;
+            font-size: 13px;
+            border-bottom: 1px solid #27272A;
         }
-        .about-hero h1 { font-size: 3rem; font-weight: 800; color: #fff; margin-bottom: 15px; }
-        .about-hero p { font-size: 1.2rem; max-width: 700px; margin: 0 auto; color: #e0e0e0; }
-        
-        /* --- About Content Section --- */
-        .about-wrapper {
-            display: flex;
+        .top-bar span {
+            background: var(--blue);
+            color: #FFFFFF;
+            font-weight: 700;
+            padding: 2px 9px;
+            border-radius: 20px;
+            font-size: 11.5px;
+            margin-right: 6px;
+        }
+
+        /* --- Unified Sticky Header --- */
+        .navbar {
+            position: sticky; top: 0; z-index: 1000;
+            background: var(--nav-bg);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border-bottom: 1px solid var(--border);
+            padding: 10px 0;
+        }
+        .nav-container { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+        .nav-logo {
+            display: inline-flex; align-items: center;
+            background: #FFFFFF; padding: 4px 10px; border-radius: 10px;
+            border: 1px solid var(--border); flex-shrink: 0;
+        }
+        .nav-logo img { height: 40px; width: auto; object-fit: contain; }
+
+        .nav-links { display: flex; align-items: center; gap: 3px; }
+        .nav-links > a, .dropdown > .dropbtn {
+            padding: 7px 10px; border-radius: 8px; font-size: 14px; font-weight: 600;
+            color: var(--text); white-space: nowrap; transition: 0.2s;
+            display: inline-flex; align-items: center; gap: 4px;
+        }
+        .nav-links > a:hover, .dropdown:hover > .dropbtn, .nav-links > a.active {
+            background: var(--blue-soft); color: var(--blue);
+        }
+        .nav-badge-hot { border: 1px solid var(--blue); color: var(--blue) !important; }
+        .nav-badge-hot:hover { background: var(--blue) !important; color: #FFFFFF !important; }
+        .nav-installment { background: var(--blue); color: #FFFFFF !important; }
+        .nav-installment:hover { background: var(--blue-dark) !important; color: #FFFFFF !important; }
+
+        .dropdown { position: relative; }
+        .dropdown-content {
+            position: absolute; top: calc(100% + 8px); left: 0; min-width: 175px;
+            background: var(--surface); border: 1px solid var(--border);
+            border-radius: 12px; padding: 6px; box-shadow: var(--shadow-md);
+            opacity: 0; visibility: hidden; transform: translateY(8px); transition: 0.2s; z-index: 100;
+        }
+        .dropdown:hover .dropdown-content { opacity: 1; visibility: visible; transform: translateY(0); }
+        .dropdown-content a {
+            display: flex; justify-content: space-between; padding: 8px 12px;
+            border-radius: 8px; font-size: 13.5px; font-weight: 500;
+        }
+        .dropdown-content a:hover { background: var(--blue-soft); color: var(--blue); }
+
+        .nav-right { display: flex; align-items: center; gap: 8px; }
+        .icon-btn {
+            width: 38px; height: 38px; border-radius: 10px; border: 1px solid var(--border);
+            background: var(--surface); color: var(--text);
+            display: inline-flex; align-items: center; justify-content: center;
+            cursor: pointer; font-size: 17px; transition: 0.2s;
+        }
+        .icon-btn:hover { border-color: var(--blue); color: var(--blue); }
+        .hamburger { display: none; }
+
+        /* --- Mobile Sidebar --- */
+        .overlay {
+            position: fixed; inset: 0; background: rgba(0,0,0,0.6);
+            z-index: 1001; opacity: 0; visibility: hidden; transition: 0.25s;
+        }
+        .overlay.active { opacity: 1; visibility: visible; }
+        .sidebar {
+            position: fixed; top: 0; right: -310px; width: 290px; height: 100vh;
+            background: var(--surface); border-left: 1px solid var(--border);
+            z-index: 1002; padding: 18px; transition: right 0.3s ease;
+            display: flex; flex-direction: column; overflow-y: auto;
+        }
+        .sidebar.active { right: 0; }
+        .sidebar-head {
+            display: flex; justify-content: space-between; align-items: center;
+            padding-bottom: 14px; margin-bottom: 14px; border-bottom: 1px solid var(--border);
+        }
+        .sidebar-nav a {
+            display: flex; justify-content: space-between; align-items: center;
+            padding: 11px 12px; border-radius: 9px; font-weight: 600; font-size: 15px; margin-bottom: 4px;
+        }
+        .sidebar-nav a:hover, .sidebar-nav a.active-link { background: var(--blue-soft); color: var(--blue); }
+        .acc-mobile-body {
+            max-height: 0; overflow: hidden; transition: max-height 0.3s ease;
+            background: var(--surface-2); border-radius: 9px; margin-bottom: 6px;
+        }
+        .acc-mobile-body a { padding: 9px 14px 9px 26px; font-size: 14px; font-weight: 500; }
+
+        /* --- Hero Section --- */
+        .hero {
+            padding: 40px 0 44px; text-align: center;
+            background: radial-gradient(circle at 50% 0%, var(--blue-soft), transparent 60%);
+            border-bottom: 1px solid var(--border);
+        }
+        .hero-tag {
+            display: inline-flex; align-items: center; gap: 7px;
+            background: var(--surface); color: var(--blue); border: 1px solid var(--border);
+            padding: 5px 16px; border-radius: 50px; font-size: 13px; font-weight: 700; margin-bottom: 12px;
+        }
+        .hero-tag .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--green); }
+        .hero h1 { font-size: clamp(1.8rem, 4.2vw, 2.8rem); font-weight: 700; line-height: 1.25; margin-bottom: 10px; }
+        .hero h1 span { color: var(--blue); }
+        .hero-sub { color: var(--text-muted); font-size: clamp(0.96rem, 2vw, 1.08rem); max-width: 700px; margin: 0 auto; }
+
+        /* --- Section Globals --- */
+        .section { padding: 48px 0; }
+        .sec-head { text-align: center; margin-bottom: 30px; }
+        .sec-head h2 { font-size: clamp(1.45rem, 3vw, 2rem); font-weight: 700; margin-bottom: 6px; }
+        .sec-head p { color: var(--text-muted); font-size: 0.96rem; }
+
+        /* --- About Split Card --- */
+        .about-card {
+            display: grid;
+            grid-template-columns: 1.2fr 0.9fr;
+            gap: 36px;
             align-items: center;
-            gap: 40px;
-            background: white;
-            padding: 50px;
-            border-radius: 20px;
-            margin-top: -30px;
-            box-shadow: 0 15px 40px rgba(0,0,0,0.05);
-            position: relative;
-            z-index: 10;
-        }
-        .about-text {
-            flex: 1;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 22px;
+            padding: 40px;
+            box-shadow: var(--shadow-sm);
         }
         .about-text h2 {
-            color: var(--primary-color);
-            font-size: 2.2rem;
-            margin-bottom: 20px;
-            font-weight: 800;
+            font-size: clamp(1.5rem, 3vw, 2rem);
+            color: var(--blue);
+            margin-bottom: 14px;
+            font-weight: 700;
         }
         .about-text p {
-            color: var(--text-light);
-            font-size: 1.1rem;
-            margin-bottom: 20px;
-            line-height: 1.8;
+            color: var(--text-muted);
+            font-size: 1.02rem;
+            margin-bottom: 16px;
+            line-height: 1.75;
         }
+        .about-text strong { color: var(--text); }
+
         .highlight-box {
-            background: #fff3e0;
-            border-left: 5px solid var(--accent-color);
-            padding: 20px;
-            border-radius: 8px;
-            margin: 25px 0;
+            background: var(--blue-soft);
+            border-left: 4px solid var(--blue);
+            padding: 16px 20px;
+            border-radius: 10px;
+            margin: 22px 0;
         }
         .highlight-box p {
             margin: 0;
-            color: #e65100;
-            font-weight: 600;
-            font-size: 1.15rem;
-        }
-        
-        /* Optional Graphic/Illustration Side */
-        .about-image {
-            flex: 1;
-            text-align: center;
-        }
-        .about-image img {
-            max-width: 100%;
-            border-radius: 15px;
-            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            color: var(--text);
+            font-weight: 700;
+            font-size: 1.02rem;
         }
 
-        /* --- Mission / Vision Cards --- */
-        .mission-section {
-            margin: 60px 0;
-            text-align: center;
+        .about-image {
+            border-radius: 16px;
+            overflow: hidden;
+            border: 1px solid var(--border);
+            box-shadow: var(--shadow-md);
+            background: var(--surface-2);
         }
-        .mission-section h2 {
-            color: var(--primary-color);
-            font-size: 2.2rem;
-            margin-bottom: 40px;
-            font-weight: 800;
+        .about-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            aspect-ratio: 4 / 3;
         }
+
+        /* --- Mission & Values Grid --- */
         .mission-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 30px;
+            gap: 22px;
         }
         .mission-card {
-            background: white;
-            padding: 35px 25px;
-            border-radius: 15px;
-            box-shadow: 0 5px 20px rgba(0,0,0,0.06);
-            transition: 0.3s;
-            border-top: 5px solid var(--primary-color);
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-top: 3px solid var(--blue);
+            border-radius: 18px;
+            padding: 30px 24px;
+            text-align: center;
+            box-shadow: var(--shadow-sm);
+            transition: 0.25s;
         }
         .mission-card:hover {
-            transform: translateY(-8px);
-            box-shadow: 0 15px 30px rgba(0,0,0,0.12);
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-md);
+            border-color: var(--blue);
         }
         .mission-icon {
-            width: 70px;
-            height: 70px;
-            background: #f0e6f7;
-            color: var(--primary-color);
-            border-radius: 50%;
+            width: 60px;
+            height: 60px;
+            border-radius: 16px;
+            background: var(--blue-soft);
+            color: var(--blue);
             display: flex;
-            justify-content: center;
             align-items: center;
-            font-size: 30px;
-            margin: 0 auto 20px;
+            justify-content: center;
+            font-size: 26px;
+            margin: 0 auto 16px;
         }
-        .mission-card h3 {
-            font-size: 1.4rem;
-            color: var(--text-dark);
-            margin-bottom: 15px;
+        .mission-card h3 { font-size: 1.2rem; margin-bottom: 10px; }
+        .mission-card p { font-size: 0.94rem; color: var(--text-muted); }
+
+        /* --- Bottom CTA Banner --- */
+        .cta-banner {
+            background: var(--black);
+            color: #FFFFFF;
+            border: 1px solid #27272A;
+            border-radius: 22px;
+            padding: 40px 24px;
+            text-align: center;
         }
-        .mission-card p {
-            color: var(--text-light);
-            font-size: 1rem;
+        .cta-banner h2 { font-size: clamp(1.4rem, 3vw, 2rem); margin-bottom: 8px; }
+        .cta-banner p { color: #A1A1AA; max-width: 620px; margin: 0 auto 24px; font-size: 0.96rem; }
+        .cta-row { display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; }
+        .btn-blue-pill {
+            background: var(--blue); color: #FFFFFF; padding: 12px 26px;
+            border-radius: 50px; font-weight: 700; font-size: 0.95rem; transition: 0.2s;
+        }
+        .btn-blue-pill:hover { background: var(--blue-dark); transform: translateY(-2px); }
+        .btn-wa-green {
+            background: var(--green); color: #FFFFFF; padding: 12px 26px;
+            border-radius: 50px; font-weight: 700; font-size: 0.95rem; transition: 0.2s;
+        }
+        .btn-wa-green:hover { background: var(--green-dark); transform: translateY(-2px); }
+
+        /* --- Unified Footer (With Site Logo) --- */
+        .footer { background: var(--footer-bg); color: #A1A1AA; padding: 56px 0 26px; margin-top: 40px; border-top: 3px solid var(--blue); }
+        .footer-grid { display: grid; grid-template-columns: 1.5fr 1fr 1fr 1fr; gap: 30px; }
+        .footer-logo { display: inline-block; background: #FFFFFF; padding: 6px 12px; border-radius: 10px; margin-bottom: 14px; }
+        .footer-logo img { height: 40px; width: auto; }
+        .footer-affiliate-box {
+            margin-top: 12px; padding: 10px 12px; border-radius: 10px;
+            background: rgba(255,255,255,0.05); border: 1px solid #27272A; font-size: 0.82rem; color: #D4D4D8;
+        }
+        .footer h4 { color: #FFFFFF; font-size: 1.05rem; margin-bottom: 14px; }
+        .footer ul { list-style: none; }
+        .footer ul li { margin-bottom: 8px; }
+        .footer ul li a { font-size: 0.92rem; transition: 0.2s; }
+        .footer ul li a:hover { color: var(--blue); padding-left: 4px; }
+        .footer-bottom { text-align: center; margin-top: 38px; padding-top: 20px; border-top: 1px solid #27272A; font-size: 0.85rem; }
+
+        /* --- Floating WhatsApp CTA --- */
+        .wa-float {
+            position: fixed; bottom: 24px; left: 22px; z-index: 999;
+            background: var(--green); color: #FFFFFF; border-radius: 50px;
+            padding: 11px 18px 11px 14px; display: flex; align-items: center; gap: 9px;
+            font-weight: 700; font-size: 14px; border: 2px solid #FFFFFF;
+            box-shadow: 0 10px 25px rgba(22, 163, 74, 0.45);
+            animation: waPulse 2.2s infinite;
+        }
+        .wa-float:hover { background: var(--green-dark); transform: translateY(-3px); }
+        @keyframes waPulse {
+            0% { box-shadow: 0 0 0 0 rgba(22, 163, 74, 0.65); }
+            70% { box-shadow: 0 0 0 14px rgba(22, 163, 74, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(22, 163, 74, 0); }
         }
 
-        /* --- Footer --- */
-        .footer { background: #1a1a2e; color: #bdc3c7; padding: 70px 0 30px; margin-top: 50px; }
-        .footer-container { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 40px; max-width: 1150px; margin: 0 auto; padding: 0 20px; }
-        .footer-col h4 { font-size: 1.3rem; color: white; margin-bottom: 25px; position: relative; padding-bottom: 10px; }
-        .footer-col h4::after { content: ''; position: absolute; left: 0; bottom: 0; width: 50px; height: 3px; background: var(--accent-color); }
-        .footer-col ul { list-style: none; }
-        .footer-col ul li { margin-bottom: 12px; }
-        .footer-col a { color: #bdc3c7; text-decoration: none; transition: 0.3s; display: block; }
-        .footer-col a:hover { color: var(--accent-color); padding-left: 5px; }
-        .footer-logo-box img { width: 100px; background: white; padding: 8px; border-radius: 8px; margin-bottom: 20px; }
-        .footer-bottom { text-align: center; margin-top: 50px; padding-top: 25px; border-top: 1px solid #2c3e50; font-size: 14px; }
-
+        /* --- Responsive --- */
+        @media (max-width: 1100px) { .nav-links { display: none; } .hamburger { display: inline-flex; } }
         @media (max-width: 900px) {
-            .about-wrapper { flex-direction: column; padding: 30px 20px; }
-            .about-image { display: none; } /* Hide image on smaller screens to focus on text */
+            .about-card { grid-template-columns: 1fr; padding: 26px 20px; }
+            .footer-grid { grid-template-columns: 1fr 1fr; }
         }
-        @media (max-width: 768px) {
-            .nav-links { display: none; }
-            .menu-icon { display: block; }
-            .about-hero h1 { font-size: 2.2rem; }
+        @media (max-width: 600px) {
+            .nav-logo img { height: 31px; } .nav-logo { padding: 3px 7px; }
+            .footer-grid { grid-template-columns: 1fr; }
+            .wa-float span { display: none; }
+            .wa-float { padding: 13px; border-radius: 50%; bottom: 18px; left: 16px; }
         }
     </style>
 </head>
 <body>
 
-    <div class="menu-overlay" id="menuOverlay" onclick="closeMenu()"></div>
+    <div class="top-bar">
+        <span>অফিশিয়াল অ্যাফিলিয়েট পার্টনার</span> Rakib's Classroom × ACS একাডেমিক প্রোগ্রাম ২০২৭-এ আমাদের লিংকে ভর্তি হলে থাকছে <strong>সর্বোচ্চ ডিসকাউন্ট (SAVE)</strong>!
+    </div>
 
-    <!-- Header Navigation -->
+    <div class="overlay" id="menuOverlay" onclick="toggleMenu()"></div>
+
+    <!-- Unified Header (Same Across All Pages) -->
     <header class="navbar">
-        <div class="container navbar-container">
-            <a href="index.html" class="nav-logo">
-                <img src="https://upload.wikimedia.org/wikipedia/commons/4/4e/ACS_Future_School_logo_photo.webp" alt="ACS Future School Logo">
+        <div class="container nav-container">
+            <a href="index.html" class="nav-logo" aria-label="Home">
+                <img src="acs-rakib'sclassroom.webp" alt="ACS Affiliate Partner" width="175" height="40">
             </a>
-            <nav class="nav-links">
+
+            <nav class="nav-links" aria-label="Main Navigation">
                 <a href="index.html">Home</a>
-                <a href="about.html" class="active">About Us</a> 
                 <div class="dropdown">
-                    <a href="courses.html">Academic Program</a> 
+                    <a href="courses.html" class="dropbtn">Academic Program ▾</a>
                     <div class="dropdown-content">
-                        <a href="class6.html">Class 6</a>
-                        <a href="class7.html">Class 7</a>
-                        <a href="class8.html">Class 8</a>
-                        <a href="class9.html">Class 9</a>
-                        <a href="class10.html">Class 10</a>
+                        <a href="courses.html">All Courses <span>›</span></a>
+                        <a href="class6.html">Class 6 <span>›</span></a>
+                        <a href="class7.html">Class 7 <span>›</span></a>
+                        <a href="class8.html">Class 8 <span>›</span></a>
+                        <a href="class9.html">Class 9 / SSC 29 <span>›</span></a>
+                        <a href="class10.html">Class 10 / SSC 28 <span>›</span></a>
                     </div>
                 </div>
-                <a href="acs-ssc-27-frb.html">SSC 27 FRB</a>
-                <a href="quiz.html" style="color: var(--accent-color);">Installment (কিস্তি)</a>
+                <a href="ssc27.html" class="nav-badge-hot">FRB / SSC 27</a>
+                <a href="hsc28.html">HSC 28</a>
+                <a href="installment.html" class="nav-installment">Installment (কিস্তি)</a>
+                <a href="Panel.html">Teacher Panel</a>
                 <a href="Contact.html">Contact</a>
+                <a href="about.html" class="active">About Us</a>
             </nav>
-            <div class="menu-icon" onclick="toggleMenu()">
-                <div></div><div></div><div></div>
+
+            <div class="nav-right">
+                <button class="icon-btn" id="themeToggle" aria-label="Dark Light Mode">🌙</button>
+                <button class="icon-btn hamburger" onclick="toggleMenu()" aria-label="Open Menu">☰</button>
             </div>
         </div>
     </header>
 
-    <!-- Side Menu (Mobile) -->
-    <div class="side-menu" id="sideMenu">
-        <div style="display: flex; justify-content: space-between; align-items: center; padding: 15px 20px; border-bottom: 1px solid #eee;">
-            <img src="https://upload.wikimedia.org/wikipedia/commons/4/4e/ACS_Future_School_logo_photo.webp" alt="Logo" width="70">
-            <span style="font-size: 24px; cursor: pointer;" onclick="closeMenu()">✖</span>
+    <!-- Mobile Sidebar -->
+    <aside class="sidebar" id="sideMenu">
+        <div class="sidebar-head">
+            <img src="acs-rakib'sclassroom.webp" alt="Logo" style="height:30px; background:#fff; padding:2px 6px; border-radius:6px;">
+            <button class="icon-btn" onclick="toggleMenu()" aria-label="Close">✕</button>
         </div>
-        <nav class="side-menu-nav">
+        <nav class="sidebar-nav">
             <a href="index.html">Home</a>
-            <a href="about.html" style="color: var(--primary-color);">About Us</a>
-            <div class="accordion">
-                <a href="#" class="accordion-toggle">Academic Program</a>
-                <div class="accordion-content">
-                    <a href="class6.html">Class 6</a>
-                    <a href="class7.html">Class 7</a>
-                    <a href="class8.html">Class 8</a>
-                    <a href="class9.html">Class 9</a>
-                    <a href="class10.html">Class 10</a>
-                </div>
+            <a href="#" id="mobileAccBtn">Academic Program <span>▾</span></a>
+            <div class="acc-mobile-body" id="mobileAccBody" style="max-height: 0;">
+                <a href="courses.html">All Courses</a>
+                <a href="class6.html">Class 6</a>
+                <a href="class7.html">Class 7</a>
+                <a href="class8.html">Class 8</a>
+                <a href="class9.html">Class 9 / SSC 29</a>
+                <a href="class10.html">Class 10 / SSC 28</a>
             </div>
-            <a href="acs-ssc-27-frb.html">SSC 27 FRB</a>
-            <a href="quiz.html" style="color: var(--accent-color);">কিস্তিতে ভর্তি</a>
+            <a href="ssc27.html">FRB (SSC 27)</a>
+            <a href="hsc28.html">HSC 28</a>
+            <a href="installment.html" style="background:var(--blue-soft); color:var(--blue);">Installment (কিস্তি)</a>
+            <a href="Panel.html">Teacher Panel</a>
             <a href="Contact.html">Contact</a>
+            <a href="about.html" class="active-link">About Us</a>
         </nav>
-    </div>
+    </aside>
 
-    <main class="container">
-        
+    <main>
         <!-- Hero Section -->
-        <section class="about-hero">
-            <h1>আমাদের সম্পর্কে জানুন</h1>
-            <p>শিক্ষার্থীদের উজ্জ্বল ভবিষ্যৎ গড়ার লক্ষ্যে আমরা কাজ করে যাচ্ছি ACS Future School-এর সাথে কাঁধ মিলিয়ে।</p>
+        <section class="hero">
+            <div class="container">
+                <div class="hero-tag"><span class="dot"></span> অনুমোদিত অ্যাফিলিয়েট পার্টনার</div>
+                <h1>আমাদের সম্পর্কে <span>জানুন</span></h1>
+                <p class="hero-sub">শিক্ষার্থীদের উজ্জ্বল ভবিষ্যৎ গড়ার লক্ষ্যে আমরা কাজ করে যাচ্ছি ACS Future School ও Rakib's Classroom-এর সাথে কাঁধ মিলিয়ে।</p>
+            </div>
         </section>
 
         <!-- Main About Content -->
-        <section class="about-wrapper">
-            <div class="about-text">
-                <h2>স্বাগতম!</h2>
-                <p>আপনাকে এই ওয়েবসাইটে স্বাগতম জানাচ্ছি। আমি <strong>ACS Future School</strong>-এর একজন গর্বিত এবং <strong>অফিশিয়াল অ্যাফিলিয়েট পার্টনার (Official Affiliate Partner)</strong>। আমার মূল লক্ষ্য হলো দেশসেরা এই ই-লার্নিং প্ল্যাটফর্মের দারুণ সব কোর্স এবং এক্সক্লুসিভ ডিসকাউন্টগুলো শিক্ষার্থীদের কাছে সহজভাবে পৌঁছে দেওয়া।</p>
-                
-                <div class="highlight-box">
-                    <p><i class="fas fa-handshake"></i> "আমার দেওয়া লিংকের মাধ্যমে ভর্তি হলে শিক্ষার্থীরা পাচ্ছেন স্পেশাল Agent Discount এবং Early Bird অফার!"</p>
+        <section class="section container">
+            <div class="about-card">
+                <div class="about-text">
+                    <h2>স্বাগতম!</h2>
+                    <p>আপনাকে এই ওয়েবসাইটে স্বাগতম জানাচ্ছি। আমি <strong>ACS Future School</strong> ও <strong>Rakib's Classroom</strong>-এর একজন গর্বিত এবং <strong>অফিশিয়াল অ্যাফিলিয়েট পার্টনার (Official Affiliate Partner)</strong>। আমার মূল লক্ষ্য হলো দেশসেরা এই ই-লার্নিং প্ল্যাটফর্মের দারুণ সব কোর্স এবং এক্সক্লুসিভ ডিসকাউন্টগুলো শিক্ষার্থীদের কাছে সহজভাবে পৌঁছে দেওয়া।</p>
+
+                    <div class="highlight-box">
+                        <p>🤝 "আমার দেওয়া লিংকের মাধ্যমে ভর্তি হলে শিক্ষার্থীরা পাচ্ছেন স্পেশাল ডিসকাউন্ট (SAVE) এবং Early Bird অফার!"</p>
+                    </div>
+
+                    <p>পড়াশোনার ক্ষেত্রে সঠিক গাইডলাইন এবং ভালো মেন্টর পাওয়াটা প্রতিটি শিক্ষার্থীর অধিকার। ACS Future School ও Rakib's Classroom সেই অধিকার নিশ্চিত করতেই কাজ করে যাচ্ছে বুয়েট, ঢাকা বিশ্ববিদ্যালয় এবং স্বনামধন্য মেডিকেল কলেজের শিক্ষকদের নিয়ে। আর আমি আপনাদের সাহায্য করছি সঠিক কোর্সটি বেছে নিতে, কিস্তির সুবিধাগুলো বুঝতে এবং সবচেয়ে সাশ্রয়ী মূল্যে এনরোলমেন্ট সম্পূর্ণ করতে।</p>
                 </div>
 
-                <p>পড়াশোনার ক্ষেত্রে সঠিক গাইডলাইন এবং ভালো মেন্টর পাওয়াটা প্রতিটি শিক্ষার্থীর অধিকার। ACS Future School সেই অধিকার নিশ্চিত করতেই কাজ করে যাচ্ছে বুয়েট, ঢাকা বিশ্ববিদ্যালয় এবং স্বনামধন্য মেডিকেল কলেজের শিক্ষকদের নিয়ে। আর আমি আপনাদের সাহায্য করছি সঠিক কোর্সটি বেছে নিতে, কিস্তির সুবিধাগুলো বুঝতে এবং সবচেয়ে সাশ্রয়ী মূল্যে এনরোলমেন্ট সম্পূর্ণ করতে।</p>
-            </div>
-            
-            <div class="about-image">
-                <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Students studying together online">
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=80" alt="Students studying together online" loading="lazy">
+                </div>
             </div>
         </section>
 
         <!-- Mission & Values Section -->
-        <section class="mission-section">
-            <h2>আমার মূল লক্ষ্য ও উদ্দেশ্য</h2>
-            
+        <section class="section container" style="padding-top: 10px;">
+            <div class="sec-head">
+                <h2>আমাদের মূল লক্ষ্য ও উদ্দেশ্য</h2>
+                <p>প্রতিটি শিক্ষার্থীর সঠিক প্রস্তুতি ও সাশ্রয়ী ভর্তি নিশ্চিত করতে আমাদের ৩টি অঙ্গীকার</p>
+            </div>
+
             <div class="mission-grid">
-                <!-- Card 1 -->
                 <div class="mission-card">
-                    <div class="mission-icon">
-                        <i class="fas fa-compass"></i>
-                    </div>
+                    <div class="mission-icon">🧭</div>
                     <h3>সঠিক গাইডলাইন</h3>
-                    <p>একজন শিক্ষার্থী কোন শ্রেণিতে পড়ছে এবং তার জন্য কোন কোর্সটি (যেমন: Full Year, Half Year বা FRB) সবচেয়ে বেশি ফলপ্রসূ হবে, সেই কনফিউশন দূর করে সঠিক গাইডলাইন প্রদান করা।</p>
-                </div>
-                
-                <!-- Card 2 -->
-                <div class="mission-card" style="border-top-color: var(--accent-color);">
-                    <div class="mission-icon" style="background: #fff3e0; color: var(--accent-color);">
-                        <i class="fas fa-tags"></i>
-                    </div>
-                    <h3>সর্বোচ্চ ডিসকাউন্ট</h3>
-                    <p>আমার ওয়েবসাইটের প্রোভাইড করা লিংকগুলোর মাধ্যমে ভর্তি হলে শিক্ষার্থীরা পাচ্ছেন অফিসিয়াল <strong>Agent Discount</strong>। এর ফলে পড়াশোনার খরচ অনেকটাই কমে আসবে।</p>
+                    <p>একজন শিক্ষার্থী কোন শ্রেণিতে পড়ছে এবং তার জন্য কোন কোর্সটি (যেমন: Full Year, PCMMB বা SSC Master Course) সবচেয়ে বেশি ফলপ্রসূ হবে, সেই কনফিউশন দূর করে সঠিক গাইডলাইন প্রদান করা।</p>
                 </div>
 
-                <!-- Card 3 -->
-                <div class="mission-card" style="border-top-color: var(--secondary-color);">
-                    <div class="mission-icon" style="background: #e8f5e9; color: var(--secondary-color);">
-                        <i class="fas fa-headset"></i>
-                    </div>
+                <div class="mission-card">
+                    <div class="mission-icon">🏷️</div>
+                    <h3>সর্বোচ্চ ডিসকাউন্ট</h3>
+                    <p>আমাদের ওয়েবসাইটের প্রোভাইড করা লিংকগুলোর মাধ্যমে ভর্তি হলে শিক্ষার্থীরা পাচ্ছেন অফিশিয়াল <strong>Affiliate Discount (SAVE)</strong>। এর ফলে পড়াশোনার খরচ অনেকটাই কমে আসবে।</p>
+                </div>
+
+                <div class="mission-card">
+                    <div class="mission-icon">🎧</div>
                     <h3>সার্বক্ষণিক সাপোর্ট</h3>
                     <p>ভর্তি প্রক্রিয়া, কিস্তি (Installment) সিস্টেম বোঝা কিংবা পেমেন্ট সংক্রান্ত যেকোনো সমস্যায় আমি WhatsApp-এর মাধ্যমে সরাসরি এবং তাৎক্ষণিক সাপোর্ট দিয়ে থাকি।</p>
                 </div>
             </div>
         </section>
 
+        <!-- Bottom CTA -->
+        <section class="section container" style="padding-top: 10px;">
+            <div class="cta-banner">
+                <h2>কোনো প্রশ্ন আছে বা ভর্তি হতে চান?</h2>
+                <p>যেকোনো কোর্স সম্পর্কে জানতে অথবা কিস্তিতে ভর্তি হতে সরাসরি WhatsApp-এ মেসেজ করুন।</p>
+                <div class="cta-row">
+                    <a href="courses.html" class="btn-blue-pill">সকল কোর্স ও ডিসকাউন্ট দেখুন ➔</a>
+                    <a href="https://wa.me/8801778682815?text=আসসালামু%20আলাইকুম,%20কোর্স%20সম্পর্কে%20জানতে%20চাই।" target="_blank" rel="noopener" class="btn-wa-green">WhatsApp-এ মেসেজ দিন</a>
+                </div>
+            </div>
+        </section>
     </main>
 
-    <!-- Footer -->
+    <!-- Unified Footer -->
     <footer class="footer">
-        <div class="footer-container">
-            <div class="footer-col">
-                <div class="footer-logo-box">
-                    <img src="https://upload.wikimedia.org/wikipedia/commons/4/4e/ACS_Future_School_logo_photo.webp" alt="ACS Logo">
+        <div class="container footer-grid">
+            <div>
+                <a href="index.html" class="footer-logo">
+                    <img src="acs-rakib'sclassroom.webp" alt="ACS & Rakib's Classroom Logo" loading="lazy" width="165" height="40">
+                </a>
+                <p style="font-size:0.9rem; line-height:1.65;">Rakib's Classroom ও ACS Future School-এর অফিশিয়াল যৌথ অ্যাফিলিয়েট পার্টনার। সঠিক গাইডলাইন ও বিশেষ ডিসকাউন্টে ভর্তি হওয়ার বিশ্বস্ত মাধ্যম।</p>
+                <div class="footer-affiliate-box">
+                    <strong>অ্যাফিলিয়েট ডিসক্লেইমার:</strong> এটি একটি অনুমোদিত অ্যাফিলিয়েট পার্টনার ওয়েবসাইট।
                 </div>
-                <p style="font-size: 14px;">আমরা গড়ছি আগামীর বাংলাদেশ। আধুনিক শিক্ষা ও প্রযুক্তির সমন্বয়ে আপনার সন্তানের উজ্জ্বল ভবিষ্যৎ নিশ্চিত করাই আমাদের লক্ষ্য।</p>
             </div>
-            <div class="footer-col">
-                <h4>একাডেমিক প্রোগ্রাম</h4>
+            <div>
+                <h4>একাডেমিক প্রোগ্রাম ২০২৭</h4>
                 <ul>
-                    <li><a href="class6.html">ষষ্ঠ থেকে অষ্টম শ্রেণি</a></li>
-                    <li><a href="class9.html">নবম শ্রেণির বিজ্ঞান</a></li>
-                    <li><a href="class10.html">SSC 2026 প্রস্তুতি</a></li>
-                    <li><a href="acs-ssc-27-frb.html">SSC 27 FRB</a></li>
+                    <li><a href="class6.html">ষষ্ঠ শ্রেণি একাডেমিক</a></li>
+                    <li><a href="class7.html">সপ্তম শ্রেণি একাডেমিক</a></li>
+                    <li><a href="class8.html">অষ্টম শ্রেণি একাডেমিক</a></li>
+                    <li><a href="class9.html">নবম শ্রেণি / SSC 29</a></li>
+                    <li><a href="class10.html">দশম শ্রেণি / SSC 28</a></li>
                 </ul>
             </div>
-            <div class="footer-col">
-                <h4>গুরুত্বপূর্ণ লিংকস</h4>
+            <div>
+                <h4>স্পেশাল ব্যাচ ও লিংক</h4>
                 <ul>
-                    <li><a href="index.html">হোম পেইজ</a></li>
-                    <li><a href="about.html" style="color: white;">আমাদের সম্পর্কে</a></li>
-                    <li><a href="faq.html">FAQ (প্রশ্নাবলী)</a></li> 
-                    <li><a href="quiz.html" style="color: var(--accent-color); font-weight: bold;">কিস্তিতে ভর্তি</a></li>
+                    <li><a href="ssc27.html">SSC 27 Master & FRB</a></li>
+                    <li><a href="hsc28.html">HSC 28 Academic Batch</a></li>
+                    <li><a href="courses.html">সকল কোর্স দেখুন</a></li>
+                    <li><a href="installment.html" style="color:#60A5FA; font-weight:700;">কিস্তিতে ভর্তি (Installment)</a></li>
                 </ul>
             </div>
-            <div class="footer-col">
+            <div>
                 <h4>সাপোর্ট ও যোগাযোগ</h4>
                 <ul>
+                    <li><a href="Panel.html">শিক্ষক প্যানেল</a></li>
+                    <li><a href="about.html">আমাদের সম্পর্কে</a></li>
+                    <li><a href="Contact.html">যোগাযোগ করুন</a></li>
                     <li><a href="Policy.html">প্রাইভেসি পলিসি</a></li>
-                    <li><a href="https://wa.me/8801778682815">হেল্পলাইন (WhatsApp)</a></li>
-                    <li><a href="Contact.html">যোগাযোগ</a></li>
                 </ul>
             </div>
         </div>
-        <div class="footer-bottom">
-            <p>&copy; 2026 ACS Future School Affiliate. All Rights Reserved.</p>
+        <div class="container footer-bottom">
+            <p>&copy; 2027 Rakib's Classroom × ACS Official Affiliate Partner. All Rights Reserved.</p>
         </div>
     </footer>
 
-    <!-- Script for Mobile Menu -->
+    <!-- Floating WhatsApp CTA -->
+    <a href="https://wa.me/8801778682815" class="wa-float" target="_blank" rel="noopener" aria-label="WhatsApp Support">
+        <svg width="22" height="22" fill="currentColor" viewBox="0 0 16 16"><path d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.933 7.933 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.898 7.898 0 0 0 13.6 2.326zM7.994 14.521a6.575 6.575 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.557 6.557 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592zm3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.729.729 0 0 0-.529.247c-.182.198-.691.677-.691 1.654s.71 1.916.81 2.049c.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943s-.182-.15-.38-.25z"/></svg>
+        <span>ভর্তির সাহায্যে মেসেজ দিন</span>
+    </a>
+
     <script>
-        const sideMenu = document.getElementById("sideMenu");
-        const overlay = document.getElementById("menuOverlay");
+        /* Theme Toggle & Mobile Menu */
+        const themeBtn = document.getElementById('themeToggle');
+        const setIcon = (t) => themeBtn.textContent = t === 'dark' ? '☀️' : '🌙';
+        setIcon(document.documentElement.getAttribute('data-theme'));
+        themeBtn.onclick = () => {
+            const next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+            document.documentElement.setAttribute('data-theme', next);
+            localStorage.setItem('theme', next);
+            setIcon(next);
+        };
 
-        function toggleMenu() { 
-            sideMenu.classList.add("active"); 
-            overlay.classList.add("active"); 
+        function toggleMenu() {
+            document.getElementById('sideMenu').classList.toggle('active');
+            document.getElementById('menuOverlay').classList.toggle('active');
         }
-        
-        function closeMenu() { 
-            sideMenu.classList.remove("active"); 
-            overlay.classList.remove("active"); 
-        }
-        
-        overlay.addEventListener('click', closeMenu);
-
-        // Mobile Accordion
-        document.querySelectorAll('.accordion-toggle').forEach(item => {
-            item.addEventListener('click', event => {
-                event.preventDefault();
-                const content = item.nextElementSibling;
-                item.classList.toggle('active');
-                if (content.style.maxHeight) {
-                    content.style.maxHeight = null;
-                } else {
-                    content.style.maxHeight = content.scrollHeight + "px";
-                } 
-            });
-        });
+        document.getElementById('mobileAccBtn').onclick = (e) => {
+            e.preventDefault();
+            const body = document.getElementById('mobileAccBody');
+            body.style.maxHeight = body.style.maxHeight ? null : body.scrollHeight + 'px';
+        };
     </script>
 
+    <!-- Deferred Tawk.to & Popup Ad -->
+    <script>
+        window.addEventListener('load', function() {
+            setTimeout(function() {
+                var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
+                var s1=document.createElement("script"), s0=document.getElementsByTagName("script")[0];
+                s1.async=true;
+                s1.src='https://embed.tawk.to/67cddb45f53b02190c2ae1e4/1ilu21255';
+                s1.charset='UTF-8';
+                s1.setAttribute('crossorigin','*');
+                s0.parentNode.insertBefore(s1,s0);
+            }, 2500);
+        });
+    </script>
+    <script src="popup-ad.js" defer></script>
 </body>
 </html>
