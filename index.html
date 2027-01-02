@@ -56,10 +56,10 @@
     }
     </script>
 
-    <!-- Prevent Theme Flash (Default: Dark Mode) -->
+    <!-- Prevent Theme Flash (Default: Dark Mode with theme_v2 cache fix) -->
     <script>
         (function() {
-            const saved = localStorage.getItem('theme') || 'dark';
+            const saved = localStorage.getItem('theme_v2') || 'dark';
             document.documentElement.setAttribute('data-theme', saved);
         })();
     </script>
@@ -902,7 +902,7 @@
             </div>
         </section>
 
-        <!-- 5. Unique Expert Faculty Track -->
+        <!-- 5. Unique Expert Faculty Track (Updated with all 9 Teachers) -->
         <section class="section" id="teachers">
             <div class="container">
                 <div class="faculty-head">
@@ -1272,10 +1272,15 @@
                 }
             ],
             teachers: [
-                { name: "Sheikh Hasnat Zaman Shuvro", uni: "Shaheed Suhrawardy Medical College", exp: "10+ Years of Teaching Experience", img: "teacher-shuvro.webp" },
-                { name: "Sanjoy Chakraborty", uni: "RUET", exp: "16+ Years of Teaching Experience", img: "teacher-sanjoy.webp" },
-                { name: "Md Nazmus Sakib", uni: "University of Dhaka", exp: "9+ Years of Teaching Experience", img: "teacher-sakib.webp" },
-                { name: "Tanvir Rahman", uni: "Jahangirnagar University", exp: "4+ Years of Teaching Experience", img: "teacher-tanvir.webp" }
+                { name: "কাজী রাকিবুল হাসান", uni: "BUET", exp: "Math Expert", img: "acs-rakib.jpeg" },
+                { name: "আবিদা পারভিন", uni: "DU", exp: "Bangla Expert", img: "acs-abida.jpeg" },
+                { name: "মাশরুর হোসেন", uni: "BUET", exp: "Physics Expert", img: "acs-mashrur.jpeg" },
+                { name: "অপূর্ব ভাইয়া", uni: "RUET", exp: "Physics Expert", img: "acs-apurbo.jpeg" },
+                { name: "Hemel", uni: "DU", exp: "Chemistry Expert", img: "acs-hemel.jpeg" },
+                { name: "ফারিহা নাজনিন", uni: "DMC", exp: "Biology Expert", img: "acs-tandra.jpeg" },
+                { name: "শাদমান আবরার", uni: "SMC", exp: "Biology Expert", img: "acs-shadman.jpeg" },
+                { name: "দিপিত সাহা", uni: "BUET", exp: "Physics Expert", img: "acs-dipit.jpeg" },
+                { name: "আজিজ ইবনে ফাহাদ", uni: "DU", exp: "English Expert", img: "acs-fahad.jpeg" }
             ]
         };
 
@@ -1357,7 +1362,7 @@
         facultyTrack.innerHTML = SITE_DATA.teachers.map(t => `
             <div class="faculty-card">
                 <div class="faculty-photo">
-                    <img src="${IMG_BASE + t.img}" alt="${t.name} - ${t.uni} - ACS Future School Teacher" loading="lazy" onerror="this.src='https://placehold.co/250x260/1D4ED8/FFFFFF?text=${encodeURIComponent(t.name.split(' ')[0])}'">
+                    <img src="${IMG_BASE + t.img}" alt="${t.name} - ${t.exp} - ${t.uni} - ACS Teacher" loading="lazy" onerror="this.src='https://placehold.co/250x260/1D4ED8/FFFFFF?text=${encodeURIComponent(t.name.split(' ')[0])}'">
                 </div>
                 <div class="faculty-info">
                     <span class="faculty-uni">${t.uni}</span>
@@ -1376,14 +1381,14 @@
         }, 4000);
         ['touchstart', 'pointerdown', 'wheel'].forEach(ev => facultyTrack.addEventListener(ev, () => clearInterval(facultyTimer), { passive: true, once: true }));
 
-        /* --- 4. Theme (Default Dark), Mobile Menu & FAQ --- */
+        /* --- 4. Theme (Default Dark with theme_v2), Mobile Menu & FAQ --- */
         const themeBtn = document.getElementById('themeToggle');
         const setIcon = (t) => themeBtn.textContent = t === 'dark' ? '☀️' : '🌙';
         setIcon(document.documentElement.getAttribute('data-theme'));
         themeBtn.onclick = () => {
             const next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
             document.documentElement.setAttribute('data-theme', next);
-            localStorage.setItem('theme', next);
+            localStorage.setItem('theme_v2', next);
             setIcon(next);
         };
 
