@@ -79,7 +79,7 @@
             --green: #16A34A;
             --green-dark: #15803D;
             --black: #09090B;
-            --nav-bg: rgba(255, 255, 255, 0.92);
+            --nav-bg: rgba(255, 255, 255, 0.88);
             --footer-bg: #09090B;
             --shadow-sm: 0 2px 10px rgba(9, 9, 11, 0.05);
             --shadow-md: 0 12px 28px rgba(9, 9, 11, 0.09);
@@ -97,7 +97,7 @@
             --blue-dark: #2563EB;
             --blue-soft: rgba(59, 130, 246, 0.15);
             --black: #000000;
-            --nav-bg: rgba(9, 9, 11, 0.92);
+            --nav-bg: rgba(17, 17, 20, 0.88);
             --footer-bg: #000000;
             --shadow-sm: 0 2px 12px rgba(0, 0, 0, 0.4);
             --shadow-md: 0 14px 32px rgba(0, 0, 0, 0.55);
@@ -119,43 +119,80 @@
 
         /* --- Top Affiliate Bar --- */
         .top-bar {
-            background: var(--black);
+            background: linear-gradient(90deg, #09090B 0%, #1E3A8A 50%, #09090B 100%);
             color: #FFFFFF;
             text-align: center;
             padding: 8px 12px;
             font-size: 13px;
-            border-bottom: 1px solid #27272A;
+            border-bottom: 1px solid rgba(59, 130, 246, 0.35);
         }
         .top-bar span {
             background: var(--blue);
             color: #FFFFFF;
             font-weight: 700;
-            padding: 2px 9px;
+            padding: 2px 10px;
             border-radius: 20px;
             font-size: 11.5px;
             margin-right: 6px;
         }
 
-        /* --- Unified Sticky Header --- */
+        /* --- Unique Floating Glassmorphic Header --- */
+        .navbar-wrap {
+            position: sticky;
+            top: 10px;
+            z-index: 1000;
+            padding: 0 14px;
+            margin-top: 10px;
+        }
         .navbar {
-            position: sticky; top: 0; z-index: 1000;
+            max-width: 1220px;
+            margin: 0 auto;
             background: var(--nav-bg);
-            backdrop-filter: blur(14px);
-            -webkit-backdrop-filter: blur(14px);
-            border-bottom: 1px solid var(--border);
-            padding: 10px 0;
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+            border: 1px solid var(--border);
+            border-top: 2px solid var(--blue);
+            border-radius: 18px;
+            padding: 8px 16px;
+            box-shadow: 0 10px 30px rgba(37, 99, 235, 0.10);
+            transition: all 0.25s ease;
         }
         .nav-container { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
-        .nav-logo {
-            display: inline-flex; align-items: center;
-            background: #FFFFFF; padding: 4px 10px; border-radius: 10px;
-            border: 1px solid var(--border); flex-shrink: 0;
-        }
-        .nav-logo img { height: 40px; width: auto; object-fit: contain; }
 
-        .nav-links { display: flex; align-items: center; gap: 3px; }
+        /* --- Premium Styled Logo Badge --- */
+        .nav-logo {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: #FFFFFF;
+            padding: 5px 12px;
+            border-radius: 14px;
+            border: 1.5px solid rgba(37, 99, 235, 0.35);
+            box-shadow: 0 4px 14px rgba(37, 99, 235, 0.12);
+            flex-shrink: 0;
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+        }
+        .nav-logo:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(37, 99, 235, 0.25);
+            border-color: var(--blue);
+        }
+        .nav-logo img { height: 38px; width: auto; object-fit: contain; }
+        .logo-badge-tag {
+            background: linear-gradient(135deg, #2563EB, #1D4ED8);
+            color: #FFFFFF;
+            font-size: 10px;
+            font-weight: 700;
+            padding: 2px 7px;
+            border-radius: 20px;
+            letter-spacing: 0.3px;
+            text-transform: uppercase;
+            white-space: nowrap;
+        }
+
+        .nav-links { display: flex; align-items: center; gap: 4px; }
         .nav-links > a, .dropdown > .dropbtn {
-            padding: 7px 10px; border-radius: 8px; font-size: 14px; font-weight: 600;
+            padding: 7px 11px; border-radius: 10px; font-size: 14px; font-weight: 600;
             color: var(--text); white-space: nowrap; transition: 0.2s;
             display: inline-flex; align-items: center; gap: 4px;
         }
@@ -164,31 +201,35 @@
         }
         .nav-badge-hot { border: 1px solid var(--blue); color: var(--blue) !important; }
         .nav-badge-hot:hover { background: var(--blue) !important; color: #FFFFFF !important; }
-        .nav-installment { background: var(--blue); color: #FFFFFF !important; }
-        .nav-installment:hover { background: var(--blue-dark) !important; color: #FFFFFF !important; }
+        .nav-installment {
+            background: linear-gradient(135deg, #2563EB, #1D4ED8);
+            color: #FFFFFF !important;
+            box-shadow: 0 4px 12px rgba(37, 99, 235, 0.3);
+        }
+        .nav-installment:hover { transform: translateY(-1px); box-shadow: 0 6px 16px rgba(37, 99, 235, 0.45); color: #FFFFFF !important; }
 
         .dropdown { position: relative; }
         .dropdown-content {
-            position: absolute; top: calc(100% + 8px); left: 0; min-width: 175px;
+            position: absolute; top: calc(100% + 10px); left: 0; min-width: 185px;
             background: var(--surface); border: 1px solid var(--border);
-            border-radius: 12px; padding: 6px; box-shadow: var(--shadow-md);
+            border-radius: 14px; padding: 6px; box-shadow: var(--shadow-md);
             opacity: 0; visibility: hidden; transform: translateY(8px); transition: 0.2s; z-index: 100;
         }
         .dropdown:hover .dropdown-content { opacity: 1; visibility: visible; transform: translateY(0); }
         .dropdown-content a {
             display: flex; justify-content: space-between; padding: 8px 12px;
-            border-radius: 8px; font-size: 13.5px; font-weight: 500;
+            border-radius: 9px; font-size: 13.5px; font-weight: 500;
         }
         .dropdown-content a:hover { background: var(--blue-soft); color: var(--blue); }
 
         .nav-right { display: flex; align-items: center; gap: 8px; }
         .icon-btn {
-            width: 38px; height: 38px; border-radius: 10px; border: 1px solid var(--border);
+            width: 38px; height: 38px; border-radius: 12px; border: 1px solid var(--border);
             background: var(--surface); color: var(--text);
             display: inline-flex; align-items: center; justify-content: center;
             cursor: pointer; font-size: 17px; transition: 0.2s;
         }
-        .icon-btn:hover { border-color: var(--blue); color: var(--blue); }
+        .icon-btn:hover { border-color: var(--blue); color: var(--blue); background: var(--blue-soft); }
         .hamburger { display: none; }
 
         /* --- Mobile Sidebar --- */
@@ -221,7 +262,7 @@
 
         /* --- 1. Hero + Visual Class Selector + Auto-Scroll Banner --- */
         .hero {
-            padding: 30px 0 38px; text-align: center;
+            padding: 28px 0 38px; text-align: center;
             background: radial-gradient(circle at 50% 0%, var(--blue-soft), transparent 60%);
         }
         .hero-tag {
@@ -274,7 +315,7 @@
             transition: transform 0.25s ease;
         }
         .banner-card:hover { transform: translateY(-3px); border-color: var(--blue); }
-        .banner-card img { width: 100%; aspect-ratio: 16 / 8; object-fit: cover; }
+        .banner-card img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
         .banner-overlay {
             position: absolute; inset: auto 0 0 0;
             background: linear-gradient(transparent, rgba(9,9,11,0.92));
@@ -302,7 +343,7 @@
         .sec-head h2 { font-size: clamp(1.45rem, 3vw, 2.05rem); font-weight: 700; margin-bottom: 6px; }
         .sec-head p { color: var(--text-muted); font-size: 0.96rem; }
 
-        /* --- 2. Polished 2027 Course Cards + Visual Guide Button --- */
+        /* --- 2. Polished 2027 Course Cards --- */
         .filter-tabs { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-bottom: 26px; }
         .filter-btn {
             padding: 8px 18px; border-radius: 50px; border: 1px solid var(--border);
@@ -501,16 +542,38 @@
         .footer ul li a:hover { color: var(--blue); padding-left: 4px; }
         .footer-bottom { text-align: center; margin-top: 38px; padding-top: 20px; border-top: 1px solid #27272A; font-size: 0.85rem; }
 
-        /* --- Floating WhatsApp CTA --- */
+        /* --- Floating WhatsApp CTA with Typing Animation ("হেল্পলাইন") --- */
         .wa-float {
-            position: fixed; bottom: 24px; left: 22px; z-index: 999;
-            background: var(--green); color: #FFFFFF; border-radius: 50px;
-            padding: 11px 18px 11px 14px; display: flex; align-items: center; gap: 9px;
-            font-weight: 700; font-size: 14px; border: 2px solid #FFFFFF;
-            box-shadow: 0 10px 25px rgba(22, 163, 74, 0.45);
+            position: fixed; bottom: 22px; left: 20px; z-index: 999;
+            background: linear-gradient(135deg, #16A34A, #15803D);
+            color: #FFFFFF; border-radius: 50px;
+            padding: 10px 18px 10px 14px;
+            display: flex; align-items: center; gap: 10px;
+            font-weight: 700; font-size: 15px;
+            border: 2px solid #FFFFFF;
+            box-shadow: 0 10px 26px rgba(22, 163, 74, 0.45);
             animation: waPulse 2.2s infinite;
+            transition: transform 0.2s ease;
         }
-        .wa-float:hover { background: var(--green-dark); transform: translateY(-3px); }
+        .wa-float:hover { transform: translateY(-3px) scale(1.03); }
+        .wa-float svg { flex-shrink: 0; }
+        .wa-typing-text {
+            display: inline-block;
+            overflow: hidden;
+            white-space: nowrap;
+            border-right: 2px solid #FFFFFF;
+            width: 0;
+            animation: typingHelpline 3.2s steps(10, end) infinite, blinkCaret 0.7s step-end infinite;
+        }
+        @keyframes typingHelpline {
+            0%, 10% { width: 0; }
+            45%, 80% { width: 72px; }
+            95%, 100% { width: 0; }
+        }
+        @keyframes blinkCaret {
+            from, to { border-color: transparent; }
+            50% { border-color: #FFFFFF; }
+        }
         @keyframes waPulse {
             0% { box-shadow: 0 0 0 0 rgba(22, 163, 74, 0.65); }
             70% { box-shadow: 0 0 0 14px rgba(22, 163, 74, 0); }
@@ -525,10 +588,13 @@
             .footer-grid { grid-template-columns: 1fr 1fr; }
         }
         @media (max-width: 600px) {
-            .nav-logo img { height: 31px; } .nav-logo { padding: 3px 7px; }
+            .navbar-wrap { padding: 0 10px; top: 6px; }
+            .navbar { padding: 7px 12px; border-radius: 14px; }
+            .nav-logo img { height: 29px; }
+            .nav-logo { padding: 4px 8px; gap: 6px; }
+            .logo-badge-tag { display: none; }
             .flow-diagram, .footer-grid { grid-template-columns: 1fr; }
-            .wa-float span { display: none; }
-            .wa-float { padding: 13px; border-radius: 50%; bottom: 18px; left: 16px; }
+            .wa-float { bottom: 16px; left: 14px; padding: 9px 15px 9px 12px; font-size: 14px; }
         }
     </style>
 </head>
@@ -540,39 +606,43 @@
 
     <div class="overlay" id="menuOverlay" onclick="toggleMenu()"></div>
 
-    <!-- Unified Header -->
-    <header class="navbar">
-        <div class="container nav-container">
-            <a href="index.html" class="nav-logo" aria-label="Home">
-                <img src="acs-rakib'sclassroom.webp" alt="ACS, ACS Future School and Rakib's Classroom Official Affiliate Partner" width="175" height="40">
-            </a>
+    <!-- Unique Floating Glassmorphic Header -->
+    <div class="navbar-wrap">
+        <header class="navbar">
+            <div class="nav-container">
+                <a href="index.html" class="nav-logo" aria-label="Home">
+                    <img src="acs-rakib'sclassroom.webp" alt="ACS, ACS Future School and Rakib's Classroom Official Affiliate Partner" width="175" height="38">
+                    <span class="logo-badge-tag">Official Partner</span>
+                </a>
 
-            <nav class="nav-links" aria-label="Main Navigation">
-                <a href="index.html" class="active">Home</a>
-                <div class="dropdown">
-                    <a href="courses.html" class="dropbtn">Academic Program ▾</a>
-                    <div class="dropdown-content">
-                        <a href="class6.html">Class 6 <span>›</span></a>
-                        <a href="class7.html">Class 7 <span>›</span></a>
-                        <a href="class8.html">Class 8 <span>›</span></a>
-                        <a href="class9.html">Class 9 <span>›</span></a>
-                        <a href="class10.html">Class 10 <span>›</span></a>
+                <nav class="nav-links" aria-label="Main Navigation">
+                    <a href="index.html" class="active">Home</a>
+                    <div class="dropdown">
+                        <a href="courses.html" class="dropbtn">Academic Program ▾</a>
+                        <div class="dropdown-content">
+                            <a href="courses.html">All Courses <span>›</span></a>
+                            <a href="class6.html">Class 6 <span>›</span></a>
+                            <a href="class7.html">Class 7 <span>›</span></a>
+                            <a href="class8.html">Class 8 <span>›</span></a>
+                            <a href="class9.html">Class 9 / SSC 29 <span>›</span></a>
+                            <a href="class10.html">Class 10 / SSC 28 <span>›</span></a>
+                        </div>
                     </div>
-                </div>
-                <a href="ssc27.html" class="nav-badge-hot">FRB</a>
-                <a href="hsc28.html">HSC 28</a>
-                <a href="installment.html" class="nav-installment">Installment (কিস্তি)</a>
-                <a href="Panel.html">Teacher Panel</a>
-                <a href="Contact.html">Contact</a>
-                <a href="about.html">About Us</a>
-            </nav>
+                    <a href="ssc27.html" class="nav-badge-hot">FRB / SSC 27</a>
+                    <a href="hsc28.html">HSC 28</a>
+                    <a href="installment.html" class="nav-installment">Installment (কিস্তি)</a>
+                    <a href="Panel.html">Teacher Panel</a>
+                    <a href="Contact.html">Contact</a>
+                    <a href="about.html">About Us</a>
+                </nav>
 
-            <div class="nav-right">
-                <button class="icon-btn" id="themeToggle" aria-label="Dark Light Mode" title="Dark/Light Mode">🌙</button>
-                <button class="icon-btn hamburger" onclick="toggleMenu()" aria-label="Open Menu">☰</button>
+                <div class="nav-right">
+                    <button class="icon-btn" id="themeToggle" aria-label="Dark Light Mode" title="Dark/Light Mode">🌙</button>
+                    <button class="icon-btn hamburger" onclick="toggleMenu()" aria-label="Open Menu">☰</button>
+                </div>
             </div>
-        </div>
-    </header>
+        </header>
+    </div>
 
     <!-- Mobile Sidebar -->
     <aside class="sidebar" id="sideMenu">
@@ -588,8 +658,8 @@
                 <a href="class6.html">Class 6</a>
                 <a href="class7.html">Class 7</a>
                 <a href="class8.html">Class 8</a>
-                <a href="class9.html">Class 9</a>
-                <a href="class10.html">Class 10</a>
+                <a href="class9.html">Class 9 / SSC 29</a>
+                <a href="class10.html">Class 10 / SSC 28</a>
             </div>
             <a href="ssc27.html" style="color:var(--blue);">FRB (SSC 27)</a>
             <a href="hsc28.html">HSC 28</a>
@@ -857,10 +927,10 @@
         </div>
     </footer>
 
-    <!-- Floating WhatsApp CTA -->
-    <a href="https://wa.me/8801778682815" class="wa-float" target="_blank" rel="noopener" aria-label="WhatsApp Support">
-        <svg width="22" height="22" fill="currentColor" viewBox="0 0 16 16"><path d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.933 7.933 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.898 7.898 0 0 0 13.6 2.326zM7.994 14.521a6.575 6.575 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.557 6.557 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592zm3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.729.729 0 0 0-.529.247c-.182.198-.691.677-.691 1.654s.71 1.916.81 2.049c.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943s-.182-.15-.38-.25z"/></svg>
-        <span>ভর্তির সাহায্যে মেসেজ দিন</span>
+    <!-- Floating WhatsApp CTA with Typing Animation ("হেল্পলাইন") -->
+    <a href="https://wa.me/8801778682815" class="wa-float" target="_blank" rel="noopener" aria-label="WhatsApp Helpline">
+        <svg width="24" height="24" fill="currentColor" viewBox="0 0 16 16"><path d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.933 7.933 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.898 7.898 0 0 0 13.6 2.326zM7.994 14.521a6.575 6.575 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.557 6.557 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592zm3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.729.729 0 0 0-.529.247c-.182.198-.691.677-.691 1.654s.71 1.916.81 2.049c.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943s-.182-.15-.38-.25z"/></svg>
+        <span class="wa-typing-text">হেল্পলাইন</span>
     </a>
 
     <script>
@@ -1110,7 +1180,7 @@
 
         bannerTrack.innerHTML = SITE_DATA.banners.map((b, i) => `
             <a href="${b.link}" class="banner-card" target="_blank" rel="noopener">
-                <img src="${IMG_BASE + b.img}" alt="${b.alt}" ${i === 0 ? 'fetchpriority="high"' : 'loading="lazy"'} onerror="this.src='https://placehold.co/820x410/09090B/3B82F6?text=${encodeURIComponent(b.title)}'">
+                <img src="${IMG_BASE + b.img}" alt="${b.alt}" ${i === 0 ? 'fetchpriority="high"' : 'loading="lazy"'} onerror="this.src='https://placehold.co/820x460/09090B/3B82F6?text=${encodeURIComponent(b.title)}'">
                 <div class="banner-overlay">
                     <h3>${b.title}</h3>
                     <span class="banner-pill">${b.btn}</span>
