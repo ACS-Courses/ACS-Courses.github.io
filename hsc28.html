@@ -313,7 +313,7 @@
         }
         .price-now { font-size: 1.22rem; font-weight: 700; color: var(--blue); }
         .price-old { font-size: 0.88rem; color: var(--text-muted); text-decoration: line-through; margin-left: 6px; }
-        .course-actions { display: grid; grid-template-columns: 1.4fr 1fr; gap: 8px; margin-bottom: 8px; }
+        .course-actions { display: grid; grid-template-columns: 1.4fr 1fr; gap: 8px; }
         .btn-enroll {
             background: var(--blue); color: #FFFFFF; text-align: center; padding: 9px 10px;
             border-radius: 10px; font-size: 0.9rem; font-weight: 700; transition: 0.2s;
@@ -324,13 +324,6 @@
             text-align: center; padding: 9px 10px; border-radius: 10px; font-size: 0.88rem; font-weight: 600; transition: 0.2s;
         }
         .btn-contact:hover { border-color: var(--blue); color: var(--blue); }
-        .btn-visual-guide {
-            display: block; text-align: center; padding: 7px 10px;
-            background: var(--surface-2); color: var(--text-muted);
-            border: 1px dashed var(--border); border-radius: 8px;
-            font-size: 12.5px; font-weight: 600; transition: 0.2s;
-        }
-        .btn-visual-guide:hover { border-color: var(--blue); color: var(--blue); background: var(--blue-soft); }
 
         /* --- Subject Wise Cards --- */
         .subject-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 18px; }
@@ -379,37 +372,6 @@
             background: var(--blue); color: #FFFFFF; padding: 2px 8px;
             border-radius: 6px; font-size: 0.72rem; font-weight: 700; flex-shrink: 0;
         }
-
-        /* --- Visual Admission Guide (Mobile Screenshot Frames) --- */
-        .visual-guide-wrap {
-            background: var(--surface-2); border: 1px solid var(--border);
-            border-radius: 22px; padding: 40px 24px;
-        }
-        .visual-steps-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 22px; }
-        .visual-step-card {
-            background: var(--surface); border: 1px solid var(--border);
-            border-radius: 18px; padding: 18px; box-shadow: var(--shadow-sm);
-            display: flex; flex-direction: column; transition: 0.25s;
-        }
-        .visual-step-card:hover { border-color: var(--blue); transform: translateY(-4px); }
-        .v-step-head { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; }
-        .v-step-num {
-            width: 34px; height: 34px; border-radius: 50%; background: var(--blue); color: #FFFFFF;
-            font-weight: 700; display: flex; align-items: center; justify-content: center; flex-shrink: 0;
-        }
-        .v-step-head h4 { font-size: 1.04rem; }
-        .screenshot-box {
-            width: 100%; aspect-ratio: 9 / 14; max-height: 460px; border-radius: 14px;
-            overflow: hidden; border: 2px solid var(--border); background: #000000;
-            margin-bottom: 14px; position: relative;
-        }
-        .screenshot-box img { width: 100%; height: 100%; object-fit: contain; position: relative; z-index: 2; }
-        .screenshot-fallback {
-            position: absolute; inset: 0; display: flex; flex-direction: column;
-            align-items: center; justify-content: center; text-align: center;
-            color: var(--text-muted); font-size: 13px; font-weight: 600; padding: 10px; z-index: 1;
-        }
-        .visual-step-card p { font-size: 0.89rem; color: var(--text-muted); }
 
         /* --- Unique Modern Premium Footer --- */
         .footer {
@@ -648,7 +610,6 @@
                             <a href="https://afs.bd/sX04tQ" target="_blank" rel="noopener" class="btn-enroll">ভর্তি হোন ➔</a>
                             <a href="https://wa.me/8801778682815?text=আমি%20HSC%2028%20Academic%20Program%20সম্পর্কে%20জানতে%20চাই" target="_blank" rel="noopener" class="btn-contact">যোগাযোগ</a>
                         </div>
-                        <a href="#how-to-enroll" class="btn-visual-guide">👁️ কীভাবে ভর্তি হবেন? ভিজ্যুয়ালি চেক করুন</a>
                     </div>
                 </article>
 
@@ -672,7 +633,6 @@
                             <a href="https://afs.bd/vi1dEn" target="_blank" rel="noopener" class="btn-enroll">ভর্তি হোন ➔</a>
                             <a href="https://wa.me/8801778682815?text=আমি%20HSC%2028%20PCMB%20Full%20Combo%20সম্পর্কে%20জানতে%20চাই" target="_blank" rel="noopener" class="btn-contact">যোগাযোগ</a>
                         </div>
-                        <a href="#how-to-enroll" class="btn-visual-guide">👁️ কীভাবে ভর্তি হবেন? ভিজ্যুয়ালি চেক করুন</a>
                     </div>
                 </article>
 
@@ -696,7 +656,6 @@
                             <a href="https://afs.bd/bhtjiw" target="_blank" rel="noopener" class="btn-enroll">ভর্তি হোন ➔</a>
                             <a href="https://wa.me/8801778682815?text=আমি%20HSC%2028%20PCMB%201st%20Paper%20Combo%20সম্পর্কে%20জানতে%20চাই" target="_blank" rel="noopener" class="btn-contact">যোগাযোগ</a>
                         </div>
-                        <a href="#how-to-enroll" class="btn-visual-guide">👁️ কীভাবে ভর্তি হবেন? ভিজ্যুয়ালি চেক করুন</a>
                     </div>
                 </article>
 
@@ -720,7 +679,6 @@
                             <a href="https://afs.bd/oidKBK" target="_blank" rel="noopener" class="btn-enroll">ভর্তি হোন ➔</a>
                             <a href="https://wa.me/8801778682815?text=আমি%20HSC%2028%20PCMB%202nd%20Paper%20Combo%20সম্পর্কে%20জানতে%20চাই" target="_blank" rel="noopener" class="btn-contact">যোগাযোগ</a>
                         </div>
-                        <a href="#how-to-enroll" class="btn-visual-guide">👁️ কীভাবে ভর্তি হবেন? ভিজ্যুয়ালি চেক করুন</a>
                     </div>
                 </article>
 
@@ -744,7 +702,6 @@
                             <a href="https://afs.bd/oEifEk" target="_blank" rel="noopener" class="btn-enroll">ভর্তি হোন ➔</a>
                             <a href="https://wa.me/8801778682815?text=আমি%20HSC%2028%20EBI%20Full%20Combo%20সম্পর্কে%20জানতে%20চাই" target="_blank" rel="noopener" class="btn-contact">যোগাযোগ</a>
                         </div>
-                        <a href="#how-to-enroll" class="btn-visual-guide">👁️ কীভাবে ভর্তি হবেন? ভিজ্যুয়ালি চেক করুন</a>
                     </div>
                 </article>
             </div>
@@ -904,53 +861,6 @@
                 </div>
             </div>
         </section>
-
-        <!-- Visual Admission Guide (Same as Home Page: Step1.jpg, Step2.jpg, Step3.jpg) -->
-        <section class="section container" id="how-to-enroll">
-            <div class="visual-guide-wrap">
-                <div class="sec-head">
-                    <h2>কীভাবে ভর্তি হবেন ও সর্বোচ্চ ডিসকাউন্ট পাবেন?</h2>
-                    <p>নিচের ৩টি স্ক্রিনশট দেখে মাত্র ২ মিনিটে আপনার ভর্তি ও সর্বোচ্চ ডিসকাউন্ট নিশ্চিত করুন</p>
-                </div>
-                <div class="visual-steps-grid">
-                    <div class="visual-step-card">
-                        <div class="v-step-head">
-                            <div class="v-step-num">১</div>
-                            <h4>প্যাকেজ বেছে "কোর্সটি কিনুন" ক্লিক করুন</h4>
-                        </div>
-                        <div class="screenshot-box">
-                            <img src="Step1.jpg" alt="ধাপ ১: প্যাকেজ নির্বাচন ও কোর্সটি কিনুন বাটনে ক্লিক - ACS" loading="lazy" decoding="async" onerror="this.style.display='none'">
-                            <div class="screenshot-fallback">📸 স্ক্রিনশট ১<br>(Step1.jpg)</div>
-                        </div>
-                        <p>আমাদের লিংকে ঢুকে পছন্দের প্যাকেজ সিলেক্ট করে নিচের <strong>"কোর্সটি কিনুন"</strong> বাটনে ক্লিক করুন।</p>
-                    </div>
-
-                    <div class="visual-step-card">
-                        <div class="v-step-head">
-                            <div class="v-step-num">২</div>
-                            <h4>সব ডিসকাউন্ট ও SAVE কোড চেক করুন</h4>
-                        </div>
-                        <div class="screenshot-box">
-                            <img src="Step2.jpg" alt="ধাপ ২: কুপন ছাড়, এক্স-স্টুডেন্ট ছাড় এবং অ্যাফিলিয়েট ডিসকাউন্ট অটোমেটিক অ্যাপ্লাইড" loading="lazy" decoding="async" onerror="this.style.display='none'">
-                            <div class="screenshot-fallback">📸 স্ক্রিনশট ২<br>(Step2.jpg)</div>
-                        </div>
-                        <p>চেকআউট পেজে দেখবেন চলমান সকল ডিসকাউন্ট অটোমেটিক অ্যাপ্লাই হয়ে মোট দাম কমে গেছে।</p>
-                    </div>
-
-                    <div class="visual-step-card">
-                        <div class="v-step-head">
-                            <div class="v-step-num">৩</div>
-                            <h4>বিকাশ/কার্ডে পেমেন্ট করে ক্লাস শুরু করুন</h4>
-                        </div>
-                        <div class="screenshot-box">
-                            <img src="Step3.jpg" alt="ধাপ ৩: বিকাশ নম্বর দিয়ে Confirm করে পেমেন্ট সম্পন্ন করুন" loading="lazy" decoding="async" onerror="this.style.display='none'">
-                            <div class="screenshot-fallback">📸 স্ক্রিনশট ৩<br>(Step3.jpg)</div>
-                        </div>
-                        <p>বিকাশ নম্বর দিয়ে <strong>Confirm</strong> করে পেমেন্ট সম্পন্ন করলেই সাথে সাথে ড্যাশবোর্ডে ক্লাস ও লেকচার শিট পেয়ে যাবেন।</p>
-                    </div>
-                </div>
-            </div>
-        </section>
     </main>
 
     <!-- Unique Modern Premium Footer -->
@@ -1003,7 +913,6 @@
                     <h4>সাপোর্ট ও যোগাযোগ</h4>
                     <ul>
                         <li><a href="Panel.html">শিক্ষক প্যানেল</a></li>
-                        <li><a href="#how-to-enroll">কীভাবে ভর্তি হবেন?</a></li>
                         <li><a href="about.html">আমাদের সম্পর্কে</a></li>
                         <li><a href="Contact.html">যোগাযোগ করুন</a></li>
                         <li><a href="Policy.html">প্রাইভেসি পলিসি</a></li>
