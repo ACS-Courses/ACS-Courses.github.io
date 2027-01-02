@@ -79,7 +79,7 @@
             --green: #16A34A;
             --green-dark: #15803D;
             --black: #09090B;
-            --nav-bg: rgba(255, 255, 255, 0.88);
+            --nav-bg: rgba(255, 255, 255, 0.90);
             --footer-bg: #09090B;
             --shadow-sm: 0 2px 10px rgba(9, 9, 11, 0.05);
             --shadow-md: 0 12px 28px rgba(9, 9, 11, 0.09);
@@ -97,7 +97,7 @@
             --blue-dark: #2563EB;
             --blue-soft: rgba(59, 130, 246, 0.15);
             --black: #000000;
-            --nav-bg: rgba(17, 17, 20, 0.88);
+            --nav-bg: rgba(17, 17, 20, 0.90);
             --footer-bg: #000000;
             --shadow-sm: 0 2px 12px rgba(0, 0, 0, 0.4);
             --shadow-md: 0 14px 32px rgba(0, 0, 0, 0.55);
@@ -136,13 +136,13 @@
             margin-right: 6px;
         }
 
-        /* --- Unique Floating Glassmorphic Header --- */
+        /* --- Unique Centered-Logo Floating Header --- */
         .navbar-wrap {
             position: sticky;
-            top: 10px;
+            top: 8px;
             z-index: 1000;
-            padding: 0 14px;
-            margin-top: 10px;
+            padding: 0 12px;
+            margin-top: 8px;
         }
         .navbar {
             max-width: 1220px;
@@ -151,48 +151,57 @@
             backdrop-filter: blur(18px);
             -webkit-backdrop-filter: blur(18px);
             border: 1px solid var(--border);
-            border-top: 2px solid var(--blue);
+            border-top: 2.5px solid var(--blue);
             border-radius: 18px;
             padding: 8px 16px;
-            box-shadow: 0 10px 30px rgba(37, 99, 235, 0.10);
-            transition: all 0.25s ease;
+            box-shadow: 0 10px 30px rgba(37, 99, 235, 0.12);
         }
-        .nav-container { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+        .nav-top-row {
+            display: grid;
+            grid-template-columns: 44px 1fr 44px;
+            align-items: center;
+            gap: 10px;
+        }
+        .nav-left-slot { display: flex; justify-content: flex-start; }
+        .nav-center-slot { display: flex; justify-content: center; }
+        .nav-right-slot { display: flex; justify-content: flex-end; }
 
-        /* --- Premium Styled Logo Badge --- */
+        /* --- Bigger, Centered Premium Logo --- */
         .nav-logo {
             display: inline-flex;
             align-items: center;
-            gap: 10px;
+            justify-content: center;
             background: #FFFFFF;
-            padding: 5px 12px;
+            padding: 7px 18px;
             border-radius: 14px;
             border: 1.5px solid rgba(37, 99, 235, 0.35);
-            box-shadow: 0 4px 14px rgba(37, 99, 235, 0.12);
-            flex-shrink: 0;
+            box-shadow: 0 4px 16px rgba(37, 99, 235, 0.14);
             transition: transform 0.25s ease, box-shadow 0.25s ease;
         }
         .nav-logo:hover {
             transform: translateY(-2px);
-            box-shadow: 0 6px 20px rgba(37, 99, 235, 0.25);
+            box-shadow: 0 6px 22px rgba(37, 99, 235, 0.26);
             border-color: var(--blue);
         }
-        .nav-logo img { height: 38px; width: auto; object-fit: contain; }
-        .logo-badge-tag {
-            background: linear-gradient(135deg, #2563EB, #1D4ED8);
-            color: #FFFFFF;
-            font-size: 10px;
-            font-weight: 700;
-            padding: 2px 7px;
-            border-radius: 20px;
-            letter-spacing: 0.3px;
-            text-transform: uppercase;
-            white-space: nowrap;
+        .nav-logo img {
+            height: 48px;
+            width: auto;
+            object-fit: contain;
         }
 
-        .nav-links { display: flex; align-items: center; gap: 4px; }
+        /* Desktop Sub-Nav Bar under Centered Logo */
+        .nav-links {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 4px;
+            margin-top: 8px;
+            padding-top: 8px;
+            border-top: 1px solid var(--border);
+            flex-wrap: wrap;
+        }
         .nav-links > a, .dropdown > .dropbtn {
-            padding: 7px 11px; border-radius: 10px; font-size: 14px; font-weight: 600;
+            padding: 6px 12px; border-radius: 10px; font-size: 14px; font-weight: 600;
             color: var(--text); white-space: nowrap; transition: 0.2s;
             display: inline-flex; align-items: center; gap: 4px;
         }
@@ -206,7 +215,7 @@
             color: #FFFFFF !important;
             box-shadow: 0 4px 12px rgba(37, 99, 235, 0.3);
         }
-        .nav-installment:hover { transform: translateY(-1px); box-shadow: 0 6px 16px rgba(37, 99, 235, 0.45); color: #FFFFFF !important; }
+        .nav-installment:hover { transform: translateY(-1px); color: #FFFFFF !important; }
 
         .dropdown { position: relative; }
         .dropdown-content {
@@ -222,12 +231,11 @@
         }
         .dropdown-content a:hover { background: var(--blue-soft); color: var(--blue); }
 
-        .nav-right { display: flex; align-items: center; gap: 8px; }
         .icon-btn {
-            width: 38px; height: 38px; border-radius: 12px; border: 1px solid var(--border);
+            width: 42px; height: 42px; border-radius: 12px; border: 1px solid var(--border);
             background: var(--surface); color: var(--text);
             display: inline-flex; align-items: center; justify-content: center;
-            cursor: pointer; font-size: 17px; transition: 0.2s;
+            cursor: pointer; font-size: 18px; transition: 0.2s;
         }
         .icon-btn:hover { border-color: var(--blue); color: var(--blue); background: var(--blue-soft); }
         .hamburger { display: none; }
@@ -262,7 +270,7 @@
 
         /* --- 1. Hero + Visual Class Selector + Auto-Scroll Banner --- */
         .hero {
-            padding: 28px 0 38px; text-align: center;
+            padding: 26px 0 38px; text-align: center;
             background: radial-gradient(circle at 50% 0%, var(--blue-soft), transparent 60%);
         }
         .hero-tag {
@@ -285,12 +293,8 @@
             margin: 0 auto 26px;
             box-shadow: var(--shadow-sm);
         }
-        .class-overview-label {
-            font-size: 0.92rem; font-weight: 700; color: var(--text); margin-bottom: 12px;
-        }
-        .class-pills-grid {
-            display: grid; grid-template-columns: repeat(auto-fit, minmax(135px, 1fr)); gap: 10px;
-        }
+        .class-overview-label { font-size: 0.92rem; font-weight: 700; color: var(--text); margin-bottom: 12px; }
+        .class-pills-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(135px, 1fr)); gap: 10px; }
         .class-pill-item {
             display: flex; flex-direction: column; align-items: center; justify-content: center;
             padding: 10px 8px; border-radius: 12px;
@@ -406,9 +410,7 @@
             background: var(--surface-2); border: 1px solid var(--border);
             border-radius: 22px; padding: 40px 24px;
         }
-        .visual-steps-grid {
-            display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 20px;
-        }
+        .visual-steps-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 20px; }
         .visual-step-card {
             background: var(--surface); border: 1px solid var(--border);
             border-radius: 16px; padding: 18px; box-shadow: var(--shadow-sm);
@@ -530,7 +532,7 @@
         .footer { background: var(--footer-bg); color: #A1A1AA; padding: 56px 0 26px; margin-top: 40px; border-top: 3px solid var(--blue); }
         .footer-grid { display: grid; grid-template-columns: 1.5fr 1fr 1fr 1fr; gap: 30px; }
         .footer-logo { display: inline-block; background: #FFFFFF; padding: 6px 12px; border-radius: 10px; margin-bottom: 14px; }
-        .footer-logo img { height: 40px; width: auto; }
+        .footer-logo img { height: 42px; width: auto; }
         .footer-affiliate-box {
             margin-top: 12px; padding: 10px 12px; border-radius: 10px;
             background: rgba(255,255,255,0.05); border: 1px solid #27272A; font-size: 0.82rem; color: #D4D4D8;
@@ -581,7 +583,10 @@
         }
 
         /* --- Responsive --- */
-        @media (max-width: 1100px) { .nav-links { display: none; } .hamburger { display: inline-flex; } }
+        @media (max-width: 1050px) {
+            .nav-links { display: none; }
+            .hamburger { display: inline-flex; }
+        }
         @media (max-width: 900px) {
             .flow-diagram { grid-template-columns: repeat(2, 1fr); }
             .flow-node::after, .flow-node::before { display: none; }
@@ -589,10 +594,9 @@
         }
         @media (max-width: 600px) {
             .navbar-wrap { padding: 0 10px; top: 6px; }
-            .navbar { padding: 7px 12px; border-radius: 14px; }
-            .nav-logo img { height: 29px; }
-            .nav-logo { padding: 4px 8px; gap: 6px; }
-            .logo-badge-tag { display: none; }
+            .navbar { padding: 8px 10px; border-radius: 16px; }
+            .nav-logo { padding: 6px 14px; }
+            .nav-logo img { height: 42px; }
             .flow-diagram, .footer-grid { grid-template-columns: 1fr; }
             .wa-float { bottom: 16px; left: 14px; padding: 9px 15px 9px 12px; font-size: 14px; }
         }
@@ -606,48 +610,56 @@
 
     <div class="overlay" id="menuOverlay" onclick="toggleMenu()"></div>
 
-    <!-- Unique Floating Glassmorphic Header -->
+    <!-- Unique Centered-Logo Header: Dark/Light on Left, Big Logo in Center, Menu on Right -->
     <div class="navbar-wrap">
         <header class="navbar">
-            <div class="nav-container">
-                <a href="index.html" class="nav-logo" aria-label="Home">
-                    <img src="acs-rakib'sclassroom.webp" alt="ACS, ACS Future School and Rakib's Classroom Official Affiliate Partner" width="175" height="38">
-                    <span class="logo-badge-tag">Official Partner</span>
-                </a>
-
-                <nav class="nav-links" aria-label="Main Navigation">
-                    <a href="index.html" class="active">Home</a>
-                    <div class="dropdown">
-                        <a href="courses.html" class="dropbtn">Academic Program ▾</a>
-                        <div class="dropdown-content">
-                            <a href="courses.html">All Courses <span>›</span></a>
-                            <a href="class6.html">Class 6 <span>›</span></a>
-                            <a href="class7.html">Class 7 <span>›</span></a>
-                            <a href="class8.html">Class 8 <span>›</span></a>
-                            <a href="class9.html">Class 9 / SSC 29 <span>›</span></a>
-                            <a href="class10.html">Class 10 / SSC 28 <span>›</span></a>
-                        </div>
-                    </div>
-                    <a href="ssc27.html" class="nav-badge-hot">FRB / SSC 27</a>
-                    <a href="hsc28.html">HSC 28</a>
-                    <a href="installment.html" class="nav-installment">Installment (কিস্তি)</a>
-                    <a href="Panel.html">Teacher Panel</a>
-                    <a href="Contact.html">Contact</a>
-                    <a href="about.html">About Us</a>
-                </nav>
-
-                <div class="nav-right">
+            <div class="nav-top-row">
+                <!-- Left: Dark/Light Mode Toggle -->
+                <div class="nav-left-slot">
                     <button class="icon-btn" id="themeToggle" aria-label="Dark Light Mode" title="Dark/Light Mode">🌙</button>
+                </div>
+
+                <!-- Center: Bigger Logo -->
+                <div class="nav-center-slot">
+                    <a href="index.html" class="nav-logo" aria-label="Home">
+                        <img src="acs-rakib'sclassroom.webp" alt="ACS, ACS Future School and Rakib's Classroom Official Affiliate Partner" width="210" height="48">
+                    </a>
+                </div>
+
+                <!-- Right: Mobile Menu Button -->
+                <div class="nav-right-slot">
                     <button class="icon-btn hamburger" onclick="toggleMenu()" aria-label="Open Menu">☰</button>
                 </div>
             </div>
+
+            <!-- Desktop Navigation Links -->
+            <nav class="nav-links" aria-label="Main Navigation">
+                <a href="index.html" class="active">Home</a>
+                <div class="dropdown">
+                    <a href="courses.html" class="dropbtn">Academic Program ▾</a>
+                    <div class="dropdown-content">
+                        <a href="courses.html">All Courses <span>›</span></a>
+                        <a href="class6.html">Class 6 <span>›</span></a>
+                        <a href="class7.html">Class 7 <span>›</span></a>
+                        <a href="class8.html">Class 8 <span>›</span></a>
+                        <a href="class9.html">Class 9 / SSC 29 <span>›</span></a>
+                        <a href="class10.html">Class 10 / SSC 28 <span>›</span></a>
+                    </div>
+                </div>
+                <a href="ssc27.html" class="nav-badge-hot">FRB / SSC 27</a>
+                <a href="hsc28.html">HSC 28</a>
+                <a href="installment.html" class="nav-installment">Installment (কিস্তি)</a>
+                <a href="Panel.html">Teacher Panel</a>
+                <a href="Contact.html">Contact</a>
+                <a href="about.html">About Us</a>
+            </nav>
         </header>
     </div>
 
     <!-- Mobile Sidebar -->
     <aside class="sidebar" id="sideMenu">
         <div class="sidebar-head">
-            <img src="acs-rakib'sclassroom.webp" alt="Logo" style="height:30px; background:#fff; padding:2px 6px; border-radius:6px;">
+            <img src="acs-rakib'sclassroom.webp" alt="Logo" style="height:34px; background:#fff; padding:3px 8px; border-radius:8px;">
             <button class="icon-btn" onclick="toggleMenu()" aria-label="Close">✕</button>
         </div>
         <nav class="sidebar-nav">
@@ -885,7 +897,7 @@
         <div class="container footer-grid">
             <div>
                 <a href="index.html" class="footer-logo">
-                    <img src="acs-rakib'sclassroom.webp" alt="ACS & Rakib's Classroom Logo" loading="lazy" width="165" height="40">
+                    <img src="acs-rakib'sclassroom.webp" alt="ACS & Rakib's Classroom Logo" loading="lazy" width="165" height="42">
                 </a>
                 <p style="font-size:0.9rem; line-height:1.65;">Rakib's Classroom ও ACS Future School-এর অফিশিয়াল যৌথ অ্যাফিলিয়েট পার্টনার। ২০২৭ সালের একাডেমিক কোর্সে সঠিক গাইডলাইন ও বিশেষ ডিসকাউন্টে ভর্তি হওয়ার বিশ্বস্ত মাধ্যম।</p>
                 <div class="footer-affiliate-box">
@@ -934,6 +946,7 @@
     </a>
 
     <script>
+        /* ছবিগুলো যদি আলাদা ফোল্ডারে থাকে (যেমন images/), তবে এখানে "images/" লিখুন */
         const IMG_BASE = "";
         const WA_LINK = "https://wa.me/8801778682815";
 
