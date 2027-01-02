@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="bn" data-theme="light">
+<html lang="bn" data-theme="dark">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -28,16 +28,16 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-    <!-- Prevent Theme Flash -->
+    <!-- Prevent Theme Flash (Default: Dark Mode) -->
     <script>
         (function() {
-            const saved = localStorage.getItem('theme') || 'light';
+            const saved = localStorage.getItem('theme') || 'dark';
             document.documentElement.setAttribute('data-theme', saved);
         })();
     </script>
 
     <style>
-        /* --- Unified Blue, White & Black Theme (Same as Home Page) --- */
+        /* --- Pure Blue, White & Black Theme (Default Dark + Light Mode) --- */
         :root {
             --bg: #FFFFFF;
             --surface: #FFFFFF;
@@ -51,8 +51,8 @@
             --green: #16A34A;
             --green-dark: #15803D;
             --black: #09090B;
-            --nav-bg: rgba(255, 255, 255, 0.92);
-            --footer-bg: #09090B;
+            --nav-bg: rgba(255, 255, 255, 0.90);
+            --footer-bg: #050507;
             --shadow-sm: 0 2px 10px rgba(9, 9, 11, 0.05);
             --shadow-md: 0 12px 28px rgba(9, 9, 11, 0.09);
             --radius: 14px;
@@ -69,10 +69,10 @@
             --blue-dark: #2563EB;
             --blue-soft: rgba(59, 130, 246, 0.15);
             --black: #000000;
-            --nav-bg: rgba(9, 9, 11, 0.92);
-            --footer-bg: #000000;
-            --shadow-sm: 0 2px 12px rgba(0, 0, 0, 0.4);
-            --shadow-md: 0 14px 32px rgba(0, 0, 0, 0.55);
+            --nav-bg: rgba(17, 17, 20, 0.90);
+            --footer-bg: #050507;
+            --shadow-sm: 0 2px 12px rgba(0, 0, 0, 0.45);
+            --shadow-md: 0 14px 32px rgba(0, 0, 0, 0.6);
         }
 
         * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -91,43 +91,89 @@
 
         /* --- Top Affiliate Bar --- */
         .top-bar {
-            background: var(--black);
+            background: linear-gradient(90deg, #09090B 0%, #1E3A8A 50%, #09090B 100%);
             color: #FFFFFF;
             text-align: center;
             padding: 8px 12px;
             font-size: 13px;
-            border-bottom: 1px solid #27272A;
+            border-bottom: 1px solid rgba(59, 130, 246, 0.35);
         }
         .top-bar span {
             background: var(--blue);
             color: #FFFFFF;
             font-weight: 700;
-            padding: 2px 9px;
+            padding: 2px 10px;
             border-radius: 20px;
             font-size: 11.5px;
             margin-right: 6px;
         }
 
-        /* --- Unified Sticky Header --- */
+        /* --- Unique Centered-Logo Floating Header --- */
+        .navbar-wrap {
+            position: sticky;
+            top: 8px;
+            z-index: 1000;
+            padding: 0 12px;
+            margin-top: 8px;
+        }
         .navbar {
-            position: sticky; top: 0; z-index: 1000;
+            max-width: 1220px;
+            margin: 0 auto;
             background: var(--nav-bg);
-            backdrop-filter: blur(14px);
-            -webkit-backdrop-filter: blur(14px);
-            border-bottom: 1px solid var(--border);
-            padding: 10px 0;
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+            border: 1px solid var(--border);
+            border-top: 2.5px solid var(--blue);
+            border-radius: 18px;
+            padding: 8px 16px;
+            box-shadow: 0 10px 30px rgba(37, 99, 235, 0.14);
         }
-        .nav-container { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
-        .nav-logo {
-            display: inline-flex; align-items: center;
-            background: #FFFFFF; padding: 4px 10px; border-radius: 10px;
-            border: 1px solid var(--border); flex-shrink: 0;
+        .nav-top-row {
+            display: grid;
+            grid-template-columns: 44px 1fr 44px;
+            align-items: center;
+            gap: 10px;
         }
-        .nav-logo img { height: 40px; width: auto; object-fit: contain; }
+        .nav-left-slot { display: flex; justify-content: flex-start; }
+        .nav-center-slot { display: flex; justify-content: center; }
+        .nav-right-slot { display: flex; justify-content: flex-end; }
 
-        .nav-links { display: flex; align-items: center; gap: 3px; }
+        /* --- Bigger, Centered Premium Logo --- */
+        .nav-logo {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            background: #FFFFFF;
+            padding: 7px 18px;
+            border-radius: 14px;
+            border: 1.5px solid rgba(59, 130, 246, 0.45);
+            box-shadow: 0 4px 18px rgba(37, 99, 235, 0.2);
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+        }
+        .nav-logo:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 24px rgba(37, 99, 235, 0.35);
+            border-color: var(--blue);
+        }
+        .nav-logo img {
+            height: 48px;
+            width: auto;
+            object-fit: contain;
+        }
+
+        /* Desktop Sub-Nav Bar under Centered Logo */
+        .nav-links {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 4px;
+            margin-top: 8px;
+            padding-top: 8px;
+            border-top: 1px solid var(--border);
+            flex-wrap: wrap;
+        }
         .nav-links > a, .dropdown > .dropbtn {
-            padding: 7px 10px; border-radius: 8px; font-size: 14px; font-weight: 600;
+            padding: 6px 12px; border-radius: 10px; font-size: 14px; font-weight: 600;
             color: var(--text); white-space: nowrap; transition: 0.2s;
             display: inline-flex; align-items: center; gap: 4px;
         }
@@ -136,36 +182,39 @@
         }
         .nav-badge-hot { border: 1px solid var(--blue); color: var(--blue) !important; }
         .nav-badge-hot:hover { background: var(--blue) !important; color: #FFFFFF !important; }
-        .nav-installment { background: var(--blue); color: #FFFFFF !important; }
-        .nav-installment:hover { background: var(--blue-dark) !important; color: #FFFFFF !important; }
+        .nav-installment {
+            background: linear-gradient(135deg, #2563EB, #1D4ED8);
+            color: #FFFFFF !important;
+            box-shadow: 0 4px 12px rgba(37, 99, 235, 0.3);
+        }
+        .nav-installment:hover { transform: translateY(-1px); color: #FFFFFF !important; }
 
         .dropdown { position: relative; }
         .dropdown-content {
-            position: absolute; top: calc(100% + 8px); left: 0; min-width: 175px;
+            position: absolute; top: calc(100% + 10px); left: 0; min-width: 185px;
             background: var(--surface); border: 1px solid var(--border);
-            border-radius: 12px; padding: 6px; box-shadow: var(--shadow-md);
+            border-radius: 14px; padding: 6px; box-shadow: var(--shadow-md);
             opacity: 0; visibility: hidden; transform: translateY(8px); transition: 0.2s; z-index: 100;
         }
         .dropdown:hover .dropdown-content { opacity: 1; visibility: visible; transform: translateY(0); }
         .dropdown-content a {
             display: flex; justify-content: space-between; padding: 8px 12px;
-            border-radius: 8px; font-size: 13.5px; font-weight: 500;
+            border-radius: 9px; font-size: 13.5px; font-weight: 500;
         }
         .dropdown-content a:hover, .dropdown-content a.active-sub { background: var(--blue-soft); color: var(--blue); font-weight: 700; }
 
-        .nav-right { display: flex; align-items: center; gap: 8px; }
         .icon-btn {
-            width: 38px; height: 38px; border-radius: 10px; border: 1px solid var(--border);
+            width: 42px; height: 42px; border-radius: 12px; border: 1px solid var(--border);
             background: var(--surface); color: var(--text);
             display: inline-flex; align-items: center; justify-content: center;
-            cursor: pointer; font-size: 17px; transition: 0.2s;
+            cursor: pointer; font-size: 18px; transition: 0.2s;
         }
-        .icon-btn:hover { border-color: var(--blue); color: var(--blue); }
+        .icon-btn:hover { border-color: var(--blue); color: var(--blue); background: var(--blue-soft); }
         .hamburger { display: none; }
 
         /* --- Mobile Sidebar --- */
         .overlay {
-            position: fixed; inset: 0; background: rgba(0,0,0,0.6);
+            position: fixed; inset: 0; background: rgba(0,0,0,0.65);
             z-index: 1001; opacity: 0; visibility: hidden; transition: 0.25s;
         }
         .overlay.active { opacity: 1; visibility: visible; }
@@ -197,7 +246,7 @@
             border: 2px solid var(--blue);
             border-radius: 18px;
             padding: 24px 20px;
-            margin: 28px 0 18px;
+            margin: 26px 0 18px;
             box-shadow: var(--shadow-sm);
         }
         .batch-selector-head { text-align: center; margin-bottom: 18px; }
@@ -224,7 +273,7 @@
         /* --- Hero Section --- */
         .hero {
             padding: 28px 0 34px; text-align: center;
-            background: linear-gradient(180deg, var(--surface-2) 0%, rgba(37,99,235,0.03) 100%);
+            background: radial-gradient(circle at 50% 0%, var(--blue-soft), transparent 60%);
             border-bottom: 1px solid var(--border);
         }
         .hero-tag {
@@ -303,40 +352,53 @@
         }
         .btn-visual-guide:hover { border-color: var(--blue); color: var(--blue); background: var(--blue-soft); }
 
-        /* --- Visual Admission Guide (Screenshots Section) --- */
+        /* --- Visual Admission Guide (Mobile Screenshot Frames) --- */
         .visual-guide-wrap {
             background: var(--surface-2); border: 1px solid var(--border);
-            border-radius: 22px; padding: 36px 20px;
+            border-radius: 22px; padding: 40px 24px;
         }
-        .visual-steps-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 20px; }
+        .visual-steps-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 22px; }
         .visual-step-card {
             background: var(--surface); border: 1px solid var(--border);
-            border-radius: 16px; padding: 18px; box-shadow: var(--shadow-sm);
-            display: flex; flex-direction: column;
+            border-radius: 18px; padding: 18px; box-shadow: var(--shadow-sm);
+            display: flex; flex-direction: column; transition: 0.25s;
         }
-        .v-step-head { display: flex; align-items: center; gap: 10px; margin-bottom: 12px; }
+        .visual-step-card:hover { border-color: var(--blue); transform: translateY(-4px); }
+        .v-step-head { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; }
         .v-step-num {
             width: 34px; height: 34px; border-radius: 50%; background: var(--blue); color: #FFFFFF;
             font-weight: 700; display: flex; align-items: center; justify-content: center; flex-shrink: 0;
         }
-        .v-step-head h4 { font-size: 1.02rem; }
+        .v-step-head h4 { font-size: 1.04rem; }
         .screenshot-box {
-            width: 100%; aspect-ratio: 16 / 10; border-radius: 12px; overflow: hidden;
-            border: 1px solid var(--border); background: var(--surface-2);
-            margin-bottom: 12px; position: relative;
+            width: 100%;
+            aspect-ratio: 9 / 14;
+            max-height: 460px;
+            border-radius: 14px;
+            overflow: hidden;
+            border: 2px solid var(--border);
+            background: #000000;
+            margin-bottom: 14px;
+            position: relative;
         }
-        .screenshot-box img { width: 100%; height: 100%; object-fit: cover; position: relative; z-index: 2; }
+        .screenshot-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            position: relative;
+            z-index: 2;
+        }
         .screenshot-fallback {
             position: absolute; inset: 0; display: flex; flex-direction: column;
             align-items: center; justify-content: center; text-align: center;
             color: var(--text-muted); font-size: 13px; font-weight: 600; padding: 10px; z-index: 1;
         }
-        .visual-step-card p { font-size: 0.88rem; color: var(--text-muted); }
+        .visual-step-card p { font-size: 0.89rem; color: var(--text-muted); }
 
         /* --- Installment (কিস্তি) Flowchart Section --- */
         .flowchart-wrap {
             background: var(--black); color: #FFFFFF;
-            border: 1px solid #27272A; border-radius: 22px; padding: 36px 20px;
+            border: 1px solid #27272A; border-radius: 22px; padding: 42px 24px;
         }
         .flowchart-wrap .sec-head p { color: #A1A1AA; }
         .flow-diagram { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; margin-bottom: 28px; }
@@ -384,32 +446,117 @@
         .feature-card h3 { font-size: 1.08rem; margin-bottom: 8px; }
         .feature-card p { font-size: 0.9rem; color: var(--text-muted); }
 
-        /* --- Unified Footer (With Site Logo) --- */
-        .footer { background: var(--footer-bg); color: #A1A1AA; padding: 56px 0 26px; margin-top: 40px; border-top: 3px solid var(--blue); }
-        .footer-grid { display: grid; grid-template-columns: 1.5fr 1fr 1fr 1fr; gap: 30px; }
-        .footer-logo { display: inline-block; background: #FFFFFF; padding: 6px 12px; border-radius: 10px; margin-bottom: 14px; }
-        .footer-logo img { height: 40px; width: auto; }
-        .footer-affiliate-box {
-            margin-top: 12px; padding: 10px 12px; border-radius: 10px;
-            background: rgba(255,255,255,0.05); border: 1px solid #27272A; font-size: 0.82rem; color: #D4D4D8;
+        /* --- Unique Modern Premium Footer --- */
+        .footer {
+            background: radial-gradient(circle at 50% 0%, rgba(37, 99, 235, 0.14), transparent 55%), var(--footer-bg);
+            color: #A1A1AA;
+            padding: 0 0 28px;
+            margin-top: 60px;
+            border-top: 2px solid var(--blue);
+            position: relative;
         }
-        .footer h4 { color: #FFFFFF; font-size: 1.05rem; margin-bottom: 14px; }
-        .footer ul { list-style: none; }
-        .footer ul li { margin-bottom: 8px; }
-        .footer ul li a { font-size: 0.92rem; transition: 0.2s; }
-        .footer ul li a:hover { color: var(--blue); padding-left: 4px; }
-        .footer-bottom { text-align: center; margin-top: 38px; padding-top: 20px; border-top: 1px solid #27272A; font-size: 0.85rem; }
+        .footer-top-cta {
+            background: linear-gradient(135deg, #1E3A8A 0%, #2563EB 100%);
+            color: #FFFFFF;
+            border-radius: 20px;
+            padding: 26px 28px;
+            transform: translateY(-34px);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 18px;
+            box-shadow: 0 16px 36px rgba(37, 99, 235, 0.32);
+            border: 1px solid rgba(255,255,255,0.18);
+        }
+        .footer-top-cta h3 { font-size: clamp(1.15rem, 2.5vw, 1.45rem); margin-bottom: 3px; }
+        .footer-top-cta p { font-size: 0.9rem; color: rgba(255,255,255,0.88); }
+        .footer-cta-btn {
+            background: #FFFFFF;
+            color: #1D4ED8;
+            padding: 11px 22px;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 0.92rem;
+            white-space: nowrap;
+            transition: 0.2s;
+            box-shadow: 0 6px 16px rgba(0,0,0,0.2);
+        }
+        .footer-cta-btn:hover { transform: translateY(-2px); background: #F4F6FA; }
 
-        /* --- Floating WhatsApp CTA --- */
-        .wa-float {
-            position: fixed; bottom: 24px; left: 22px; z-index: 999;
-            background: var(--green); color: #FFFFFF; border-radius: 50px;
-            padding: 11px 18px 11px 14px; display: flex; align-items: center; gap: 9px;
-            font-weight: 700; font-size: 14px; border: 2px solid #FFFFFF;
-            box-shadow: 0 10px 25px rgba(22, 163, 74, 0.45);
-            animation: waPulse 2.2s infinite;
+        .footer-grid { display: grid; grid-template-columns: 1.55fr 1fr 1fr 1fr; gap: 32px; padding-top: 8px; }
+        .footer-logo {
+            display: inline-block; background: #FFFFFF; padding: 7px 14px;
+            border-radius: 12px; margin-bottom: 14px;
+            box-shadow: 0 4px 14px rgba(59, 130, 246, 0.2);
         }
-        .wa-float:hover { background: var(--green-dark); transform: translateY(-3px); }
+        .footer-logo img { height: 42px; width: auto; }
+        .footer-trust-pills { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+        .trust-pill {
+            background: rgba(59, 130, 246, 0.14);
+            color: #93C5FD;
+            border: 1px solid rgba(59, 130, 246, 0.3);
+            padding: 3px 10px;
+            border-radius: 20px;
+            font-size: 11.5px;
+            font-weight: 600;
+        }
+        .footer-affiliate-box {
+            margin-top: 14px; padding: 10px 12px; border-radius: 10px;
+            background: rgba(255,255,255,0.04); border: 1px solid #27272A; font-size: 0.82rem; color: #D4D4D8;
+        }
+        .footer h4 {
+            color: #FFFFFF; font-size: 1.05rem; margin-bottom: 16px;
+            display: inline-block; padding-bottom: 6px;
+            border-bottom: 2px solid var(--blue);
+        }
+        .footer ul { list-style: none; }
+        .footer ul li { margin-bottom: 9px; }
+        .footer ul li a {
+            font-size: 0.92rem; transition: 0.2s;
+            display: inline-flex; align-items: center; gap: 6px;
+        }
+        .footer ul li a::before { content: '›'; color: var(--blue); font-weight: 700; }
+        .footer ul li a:hover { color: #FFFFFF; transform: translateX(4px); }
+        .footer-bottom {
+            display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;
+            margin-top: 40px; padding-top: 20px; border-top: 1px solid #27272A; font-size: 0.85rem;
+        }
+        .footer-bottom-links { display: flex; gap: 16px; }
+        .footer-bottom-links a:hover { color: var(--blue); }
+
+        /* --- Floating WhatsApp CTA with Typing Animation ("হেল্পলাইন") --- */
+        .wa-float {
+            position: fixed; bottom: 22px; left: 20px; z-index: 999;
+            background: linear-gradient(135deg, #16A34A, #15803D);
+            color: #FFFFFF; border-radius: 50px;
+            padding: 10px 18px 10px 14px;
+            display: flex; align-items: center; gap: 10px;
+            font-weight: 700; font-size: 15px;
+            border: 2px solid #FFFFFF;
+            box-shadow: 0 10px 26px rgba(22, 163, 74, 0.45);
+            animation: waPulse 2.2s infinite;
+            transition: transform 0.2s ease;
+        }
+        .wa-float:hover { transform: translateY(-3px) scale(1.03); }
+        .wa-float svg { flex-shrink: 0; }
+        .wa-typing-text {
+            display: inline-block;
+            overflow: hidden;
+            white-space: nowrap;
+            border-right: 2px solid #FFFFFF;
+            width: 0;
+            animation: typingHelpline 3.2s steps(10, end) infinite, blinkCaret 0.7s step-end infinite;
+        }
+        @keyframes typingHelpline {
+            0%, 10% { width: 0; }
+            45%, 80% { width: 72px; }
+            95%, 100% { width: 0; }
+        }
+        @keyframes blinkCaret {
+            from, to { border-color: transparent; }
+            50% { border-color: #FFFFFF; }
+        }
         @keyframes waPulse {
             0% { box-shadow: 0 0 0 0 rgba(22, 163, 74, 0.65); }
             70% { box-shadow: 0 0 0 14px rgba(22, 163, 74, 0); }
@@ -417,17 +564,24 @@
         }
 
         /* --- Responsive --- */
-        @media (max-width: 1100px) { .nav-links { display: none; } .hamburger { display: inline-flex; } }
+        @media (max-width: 1050px) {
+            .nav-links { display: none; }
+            .hamburger { display: inline-flex; }
+        }
         @media (max-width: 900px) {
             .flow-diagram { grid-template-columns: repeat(2, 1fr); }
             .flow-node::after, .flow-node::before { display: none; }
             .footer-grid { grid-template-columns: 1fr 1fr; }
         }
         @media (max-width: 600px) {
-            .nav-logo img { height: 31px; } .nav-logo { padding: 3px 7px; }
+            .navbar-wrap { padding: 0 10px; top: 6px; }
+            .navbar { padding: 8px 10px; border-radius: 16px; }
+            .nav-logo { padding: 6px 14px; }
+            .nav-logo img { height: 42px; }
             .flow-diagram, .footer-grid { grid-template-columns: 1fr; }
-            .wa-float span { display: none; }
-            .wa-float { padding: 13px; border-radius: 50%; bottom: 18px; left: 16px; }
+            .footer-top-cta { padding: 20px 18px; text-align: center; justify-content: center; }
+            .footer-bottom { justify-content: center; text-align: center; }
+            .wa-float { bottom: 16px; left: 14px; padding: 9px 15px 9px 12px; font-size: 14px; }
         }
     </style>
 </head>
@@ -439,18 +593,35 @@
 
     <div class="overlay" id="menuOverlay" onclick="toggleMenu()"></div>
 
-    <!-- Unified Header (Same Across All Pages) -->
-    <header class="navbar">
-        <div class="container nav-container">
-            <a href="index.html" class="nav-logo" aria-label="Home">
-                <img src="acs-rakib'sclassroom.webp" alt="ACS Affiliate Partner" width="175" height="40">
-            </a>
+    <!-- Unique Centered-Logo Header: Dark/Light on Left, Big Logo in Center, Menu on Right -->
+    <div class="navbar-wrap">
+        <header class="navbar">
+            <div class="nav-top-row">
+                <!-- Left: Dark/Light Mode Toggle -->
+                <div class="nav-left-slot">
+                    <button class="icon-btn" id="themeToggle" aria-label="Dark Light Mode" title="Dark/Light Mode">☀️</button>
+                </div>
 
+                <!-- Center: Bigger Logo -->
+                <div class="nav-center-slot">
+                    <a href="index.html" class="nav-logo" aria-label="Home">
+                        <img src="acs-rakib'sclassroom.webp" alt="ACS, ACS Future School and Rakib's Classroom Official Affiliate Partner" width="210" height="48">
+                    </a>
+                </div>
+
+                <!-- Right: Mobile Menu Button -->
+                <div class="nav-right-slot">
+                    <button class="icon-btn hamburger" onclick="toggleMenu()" aria-label="Open Menu">☰</button>
+                </div>
+            </div>
+
+            <!-- Desktop Navigation Links -->
             <nav class="nav-links" aria-label="Main Navigation">
                 <a href="index.html">Home</a>
                 <div class="dropdown">
                     <a href="courses.html" class="dropbtn active">Academic Program ▾</a>
                     <div class="dropdown-content">
+                        <a href="courses.html">All Courses <span>›</span></a>
                         <a href="class6.html">Class 6 <span>›</span></a>
                         <a href="class7.html">Class 7 <span>›</span></a>
                         <a href="class8.html">Class 8 <span>›</span></a>
@@ -458,31 +629,26 @@
                         <a href="class10.html">Class 10 / SSC 28 <span>›</span></a>
                     </div>
                 </div>
-                <a href="acs-ssc-27-frb.html" class="nav-badge-hot">FRB</a>
+                <a href="ssc27.html" class="nav-badge-hot">FRB / SSC 27</a>
                 <a href="hsc28.html">HSC 28</a>
                 <a href="installment.html" class="nav-installment">Installment (কিস্তি)</a>
                 <a href="Panel.html">Teacher Panel</a>
                 <a href="Contact.html">Contact</a>
                 <a href="about.html">About Us</a>
             </nav>
-
-            <div class="nav-right">
-                <button class="icon-btn" id="themeToggle" aria-label="Dark Light Mode">🌙</button>
-                <button class="icon-btn hamburger" onclick="toggleMenu()" aria-label="Open Menu">☰</button>
-            </div>
-        </div>
-    </header>
+        </header>
+    </div>
 
     <!-- Mobile Sidebar -->
     <aside class="sidebar" id="sideMenu">
         <div class="sidebar-head">
-            <img src="acs-rakib'sclassroom.webp" alt="Logo" style="height:30px; background:#fff; padding:2px 6px; border-radius:6px;">
+            <img src="acs-rakib'sclassroom.webp" alt="Logo" style="height:34px; background:#fff; padding:3px 8px; border-radius:8px;">
             <button class="icon-btn" onclick="toggleMenu()" aria-label="Close">✕</button>
         </div>
         <nav class="sidebar-nav">
             <a href="index.html">Home</a>
             <a href="#" id="mobileAccBtn" class="active-link">Academic Program <span>▾</span></a>
-            <div class="acc-mobile-body" id="mobileAccBody" style="max-height: 300px;">
+            <div class="acc-mobile-body" id="mobileAccBody" style="max-height: 320px;">
                 <a href="courses.html">All Courses</a>
                 <a href="class6.html">Class 6</a>
                 <a href="class7.html">Class 7</a>
@@ -490,7 +656,7 @@
                 <a href="class9.html" style="color:var(--blue); font-weight:700;">Class 9 / SSC 29</a>
                 <a href="class10.html">Class 10 / SSC 28</a>
             </div>
-            <a href="acs-ssc-27-frb.html">FRB (SSC 27)</a>
+            <a href="ssc27.html" style="color:var(--blue);">FRB (SSC 27)</a>
             <a href="hsc28.html">HSC 28</a>
             <a href="installment.html" style="background:var(--blue-soft); color:var(--blue);">Installment (কিস্তি)</a>
             <a href="Panel.html">Teacher Panel</a>
@@ -584,48 +750,48 @@
             <div class="course-grid" id="courseGrid27"></div>
         </section>
 
-        <!-- Visual Admission Guide (Screenshots Section - ALWAYS VISIBLE) -->
+        <!-- Visual Admission Guide (Same as Home Page: Step1.jpg, Step2.jpg, Step3.jpg) -->
         <section class="section container" id="how-to-enroll">
             <div class="visual-guide-wrap">
                 <div class="sec-head">
                     <h2>কীভাবে ভর্তি হবেন ও সর্বোচ্চ ডিসকাউন্ট পাবেন?</h2>
-                    <p>নিচের স্ক্রিনশটগুলো দেখে মাত্র ২ মিনিটে আপনার ভর্তি ও সর্বোচ্চ ডিসকাউন্ট নিশ্চিত করুন</p>
+                    <p>নিচের ৩টি স্ক্রিনশট দেখে মাত্র ২ মিনিটে আপনার ভর্তি ও সর্বোচ্চ ডিসকাউন্ট নিশ্চিত করুন</p>
                 </div>
                 <div class="visual-steps-grid">
                     <div class="visual-step-card">
                         <div class="v-step-head">
                             <div class="v-step-num">১</div>
-                            <h4>ভর্তি লিংকে ক্লিক করুন</h4>
+                            <h4>প্যাকেজ বেছে "কোর্সটি কিনুন" ক্লিক করুন</h4>
                         </div>
                         <div class="screenshot-box">
-                            <img data-guide="step1.webp" alt="ধাপ ১: কোর্স নির্বাচন" loading="lazy" decoding="async">
-                            <div class="screenshot-fallback">📸 স্ক্রিনশট ১<br>(step1.webp)</div>
+                            <img src="Step1.jpg" alt="ধাপ ১: প্যাকেজ নির্বাচন ও কোর্সটি কিনুন বাটনে ক্লিক - ACS Rakib's Classroom" loading="lazy" decoding="async" onerror="this.style.display='none'">
+                            <div class="screenshot-fallback">📸 স্ক্রিনশট ১<br>(Step1.jpg)</div>
                         </div>
-                        <p>আপনার ক্লাসের কোর্সের <strong>"ভর্তি হোন ➔"</strong> বাটনে ক্লিক করে অফিশিয়াল কোর্স পেজে যান।</p>
+                        <p>আমাদের লিংকে ঢুকে <strong>Course Only</strong> অথবা <strong>Course + Books</strong> সিলেক্ট করে নিচের <strong>"কোর্সটি কিনুন"</strong> বাটনে ক্লিক করুন।</p>
                     </div>
 
                     <div class="visual-step-card">
                         <div class="v-step-head">
                             <div class="v-step-num">২</div>
-                            <h4>ডিসকাউন্ট (SAVE) চেক করুন</h4>
+                            <h4>সব ডিসকাউন্ট ও SAVE কোড চেক করুন</h4>
                         </div>
                         <div class="screenshot-box">
-                            <img data-guide="step2.webp" alt="ধাপ ২: ডিসকাউন্ট চেক" loading="lazy" decoding="async">
-                            <div class="screenshot-fallback">📸 স্ক্রিনশট ২<br>(step2.webp)</div>
+                            <img src="Step2.jpg" alt="ধাপ ২: কুপন ছাড়, এক্স-স্টুডেন্ট ছাড় এবং অ্যাফিলিয়েট SAVE ডিসকাউন্ট অটোমেটিক অ্যাপ্লাইড" loading="lazy" decoding="async" onerror="this.style.display='none'">
+                            <div class="screenshot-fallback">📸 স্ক্রিনশট ২<br>(Step2.jpg)</div>
                         </div>
-                        <p>আমাদের অ্যাফিলিয়েট লিংক দিয়ে ঢুকলে চলমান সর্বোচ্চ ডিসকাউন্ট স্বয়ংক্রিয়ভাবে যুক্ত থাকবে।</p>
+                        <p>চেকআউট পেজে দেখবেন কুপন ছাড়, এক্স-স্টুডেন্ট ছাড় ও <strong>অ্যাফিলিয়েট (SAVE ✓)</strong> অটোমেটিক অ্যাপ্লাই হয়ে মোট দাম কমে গেছে।</p>
                     </div>
 
                     <div class="visual-step-card">
                         <div class="v-step-head">
                             <div class="v-step-num">৩</div>
-                            <h4>পেমেন্ট করে ক্লাস শুরু করুন</h4>
+                            <h4>বিকাশ/কার্ডে পেমেন্ট করে ক্লাস শুরু করুন</h4>
                         </div>
                         <div class="screenshot-box">
-                            <img data-guide="step3.webp" alt="ধাপ ৩: পেমেন্ট সম্পন্ন" loading="lazy" decoding="async">
-                            <div class="screenshot-fallback">📸 স্ক্রিনশট ৩<br>(step3.webp)</div>
+                            <img src="Step3.jpg" alt="ধাপ ৩: বিকাশ নম্বর দিয়ে Confirm করে পেমেন্ট সম্পন্ন করুন" loading="lazy" decoding="async" onerror="this.style.display='none'">
+                            <div class="screenshot-fallback">📸 স্ক্রিনশট ৩<br>(Step3.jpg)</div>
                         </div>
-                        <p>বিকাশ, নগদ, রকেট বা কার্ডে পেমেন্ট সম্পন্ন করলেই সাথে সাথে ড্যাশবোর্ডে ক্লাস পেয়ে যাবেন।</p>
+                        <p>বিকাশ নম্বর দিয়ে <strong>Confirm</strong> করে পেমেন্ট সম্পন্ন করলেই সাথে সাথে ড্যাশবোর্ডে ক্লাস ও লেকচার শিট পেয়ে যাবেন।</p>
                     </div>
                 </div>
             </div>
@@ -706,91 +872,257 @@
         </section>
     </main>
 
-    <!-- Unified Footer -->
+    <!-- Unique Modern Premium Footer -->
     <footer class="footer">
-        <div class="container footer-grid">
-            <div>
-                <a href="index.html" class="footer-logo">
-                    <img src="acs-rakib'sclassroom.webp" alt="ACS & Rakib's Classroom Logo" loading="lazy" width="165" height="40">
-                </a>
-                <p style="font-size:0.9rem; line-height:1.65;">Rakib's Classroom ও ACS Future School-এর অফিশিয়াল যৌথ অ্যাফিলিয়েট পার্টনার। সঠিক গাইডলাইন ও বিশেষ ডিসকাউন্টে ভর্তি হওয়ার বিশ্বস্ত মাধ্যম।</p>
-                <div class="footer-affiliate-box">
-                    <strong>অ্যাফিলিয়েট ডিসক্লেইমার:</strong> এটি একটি অনুমোদিত অ্যাফিলিয়েট পার্টনার ওয়েবসাইট।
+        <div class="container">
+            <!-- Top Floating Support Strip -->
+            <div class="footer-top-cta">
+                <div>
+                    <h3>ভর্তি বা কিস্তি নিয়ে কোনো প্রশ্ন আছে?</h3>
+                    <p>সরাসরি আমাদের অ্যাফিলিয়েট হেল্পলাইনে মেসেজ দিন — সর্বোচ্চ ডিসকাউন্ট (SAVE) নিশ্চিত করুন।</p>
+                </div>
+                <a href="https://wa.me/8801778682815?text=আসসালামু%20আলাইকুম,%20কোর্সে%20ভর্তি%20ও%20ডিসকাউন্ট%20সম্পর্কে%20জানতে%20চাই।" target="_blank" rel="noopener" class="footer-cta-btn">💬 WhatsApp হেল্পলাইন ➔</a>
+            </div>
+
+            <div class="footer-grid">
+                <div>
+                    <a href="index.html" class="footer-logo">
+                        <img src="acs-rakib'sclassroom.webp" alt="ACS & Rakib's Classroom Logo" loading="lazy" width="165" height="42">
+                    </a>
+                    <p style="font-size:0.9rem; line-height:1.65;">Rakib's Classroom ও ACS Future School-এর অফিশিয়াল যৌথ অ্যাফিলিয়েট পার্টনার। ২০২৭ সালের একাডেমিক কোর্সে সঠিক গাইডলাইন ও বিশেষ ডিসকাউন্টে ভর্তি হওয়ার বিশ্বস্ত মাধ্যম।</p>
+                    <div class="footer-trust-pills">
+                        <span class="trust-pill">✔ Official Partner</span>
+                        <span class="trust-pill">✔ Auto SAVE Discount</span>
+                        <span class="trust-pill">✔ 24/7 Support</span>
+                    </div>
+                    <div class="footer-affiliate-box">
+                        <strong>অ্যাফিলিয়েট ডিসক্লেইমার:</strong> এটি একটি অনুমোদিত অ্যাফিলিয়েট পার্টনার ওয়েবসাইট।
+                    </div>
+                </div>
+                <div>
+                    <h4>একাডেমিক প্রোগ্রাম ২০২৭</h4>
+                    <ul>
+                        <li><a href="class6.html">ষষ্ঠ শ্রেণি একাডেমিক</a></li>
+                        <li><a href="class7.html">সপ্তম শ্রেণি একাডেমিক</a></li>
+                        <li><a href="class8.html">অষ্টম শ্রেণি একাডেমিক</a></li>
+                        <li><a href="class9.html">নবম শ্রেণি / SSC 29</a></li>
+                        <li><a href="class10.html">দশম শ্রেণি / SSC 28</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>স্পেশাল ব্যাচ ও লিংক</h4>
+                    <ul>
+                        <li><a href="ssc27.html">SSC 27 Master & FRB</a></li>
+                        <li><a href="hsc28.html">HSC 28 Academic Batch</a></li>
+                        <li><a href="courses.html">সকল কোর্স দেখুন</a></li>
+                        <li><a href="installment.html" style="color:#60A5FA; font-weight:700;">কিস্তিতে ভর্তি (Installment)</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>সাপোর্ট ও যোগাযোগ</h4>
+                    <ul>
+                        <li><a href="Panel.html">শিক্ষক প্যানেল</a></li>
+                        <li><a href="#how-to-enroll">কীভাবে ভর্তি হবেন?</a></li>
+                        <li><a href="about.html">আমাদের সম্পর্কে</a></li>
+                        <li><a href="Contact.html">যোগাযোগ করুন</a></li>
+                        <li><a href="Policy.html">প্রাইভেসি পলিসি</a></li>
+                    </ul>
                 </div>
             </div>
-            <div>
-                <h4>একাডেমিক প্রোগ্রাম ২০২৭</h4>
-                <ul>
-                    <li><a href="class6.html">ষষ্ঠ শ্রেণি একাডেমিক</a></li>
-                    <li><a href="class7.html">সপ্তম শ্রেণি একাডেমিক</a></li>
-                    <li><a href="class8.html">অষ্টম শ্রেণি একাডেমিক</a></li>
-                    <li><a href="class9.html">নবম শ্রেণি / SSC 29</a></li>
-                    <li><a href="class10.html">দশম শ্রেণি / SSC 28</a></li>
-                </ul>
+
+            <div class="footer-bottom">
+                <p>&copy; 2027 Rakib's Classroom × ACS Official Affiliate Partner. All Rights Reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="Policy.html">Privacy Policy</a>
+                    <a href="Contact.html">Contact</a>
+                    <a href="about.html">About Us</a>
+                </div>
             </div>
-            <div>
-                <h4>স্পেশাল ব্যাচ ও লিংক</h4>
-                <ul>
-                    <li><a href="acs-ssc-27-frb.html">SSC 27 Master & FRB</a></li>
-                    <li><a href="hsc28.html">HSC 28 Academic Batch</a></li>
-                    <li><a href="courses.html">সকল কোর্স দেখুন</a></li>
-                    <li><a href="installment.html" style="color:#60A5FA; font-weight:700;">কিস্তিতে ভর্তি (Installment)</a></li>
-                </ul>
-            </div>
-            <div>
-                <h4>সাপোর্ট ও যোগাযোগ</h4>
-                <ul>
-                    <li><a href="Panel.html">শিক্ষক প্যানেল</a></li>
-                    <li><a href="#how-to-enroll">কীভাবে ভর্তি হবেন?</a></li>
-                    <li><a href="about.html">আমাদের সম্পর্কে</a></li>
-                    <li><a href="Contact.html">যোগাযোগ করুন</a></li>
-                    <li><a href="Policy.html">প্রাইভেসি পলিসি</a></li>
-                </ul>
-            </div>
-        </div>
-        <div class="container footer-bottom">
-            <p>&copy; 2027 Rakib's Classroom × ACS Official Affiliate Partner. All Rights Reserved.</p>
         </div>
     </footer>
 
-    <!-- Floating WhatsApp CTA -->
-    <a href="https://wa.me/8801778682815" class="wa-float" target="_blank" rel="noopener" aria-label="WhatsApp Support">
-        <svg width="22" height="22" fill="currentColor" viewBox="0 0 16 16"><path d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.933 7.933 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.898 7.898 0 0 0 13.6 2.326zM7.994 14.521a6.575 6.575 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.557 6.557 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592zm3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.729.729 0 0 0-.529.247c-.182.198-.691.677-.691 1.654s.71 1.916.81 2.049c.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943s-.182-.15-.38-.25z"/></svg>
-        <span>ভর্তির সাহায্যে মেসেজ দিন</span>
+    <!-- Floating WhatsApp CTA with Typing Animation ("হেল্পলাইন") -->
+    <a href="https://wa.me/8801778682815" class="wa-float" target="_blank" rel="noopener" aria-label="WhatsApp Helpline">
+        <svg width="24" height="24" fill="currentColor" viewBox="0 0 16 16"><path d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.933 7.933 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.898 7.898 0 0 0 13.6 2.326zM7.994 14.521a6.575 6.575 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.557 6.557 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592zm3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.729.729 0 0 0-.529.247c-.182.198-.691.677-.691 1.654s.71 1.916.81 2.049c.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943s-.182-.15-.38-.25z"/></svg>
+        <span class="wa-typing-text">হেল্পলাইন</span>
     </a>
 
     <script>
         const IMG_BASE = "";
         const WA_LINK = "https://wa.me/8801778682815";
 
-        /* CLASS 9 (SSC 29) ALL 8 COURSES */
+        /* CLASS 9 (SSC 29) ALL 8 COURSES WITH UPDATED WEBP & SEO ALT TEXT */
         const COURSES_CLASS9 = [
-            { dept: ["science"], tag: "Class 9 Science", title: "ক্লাস ৯ Science একাডেমিক কোর্স ২০২৭", desc: "বিজ্ঞান বিভাগের সকল বিষয়ের ফুল সিলেবাস প্রস্তুতি।", img: "acs-class-9-course.webp", price: "৳১৪,০০০", old: "৳১৬,০০০", link: "https://rakibsclassroom.com/bundles/acs-class-9-science-full?ref=SAVE" },
-            { dept: ["science"], tag: "Class 9 PCMMB", title: "ক্লাস ৯ — PCMMB বান্ডেল একাডেমিক কোর্স ২০২৭", desc: "পদার্থ, রসায়ন, গণিত, উচ্চতর গণিত ও জীববিজ্ঞান বান্ডেল।", img: "acs-class-9-course.webp", price: "৳৯,০০০", old: "৳১০,০০০", link: "https://rakibsclassroom.com/bundles/acs-class-9-pcmmb?ref=SAVE" },
-            { dept: ["science"], tag: "Class 9 EBI", title: "ক্লাস ৯ — বাংলা + ইংরেজি + BGS + ICT + ধর্ম + কৃষি", desc: "বিজ্ঞান বিভাগের জেনারেল সাবজেক্টগুলোর ফুল সিলেবাস।", img: "acs-class-9-course.webp", price: "৳৬,০০০", old: "৳৭,০০০", link: "https://rakibsclassroom.com/bundles/acs-class-9-ebi?ref=SAVE" },
-            { dept: ["commerce"], tag: "Class 9 Commerce", title: "ক্লাস ৯ ব্যবসায় শিক্ষা একাডেমিক কোর্স ২০২৭", desc: "ব্যবসায় শিক্ষা বিভাগের সকল বিষয়ের পূর্ণাঙ্গ প্রস্তুতি।", img: "acs-class-9-course.webp", price: "৳১১,০০০", old: "৳১৩,০০০", link: "https://rakibsclassroom.com/bundles/acs-class-9-commerce-full?ref=SAVE" },
-            { dept: ["commerce"], tag: "Class 9 Commerce", title: "ক্লাস ৯ ব্যবসায় শিক্ষা — গ্রুপ সাবজেক্ট", desc: "হিসাববিজ্ঞান, ফিন্যান্স ও ব্যবসায় উদ্যোগ ফুল সিলেবাস।", img: "acs-class-9-course.webp", price: "৳৬,০০০", old: "৳৮,০০০", link: "https://rakibsclassroom.com/bundles/class-9-commerce-group-bundle?ref=SAVE" },
-            { dept: ["commerce", "arts"], tag: "Class 9 Compulsory", title: "ক্লাস ৯ — বাংলা + ইংরেজি + সাধারণ গণিত + ICT + ধর্ম + সাধারণ বিজ্ঞান + কৃষি", desc: "মানবিক ও ব্যবসায় শিক্ষার সকল আবশ্যিক বিষয় একসাথে।", img: "acs-class-9-course.webp", price: "৳৭,০০০", old: "৳৯,০০০", link: "https://rakibsclassroom.com/bundles/class-9-arts-commerce-compulsory?ref=SAVE" },
-            { dept: ["arts"], tag: "Class 9 Arts", title: "ক্লাস ৯ Arts একাডেমিক কোর্স ২০২৭", desc: "মানবিক বিভাগের সকল বিষয়ের ফুল ইয়ার প্রস্তুতি।", img: "acs-class-9-course.webp", price: "৳১১,০০০", old: "৳১৩,০০০", link: "https://rakibsclassroom.com/bundles/acs-class-9-arts-full?ref=SAVE" },
-            { dept: ["arts"], tag: "Class 9 Arts", title: "ক্লাস ৯ মানবিক — গ্রুপ সাবজেক্ট", desc: "মানবিক বিভাগের গ্রুপ সাবজেক্টগুলোর ফুল সিলেবাস।", img: "acs-class-9-course.webp", price: "৳৬,০০০", old: "৳৮,০০০", link: "https://rakibsclassroom.com/bundles/acs-class-9-arts-group-bundle?ref=SAVE" }
+            {
+                dept: ["science"], tag: "Class 9 Science",
+                title: "ক্লাস ৯ Science একাডেমিক কোর্স ২০২৭",
+                desc: "বিজ্ঞান বিভাগের সকল বিষয়ের ফুল সিলেবাস প্রস্তুতি।",
+                img: "acs-rakib'sclassroom-class-9.webp",
+                alt: "ACS Rakib's Classroom Class 9 Science Academic Course 2027 Full Syllabus Discount WhatsApp 01778682815",
+                price: "৳১৪,০০০", old: "৳১৬,০০০",
+                link: "https://rakibsclassroom.com/bundles/acs-class-9-science-full?ref=SAVE"
+            },
+            {
+                dept: ["science"], tag: "Class 9 PCMMB",
+                title: "ক্লাস ৯ — PCMMB বান্ডেল একাডেমিক কোর্স ২০২৭",
+                desc: "পদার্থ, রসায়ন, গণিত, উচ্চতর গণিত ও জীববিজ্ঞান বান্ডেল।",
+                img: "acs-rakib'sclassroom-class-9-pcmmb.webp",
+                alt: "ACS Rakib's Classroom Class 9 PCMMB Bundle Academic Course 2027 Discount WhatsApp 01778682815",
+                price: "৳৯,০০০", old: "৳১০,০০০",
+                link: "https://rakibsclassroom.com/bundles/acs-class-9-pcmmb?ref=SAVE"
+            },
+            {
+                dept: ["science"], tag: "Class 9 EBI",
+                title: "ক্লাস ৯ — বাংলা + ইংরেজি + BGS + ICT + ধর্ম + কৃষি",
+                desc: "বিজ্ঞান বিভাগের জেনারেল সাবজেক্টগুলোর ফুল সিলেবাস।",
+                img: "acs-rakib'sclassroom-class-9-general.webp",
+                alt: "ACS Rakib's Classroom Class 9 General EBI Bangla English BGS ICT Academic Course 2027 WhatsApp 01778682815",
+                price: "৳৬,০০০", old: "৳৭,০০০",
+                link: "https://rakibsclassroom.com/bundles/acs-class-9-ebi?ref=SAVE"
+            },
+            {
+                dept: ["commerce"], tag: "Class 9 Commerce",
+                title: "ক্লাস ৯ ব্যবসায় শিক্ষা একাডেমিক কোর্স ২০২৭",
+                desc: "ব্যবসায় শিক্ষা বিভাগের সকল বিষয়ের পূর্ণাঙ্গ প্রস্তুতি।",
+                img: "acs-rakib'sclassroom-class-9-commerce.webp",
+                alt: "ACS Rakib's Classroom Class 9 Commerce Full Syllabus Academic Course 2027 Discount WhatsApp 01778682815",
+                price: "৳১১,০০০", old: "৳১৩,০০০",
+                link: "https://rakibsclassroom.com/bundles/acs-class-9-commerce-full?ref=SAVE"
+            },
+            {
+                dept: ["commerce"], tag: "Class 9 Commerce",
+                title: "ক্লাস ৯ ব্যবসায় শিক্ষা — গ্রুপ সাবজেক্ট",
+                desc: "হিসাববিজ্ঞান, ফিন্যান্স ও ব্যবসায় উদ্যোগ ফুল সিলেবাস।",
+                img: "acs-rakib'sclassroom-class-9-commerce-group-subject.webp",
+                alt: "ACS Rakib's Classroom Class 9 Commerce Group Subject Bundle 2027 Discount WhatsApp 01778682815",
+                price: "৳৬,০০০", old: "৳৮,০০০",
+                link: "https://rakibsclassroom.com/bundles/class-9-commerce-group-bundle?ref=SAVE"
+            },
+            {
+                dept: ["commerce", "arts"], tag: "Class 9 Compulsory",
+                title: "ক্লাস ৯ — বাংলা + ইংরেজি + সাধারণ গণিত + ICT + ধর্ম + সাধারণ বিজ্ঞান + কৃষি",
+                desc: "মানবিক ও ব্যবসায় শিক্ষার সকল আবশ্যিক বিষয় একসাথে।",
+                img: "acs-rakib'sclassroom-class-9-general-subject.webp",
+                alt: "ACS Rakib's Classroom Class 9 Arts Commerce Compulsory General Math Bangla English ICT Course 2027 WhatsApp 01778682815",
+                price: "৳৭,০০০", old: "৳৯,০০০",
+                link: "https://rakibsclassroom.com/bundles/class-9-arts-commerce-compulsory?ref=SAVE"
+            },
+            {
+                dept: ["arts"], tag: "Class 9 Arts",
+                title: "ক্লাস ৯ Arts একাডেমিক কোর্স ২০২৭",
+                desc: "মানবিক বিভাগের সকল বিষয়ের ফুল ইয়ার প্রস্তুতি।",
+                img: "acs-rakib'sclassroom-class-9-arts.webp",
+                alt: "ACS Rakib's Classroom Class 9 Arts Humanities Full Syllabus Academic Course 2027 Discount WhatsApp 01778682815",
+                price: "৳১১,০০০", old: "৳১৩,০০০",
+                link: "https://rakibsclassroom.com/bundles/acs-class-9-arts-full?ref=SAVE"
+            },
+            {
+                dept: ["arts"], tag: "Class 9 Arts",
+                title: "ক্লাস ৯ মানবিক — গ্রুপ সাবজেক্ট",
+                desc: "মানবিক বিভাগের গ্রুপ সাবজেক্টগুলোর ফুল সিলেবাস।",
+                img: "acs-rakib'sclassroom-9-arts-group-subject.webp",
+                alt: "ACS Rakib's Classroom Class 9 Arts Group Subject Bundle 2027 Discount WhatsApp 01778682815",
+                price: "৳৬,০০০", old: "৳৮,০০০",
+                link: "https://rakibsclassroom.com/bundles/acs-class-9-arts-group-bundle?ref=SAVE"
+            }
         ];
 
-        /* CLASS 10 (SSC 28) ALL 8 COURSES */
+        /* CLASS 10 (SSC 28) ALL 8 COURSES WITH UPDATED WEBP & SEO ALT TEXT */
         const COURSES_CLASS10 = [
-            { dept: ["science"], tag: "Class 10 Science", title: "ক্লাস ১০ Science একাডেমিক কোর্স ২০২৭", desc: "দশম শ্রেণির বিজ্ঞান বিভাগের সকল বিষয়ের পূর্ণাঙ্গ প্রস্তুতি।", img: "acs-ssc-28-course.webp", price: "৳১৪,০০০", old: "৳১৬,০০০", link: "https://rakibsclassroom.com/bundles/acs-class-10-science-full?ref=SAVE" },
-            { dept: ["science"], tag: "Class 10 PCMMB", title: "ক্লাস ১০ — PCMMB বান্ডেল একাডেমিক কোর্স ২০২৭", desc: "পদার্থ, রসায়ন, গণিত, উচ্চতর গণিত ও জীববিজ্ঞান স্পেশাল বান্ডেল।", img: "acs-ssc-28-course.webp", price: "৳৯,০০০", old: "৳১০,০০০", link: "https://rakibsclassroom.com/bundles/acs-class-10-pcmmb?ref=SAVE" },
-            { dept: ["science"], tag: "Class 10 EBI", title: "ক্লাস ১০ — বাংলা + ইংরেজি + BGS + ICT + ধর্ম + কৃষি", desc: "দশম শ্রেণির বিজ্ঞান বিভাগের জেনারেল সাবজেক্টগুলোর ফুল সিলেবাস।", img: "acs-ssc-28-course.webp", price: "৳৬,০০০", old: "৳৭,০০০", link: "https://rakibsclassroom.com/bundles/class-10-ebi?ref=SAVE" },
-            { dept: ["commerce"], tag: "Class 10 Commerce", title: "ক্লাস ১০ ব্যবসায় শিক্ষা একাডেমিক কোর্স ২০২৭", desc: "ব্যবসায় শিক্ষা বিভাগের সকল বিষয়ের ফুল ইয়ার প্রস্তুতি।", img: "acs-ssc-28-course.webp", price: "৳১১,০০০", old: "৳১৩,০০০", link: "https://rakibsclassroom.com/bundles/acs-class-10-commerce-full?ref=SAVE" },
-            { dept: ["commerce"], tag: "Class 10 Commerce", title: "ক্লাস ১০ ব্যবসায় শিক্ষা — গ্রুপ সাবজেক্ট", desc: "হিসাববিজ্ঞান, ফিন্যান্স ও ব্যবসায় উদ্যোগ ফুল সিলেবাস।", img: "acs-ssc-28-course.webp", price: "৳৬,০০০", old: "৳৮,০০০", link: "https://rakibsclassroom.com/bundles/class-10-commerce-group-bundle?ref=SAVE" },
-            { dept: ["commerce", "arts"], tag: "Class 10 Compulsory", title: "ক্লাস ১০ — বাংলা + ইংরেজি + সাধারণ গণিত + ICT + ধর্ম + সাধারণ বিজ্ঞান + কৃষি", desc: "মানবিক ও ব্যবসায় শিক্ষার সকল আবশ্যিক বিষয় একসাথে।", img: "acs-ssc-28-course.webp", price: "৳৭,০০০", old: "৳৯,০০০", link: "https://rakibsclassroom.com/bundles/class-10-arts-commerce-compulsory?ref=SAVE" },
-            { dept: ["arts"], tag: "Class 10 Arts", title: "ক্লাস ১০ Arts একাডেমিক কোর্স ২০২৭", desc: "মানবিক বিভাগের সকল বিষয়ের পূর্ণাঙ্গ প্রস্তুতি।", img: "acs-ssc-28-course.webp", price: "৳১১,০০০", old: "৳১৩,০০০", link: "https://rakibsclassroom.com/bundles/acs-class-10-arts-full?ref=SAVE" },
-            { dept: ["arts"], tag: "Class 10 Arts", title: "ক্লাস ১০ মানবিক — গ্রুপ সাবজেক্ট", desc: "মানবিক বিভাগের গ্রুপ সাবজেক্টগুলোর ফুল সিলেবাস।", img: "acs-ssc-28-course.webp", price: "৳৬,০০০", old: "৳৮,০০০", link: "https://rakibsclassroom.com/bundles/acs-class-10-arts-group-bundle?ref=SAVE" }
+            {
+                dept: ["science"], tag: "Class 10 Science",
+                title: "ক্লাস ১০ Science একাডেমিক কোর্স ২০২৭",
+                desc: "দশম শ্রেণির বিজ্ঞান বিভাগের সকল বিষয়ের পূর্ণাঙ্গ প্রস্তুতি।",
+                img: "acs-rakib'sclassroom-ssc-28.webp",
+                alt: "ACS Rakib's Classroom Class 10 SSC 28 Science Academic Course 2027 Full Syllabus Discount WhatsApp 01778682815",
+                price: "৳১৪,০০০", old: "৳১৬,০০০",
+                link: "https://rakibsclassroom.com/bundles/acs-class-10-science-full?ref=SAVE"
+            },
+            {
+                dept: ["science"], tag: "Class 10 PCMMB",
+                title: "ক্লাস ১০ — PCMMB বান্ডেল একাডেমিক কোর্স ২০২৭",
+                desc: "পদার্থ, রসায়ন, গণিত, উচ্চতর গণিত ও জীববিজ্ঞান স্পেশাল বান্ডেল।",
+                img: "acs-rakib'sclassroom-ssc-28-pcmmb.webp",
+                alt: "ACS Rakib's Classroom Class 10 SSC 28 PCMMB Bundle Academic Course 2027 Discount WhatsApp 01778682815",
+                price: "৳৯,০০০", old: "৳১০,০০০",
+                link: "https://rakibsclassroom.com/bundles/acs-class-10-pcmmb?ref=SAVE"
+            },
+            {
+                dept: ["science"], tag: "Class 10 EBI",
+                title: "ক্লাস ১০ — বাংলা + ইংরেজি + BGS + ICT + ধর্ম + কৃষি",
+                desc: "দশম শ্রেণির বিজ্ঞান বিভাগের জেনারেল সাবজেক্টগুলোর ফুল সিলেবাস।",
+                img: "acs-rakib'sclassroom-ssc-28-general.webp",
+                alt: "ACS Rakib's Classroom Class 10 SSC 28 General EBI Bangla English BGS ICT Course 2027 WhatsApp 01778682815",
+                price: "৳৬,০০০", old: "৳৭,০০০",
+                link: "https://rakibsclassroom.com/bundles/class-10-ebi?ref=SAVE"
+            },
+            {
+                dept: ["commerce"], tag: "Class 10 Commerce",
+                title: "ক্লাস ১০ ব্যবসায় শিক্ষা একাডেমিক কোর্স ২০২৭",
+                desc: "ব্যবসায় শিক্ষা বিভাগের সকল বিষয়ের ফুল ইয়ার প্রস্তুতি।",
+                img: "acs-rakib'sclassroom-ssc-28-commerce.webp",
+                alt: "ACS Rakib's Classroom Class 10 SSC 28 Commerce Full Syllabus Academic Course 2027 Discount WhatsApp 01778682815",
+                price: "৳১১,০০০", old: "৳১৩,০০০",
+                link: "https://rakibsclassroom.com/bundles/acs-class-10-commerce-full?ref=SAVE"
+            },
+            {
+                dept: ["commerce"], tag: "Class 10 Commerce",
+                title: "ক্লাস ১০ ব্যবসায় শিক্ষা — গ্রুপ সাবজেক্ট",
+                desc: "হিসাববিজ্ঞান, ফিন্যান্স ও ব্যবসায় উদ্যোগ ফুল সিলেবাস।",
+                img: "acs-rakib'sclassroom-ssc-28-commerce-group-subject.webp",
+                alt: "ACS Rakib's Classroom Class 10 SSC 28 Commerce Group Subject Bundle 2027 Discount WhatsApp 01778682815",
+                price: "৳৬,০০০", old: "৳৮,০০০",
+                link: "https://rakibsclassroom.com/bundles/class-10-commerce-group-bundle?ref=SAVE"
+            },
+            {
+                dept: ["commerce", "arts"], tag: "Class 10 Compulsory",
+                title: "ক্লাস ১০ — বাংলা + ইংরেজি + সাধারণ গণিত + ICT + ধর্ম + সাধারণ বিজ্ঞান + কৃষি",
+                desc: "মানবিক ও ব্যবসায় শিক্ষার সকল আবশ্যিক বিষয় একসাথে।",
+                img: "acs-rakib'sclassroom-class-10-general.webp",
+                alt: "ACS Rakib's Classroom Class 10 SSC 28 Arts Commerce Compulsory General Math Bangla English ICT Course 2027 WhatsApp 01778682815",
+                price: "৳৭,০০০", old: "৳৯,০০০",
+                link: "https://rakibsclassroom.com/bundles/class-10-arts-commerce-compulsory?ref=SAVE"
+            },
+            {
+                dept: ["arts"], tag: "Class 10 Arts",
+                title: "ক্লাস ১০ Arts একাডেমিক কোর্স ২০২৭",
+                desc: "মানবিক বিভাগের সকল বিষয়ের পূর্ণাঙ্গ প্রস্তুতি।",
+                img: "acs-rakib'sclassroom-ssc-28-arts.webp",
+                alt: "ACS Rakib's Classroom Class 10 SSC 28 Arts Humanities Full Syllabus Academic Course 2027 Discount WhatsApp 01778682815",
+                price: "৳১১,০০০", old: "৳১৩,০০০",
+                link: "https://rakibsclassroom.com/bundles/acs-class-10-arts-full?ref=SAVE"
+            },
+            {
+                dept: ["arts"], tag: "Class 10 Arts",
+                title: "ক্লাস ১০ মানবিক — গ্রুপ সাবজেক্ট",
+                desc: "মানবিক বিভাগের গ্রুপ সাবজেক্টগুলোর ফুল সিলেবাস।",
+                img: "acs-rakib'sclassroom-ssc-28-arts.webp",
+                alt: "ACS Rakib's Classroom Class 10 SSC 28 Arts Group Subject Bundle 2027 Discount WhatsApp 01778682815",
+                price: "৳৬,০০০", old: "৳৮,০০০",
+                link: "https://rakibsclassroom.com/bundles/acs-class-10-arts-group-bundle?ref=SAVE"
+            }
         ];
 
-        /* SSC 27 COURSES */
+        /* SSC 27 COURSES WITH UPDATED WEBP & SEO ALT TEXT */
         const COURSES_SSC27 = [
-            { tag: "SSC 27 Science", title: "SSC 27 Master Course", desc: "১ কোর্সেই SSC 27-এর শতভাগ প্রস্তুতি (বিজ্ঞান বিভাগ)।", img: "acs-ssc-27-course.webp", price: "৳৩,৫০০", old: "৳৬,০০০", link: "https://rakibsclassroom.com/courses/smc27?ref=SAVE" },
-            { tag: "SSC 27 Arts & Comm", title: "SSC Master Course (Arts & Commerce)", desc: "মানবিক ও ব্যবসায় শিক্ষার জন্য SSC 27 মাস্টার কোর্স।", img: "acs-ssc-27-course.webp", price: "৳১,৭০০", old: "৳৩,৫০০", link: "https://rakibsclassroom.com/courses/smc27-artscommerce?ref=SAVE" }
+            {
+                tag: "SSC 27 Science",
+                title: "SSC 27 Master Course",
+                desc: "১ কোর্সেই SSC 27-এর শতভাগ প্রস্তুতি (বিজ্ঞান বিভাগ)।",
+                img: "acs-rakib'sclassroom-ssc-27-frb.webp",
+                alt: "ACS Rakib's Classroom SSC 27 Master Course FRB Science Full Syllabus Discount WhatsApp 01778682815",
+                price: "৳৩,৫০০", old: "৳৬,০০০",
+                link: "https://rakibsclassroom.com/courses/smc27?ref=SAVE"
+            },
+            {
+                tag: "SSC 27 Arts & Comm",
+                title: "SSC Master Course (Arts & Commerce)",
+                desc: "মানবিক ও ব্যবসায় শিক্ষার জন্য SSC 27 মাস্টার কোর্স।",
+                img: "acs-rakib'sclassroom-ssc-27-general.webp",
+                alt: "ACS Rakib's Classroom SSC 27 Master Course Arts and Commerce General Discount WhatsApp 01778682815",
+                price: "৳১,৭০০", old: "৳৩,৫০০",
+                link: "https://rakibsclassroom.com/courses/smc27-artscommerce?ref=SAVE"
+            }
         ];
 
         /* Render Courses Generic Function */
@@ -798,7 +1130,7 @@
             document.getElementById(containerId).innerHTML = list.map(c => `
                 <article class="course-card">
                     <div class="course-thumb">
-                        <img src="${IMG_BASE + c.img}" alt="${c.title}" loading="lazy" onerror="this.src='https://placehold.co/480x270/09090B/FFFFFF?text=${encodeURIComponent(c.tag)}'">
+                        <img src="${IMG_BASE + c.img}" alt="${c.alt}" loading="lazy" onerror="this.src='https://placehold.co/480x270/09090B/FFFFFF?text=${encodeURIComponent(c.tag)}'">
                         <span class="course-badge">${c.tag}</span>
                         <span class="discount-pill">Discount Applied</span>
                     </div>
@@ -864,13 +1196,7 @@
             hero.querySelector('.hero-sub').textContent = `${title} এর জন্য Rakib's Classroom × ACS-এর যৌথ পূর্ণাঙ্গ একাডেমিক কোর্স। আপনার বিভাগের ডিসকাউন্ট লিংক নিচে দেওয়া হলো।`;
         }
 
-        /* Guide Image Loading */
-        document.querySelectorAll('img[data-guide]').forEach(img => {
-            img.onerror = function() { this.style.display = 'none'; };
-            img.src = IMG_BASE + img.getAttribute('data-guide');
-        });
-
-        /* Theme Toggle & Mobile Menu */
+        /* Theme Toggle (Default Dark) & Mobile Menu */
         const themeBtn = document.getElementById('themeToggle');
         const setIcon = (t) => themeBtn.textContent = t === 'dark' ? '☀️' : '🌙';
         setIcon(document.documentElement.getAttribute('data-theme'));
